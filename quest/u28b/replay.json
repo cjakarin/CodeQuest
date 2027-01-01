@@ -1,0 +1,29 @@
+[
+  {
+    "lines": [
+      "8\tx=-5\ty=2",
+      "9\tx=-5\ty=2\tdx=5\tdy=2",
+      "10\tx=-5\ty=2\tdx=5\tdy=2"
+    ],
+    "answer": "5",
+    "sample": "-5 2"
+  },
+  {
+    "lines": [
+      "8\tx=0\ty=-8",
+      "9\tx=0\ty=-8\tdx=0\tdy=8",
+      "10\tx=0\ty=-8\tdx=0\tdy=8"
+    ],
+    "answer": "8",
+    "sample": "0 -8"
+  },
+  {
+    "lines": [
+      "8\tx=-4\ty=-4",
+      "9\tx=-4\ty=-4\tdx=4\tdy=4",
+      "10\tx=-4\ty=-4\tdx=4\tdy=4"
+    ],
+    "answer": "4",
+    "sample": "-4 -4"
+  }
+]

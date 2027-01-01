@@ -1,0 +1,29 @@
+[
+  {
+    "lines": [
+      "6\ta=50\tp=15",
+      "7\ta=50\tp=15\tdiscount=8",
+      "8\ta=50\tp=15\tdiscount=8"
+    ],
+    "answer": "42",
+    "sample": "50 15"
+  },
+  {
+    "lines": [
+      "6\ta=99\tp=10",
+      "7\ta=99\tp=10\tdiscount=10",
+      "8\ta=99\tp=10\tdiscount=10"
+    ],
+    "answer": "89",
+    "sample": "99 10"
+  },
+  {
+    "lines": [
+      "6\ta=10\tp=0",
+      "7\ta=10\tp=0\tdiscount=0",
+      "8\ta=10\tp=0\tdiscount=0"
+    ],
+    "answer": "10",
+    "sample": "10 0"
+  }
+]

@@ -1,0 +1,56 @@
+[
+ {
+  "lines": [
+   "4\ta=0",
+   "5\ta=4",
+   "6\ta=4\tb=0",
+   "7\ta=4\tb=3",
+   "8\ta=4\tb=3\tc=0",
+   "9\ta=4\tb=3\tc=2",
+   "10\ta=4\tb=3\tc=2\td=0",
+   "11\ta=4\tb=3\tc=2\td=9",
+   "12\ta=4\tb=3\tc=2\td=9\tusable=10",
+   "13\ta=4\tb=3\tc=2\td=9\tusable=10\tfree=1",
+   "14\ta=4\tb=3\tc=2\td=9\tusable=10\tfree=1",
+   "15\ta=4\tb=3\tc=2\td=9\tusable=10\tfree=1"
+  ],
+  "sample": "4 3 2 9",
+  "answer": "10 1"
+ },
+ {
+  "lines": [
+   "4\ta=0",
+   "5\ta=2",
+   "6\ta=2\tb=0",
+   "7\ta=2\tb=9",
+   "8\ta=2\tb=9\tc=0",
+   "9\ta=2\tb=9\tc=1",
+   "10\ta=2\tb=9\tc=1\td=0",
+   "11\ta=2\tb=9\tc=1\td=8",
+   "12\ta=2\tb=9\tc=1\td=8\tusable=17",
+   "13\ta=2\tb=9\tc=1\td=8\tusable=17\tfree=9",
+   "14\ta=2\tb=9\tc=1\td=8\tusable=17\tfree=9",
+   "15\ta=2\tb=9\tc=1\td=8\tusable=17\tfree=9"
+  ],
+  "sample": "2 9 1 8",
+  "answer": "17 9"
+ },
+ {
+  "lines": [
+   "4\ta=0",
+   "5\ta=10",
+   "6\ta=10\tb=0",
+   "7\ta=10\tb=1",
+   "8\ta=10\tb=1\tc=0",
+   "9\ta=10\tb=1\tc=10",
+   "10\ta=10\tb=1\tc=10\td=0",
+   "11\ta=10\tb=1\tc=10\td=1",
+   "12\ta=10\tb=1\tc=10\td=1\tusable=0",
+   "13\ta=10\tb=1\tc=10\td=1\tusable=0\tfree=-1",
+   "14\ta=10\tb=1\tc=10\td=1\tusable=0\tfree=-1",
+   "15\ta=10\tb=1\tc=10\td=1\tusable=0\tfree=-1"
+  ],
+  "sample": "10 1 10 1",
+  "answer": "0 -1"
+ }
+]

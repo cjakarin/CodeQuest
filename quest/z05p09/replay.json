@@ -1,0 +1,41 @@
+[
+ {
+  "lines": [
+   "5\ta=0\tb=0\tc=0",
+   "6\ta=7\tb=2\tc=8",
+   "7\ta=7\tb=2\tc=8\tanswer=0",
+   "8\ta=7\tb=2\tc=8\tanswer=0\thighest=8",
+   "16\ta=7\tb=2\tc=8\tanswer=1\thighest=8",
+   "18\ta=7\tb=2\tc=8\tanswer=1\thighest=8",
+   "19\ta=7\tb=2\tc=8\tanswer=1\thighest=8"
+  ],
+  "sample": "7 2 8",
+  "answer": "1"
+ },
+ {
+  "lines": [
+   "5\ta=0\tb=0\tc=0",
+   "6\ta=3\tb=4\tc=5",
+   "7\ta=3\tb=4\tc=5\tanswer=0",
+   "8\ta=3\tb=4\tc=5\tanswer=0\thighest=5",
+   "16\ta=3\tb=4\tc=5\tanswer=1\thighest=5",
+   "18\ta=3\tb=4\tc=5\tanswer=1\thighest=5",
+   "19\ta=3\tb=4\tc=5\tanswer=1\thighest=5"
+  ],
+  "sample": "3 4 5",
+  "answer": "1"
+ },
+ {
+  "lines": [
+   "5\ta=0\tb=0\tc=0",
+   "6\ta=1\tb=10\tc=1",
+   "7\ta=1\tb=10\tc=1\tanswer=0",
+   "8\ta=1\tb=10\tc=1\tanswer=0\thighest=10",
+   "13\ta=1\tb=10\tc=1\tanswer=1\thighest=10",
+   "18\ta=1\tb=10\tc=1\tanswer=1\thighest=10",
+   "19\ta=1\tb=10\tc=1\tanswer=1\thighest=10"
+  ],
+  "sample": "1 10 1",
+  "answer": "1"
+ }
+]

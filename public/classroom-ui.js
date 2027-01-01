@@ -1,0 +1,196 @@
+export const roles = { admin: "ผู้ดูแลระบบ", teacher: "ครู", student: "นักเรียน" };
+export function login(main, api, setup) {
+  document.title = "CodeQuest Classroom";
+  main.className = "school welcome";
+  function render(signup) {
+    const heading = setup ? "ตั้งผู้ดูแลคนแรก" : signup ? "สมัครบัญชี" : "เข้าสู่ห้องเรียน";
+    main.innerHTML = `<section class="card"><div class="logo"><canvas data-art="knight"></canvas>Code<span>Quest</span><b>Classroom</b></div>
+ <h1>${heading}</h1><p>${setup ? "ให้ผู้ดูแลเครื่องสร้างรหัสด้วยคำสั่งในคู่มือติดตั้ง รหัสใช้ได้ 15 นาที" : signup ? "บัญชีใหม่เริ่มต้นเป็นนักเรียน ครูขอเปลี่ยนสิทธิ์กับผู้ดูแลได้" : "ใช้บัญชีของโรงเรียนนี้แยกจาก Home"}</p>
+ <form>${setup ? '<label>รหัสตั้งผู้ดูแล<input type="password" name="setup" required autocomplete="off"></label>' : ""}
+ <label>ชื่อผู้ใช้ · 3–24 ตัวอักษร<input required name="name" minlength="3" maxlength="24" autocomplete="username"></label>
+ <label>รหัสผ่าน · อย่างน้อย 8 ตัวอักษร<input type="password" required name="password" minlength="8" maxlength="128" autocomplete="${signup ? "new" : "current"}-password"></label>
+ <button class="primary">${heading}</button><div role="alert"></div></form>
+ ${setup ? "" : `<button class="soft">${signup ? "กลับไปเข้าสู่ระบบ" : "สมัครบัญชีใหม่"}</button>`}</section>`;
+    draw();
+    const form = main.querySelector("form");
+    if (!setup) main.querySelector(".soft").onclick = () => render(!signup);
+    form.onsubmit = async (e) => {
+      e.preventDefault();
+      e.submitter.disabled = true;
+      try {
+        await api(
+          signup ? "register" : "login",
+          Object.fromEntries(new FormData(form)),
+        );
+        location.reload();
+      } catch (err) {
+        form.querySelector("[role=alert]").textContent = err.message;
+        e.submitter.disabled = false;
+      }
+    };
+  }
+  render(setup);
+}
+let selected,
+  world = 1;
+const time = (t) =>
+  new Date(t).toLocaleString("th-TH", {
+    dateStyle: "medium",
+    timeStyle: "short",
+  });
+export async function mount({ main, api, esc, notify, all }) {
+  const root = document.createElement("div");
+  main.replaceChildren(root);
+  const task = (id) => all.find((p) => p.id === id);
+  const options = (n) =>
+    Array.from(
+      { length: 30 },
+      (_, i) =>
+        `<option value="${i + 1}" ${i + 1 === n ? "selected" : ""}>World ${String(i + 1).padStart(2, "0")}</option>`,
+    ).join("");
+  const table = (heads, rows) =>
+    `<div class="wide"><table><thead><tr>${heads.map((h) => `<th>${h}</th>`).join("")}</tr></thead><tbody>${rows.join("")}</tbody></table></div>`;
+  const request = (data) => api("school", { room: selected, world, ...data });
+  const btn = (op, id, label) =>
+    `<button class="soft" data-op="${op}" data-id="${id}">${label}</button>`;
+  function assignment(w, staff, now) {
+    const open = w.ends > now,
+      exam = w.kind === "exam";
+    return `<section class="card"><div class="line"><strong>${exam ? "สอบฝึกซ้อม" : "การบ้าน"} · ${open ? "ส่งได้ถึง" : "ปิดแล้ว"} ${time(w.ends)}</strong>${open && staff ? btn("close", w.id, "ปิดรับงาน") : ""}</div>
+ <h2>${esc(w.title)}</h2>
+ ${exam && open ? "<p>ปิดคำใบ้และเฉลยของข้อที่เลือกจนจบการสอบ</p>" : ""}
+ <div class="actions">${w.tasks.map((k, i) => `<button class="soft" data-do="solve:${k}">${i + 1}. ${esc(task(k).title)}</button>`).join("")}</div>
+ ${staff ? "<p>กดคะแนนเพื่อดูโค้ดที่ได้คะแนนดีที่สุด</p>" : ""}
+ ${table(
+   [
+     "ชื่อ",
+     ...w.tasks.map((k, i) => "ข้อ " + (i + 1)),
+     "รวม / " + w.tasks.length * 100,
+   ],
+   w.results.map(
+     (r) =>
+       `<tr><th>${esc(r.name)}</th>${r.cells.map((c) => `<td>${!c ? "–" : staff ? btn("code", c.attempt, c.score) : c.score}</td>`).join("")}<td><b>${r.score}</b></td></tr>`,
+   ),
+ )}
+ </section>`;
+  }
+  function render(d) {
+    if (!root.isConnected) return;
+    selected = d.room;
+    const staff = d.role !== "student",
+      r = d.rooms.find((x) => x.id === selected);
+    root.innerHTML = `<div class="line"><div><strong>Classroom · ${roles[d.role]}</strong><h1>ห้องเรียนของฉัน</h1></div>${btn("refresh", 0, "อัปเดตผล")}</div>
+ ${
+   d.users
+     ? `<details class="card" id="users"><summary>จัดการสิทธิ์ · ${d.users.length} บัญชี · ${d.rooms.length} ห้อง · ส่งตรวจ ${d.submissions} ครั้ง</summary>
+ ${table(
+   ["ชื่อผู้ใช้", "สิทธิ์", "จัดการ"],
+   d.users.map(
+     (u) =>
+       `<tr><th>${esc(u.name)}</th><td>${roles[u.role]}</td><td>${u.role === "admin" ? "" : btn("role", u.id, u.role === "teacher" ? "เปลี่ยนเป็นนักเรียน" : "ตั้งเป็นครู")}</td></tr>`,
+   ),
+ )}</details>`
+     : ""
+ }
+ <section class="card"><div class="line">${r ? `<label>เลือกห้อง<select id="rooms">${d.rooms.map((x) => `<option value="${x.id}" ${x === r ? "selected" : ""}>${esc(x.title)} · ${esc(x.teacher)}</option>`).join("")}</select></label>` : "<p>" + (staff ? "สร้างห้องแรก แล้วส่งรหัสให้นักเรียน" : "ขอรหัสเข้าห้องจากครู หรือเลือกเส้นทางเรียนเพื่อฝึกเอง") + "</p>"}
+ <form data-op="${staff ? "create" : "join"}" class="actions"><label>${staff ? "ชื่อห้องใหม่" : "รหัสห้อง"}<input required name="${staff ? "title" : "invite"}" maxlength="80"></label><button class="primary">${staff ? "สร้างห้อง" : "เข้าห้อง"}</button></form></div>
+ ${staff && r ? `<div class="actions">รหัสเข้าห้อง <strong>${r.invite}</strong> ${btn("rotate", 0, "เปลี่ยนรหัส")}</div>` : ""}</section>
+ ${
+   staff && r
+     ? `<details class="card"><summary>นักเรียน ${d.students.length} คน · ดูความก้าวหน้า</summary>
+ <p>แสดงผลฝึกสะสมทั้งหลักสูตรใน World ที่เลือก รวมการฝึกก่อนเข้าห้อง</p>
+ <select id="world" aria-label="เลือก World">${options(world)}</select>
+ ${table(
+   ["ชื่อ", "ผ่าน / 18", "ส่งตรวจ", "เปิดคำใบ้ (ข้อ)", ""],
+   d.students.map(
+     (s) =>
+       `<tr><th>${esc(s.name)}</th><td>${s.progress.filter((p) => p?.firstAt).length}</td><td>${s.progress.reduce((a, p) => a + (p?.attempts || 0), 0)}</td><td>${s.progress.filter((p) => p?.hints).length}</td><td>${btn("remove", s.id, "นำออก")}</td></tr>`,
+   ),
+ )}</details>
+ <details class="card"><summary>มอบหมายงานหรือจัดสอบฝึกซ้อม</summary><form data-op="assign">
+ <div class="actions"><label>ชื่องาน<input required name="title" maxlength="80"></label><label>ประเภท<select name="kind"><option value="homework">การบ้าน</option><option value="exam">สอบฝึกซ้อม</option></select></label>
+ <label>วันและเวลาปิดรับ<input type="datetime-local" name="ends" required></label></div>
+ <label>เลือกโจทย์ 1–18 ข้อ<select id="pick">${options(world)}</select></label><div class="choices"></div>
+ <button class="primary">เริ่มรับงานทันที</button></form></details>`
+     : ""
+ }
+ ${r ? `<h2>งานในห้อง · ${esc(r.title)}</h2><p>${d.work.length ? "นับคะแนนสูงสุดต่อข้อที่ส่งในเวลารับงานหลังเข้าห้อง · ขีดหมายถึงยังไม่มีผลตรวจ" : "ยังไม่มีงานที่มอบหมาย"}</p>${d.work.map((w) => assignment(w, staff, d.now)).join("")}` : ""}`;
+    const pick = root.querySelector("#pick");
+    if (pick) {
+      pick.onchange = () =>
+        (root.querySelector(".choices").innerHTML = all
+          .filter((p) => Number(p.id.slice(1, 3)) === +pick.value)
+          .map(
+            (p) =>
+              `<label><input type="checkbox" name="tasks" value="${p.id}"> ${p.slot}. ${esc(p.title)}</label>`,
+          )
+          .join(""));
+      pick.onchange();
+    }
+  }
+  async function change(data, detail) {
+    try {
+      const next = await request(data);
+      if (next.submission) {
+        const modal = document.querySelector("dialog"),
+          s = next.submission;
+        modal.innerHTML = `<button data-do="close" class="close">ปิด</button><h2>${s.score}/100 · ${time(s.at)}</h2><pre>${esc(s.code)}</pre>`;
+        modal.setAttribute("aria-label", "โค้ดที่ส่งตรวจ");
+        modal.showModal();
+        return;
+      }
+      render(next);
+      if (detail) root.querySelector(detail).open = true;
+    } catch (e) {
+      notify(e.message);
+    }
+  }
+  root.onchange = (e) => {
+    if (e.target.id === "rooms") change({ room: +e.target.value });
+    if (e.target.id === "world") {
+      world = +e.target.value;
+      change({}, "details:has(#world)");
+    }
+  };
+  root.onsubmit = async (e) => {
+    e.preventDefault();
+    const form = e.target,
+      f = new FormData(form),
+      op = form.dataset.op;
+    const data = { op, ...Object.fromEntries(f) };
+    if (op === "assign") {
+      data.ends = Date.parse(data.ends);
+      data.tasks = f.getAll("tasks");
+    }
+    e.submitter.disabled = true;
+    await change(data);
+    e.submitter.disabled = false;
+  };
+  root.onclick = (e) => {
+    const b = e.target.closest("button[data-op]");
+    if (!b) return;
+    const op = b.dataset.op,
+      id = +b.dataset.id;
+    if (
+      ["role", "rotate", "close", "remove"].includes(op) &&
+      !confirm("ยืนยันการดำเนินการ “" + b.textContent + "” หรือไม่")
+    )
+      return;
+    change(
+      {
+        op,
+        user: id,
+        work: id,
+        attempt: id,
+        role: b.textContent === "ตั้งเป็นครู" ? "teacher" : "student",
+      },
+      op === "role" ? "#users" : null,
+    );
+  };
+  try {
+    render(await request({}));
+  } catch (e) {
+    selected = undefined;
+    render(await request({}));
+  }
+}

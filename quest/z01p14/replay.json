@@ -1,0 +1,50 @@
+[
+ {
+  "lines": [
+   "4\ta=0",
+   "5\ta=5",
+   "6\ta=5\tb=0",
+   "7\ta=5\tb=3",
+   "8\ta=5\tb=3\tc=0",
+   "9\ta=5\tb=3\tc=2",
+   "10\ta=5\tb=3\tc=2\tpacked=15",
+   "11\ta=5\tb=3\tc=2\tpacked=15\ttotal=17",
+   "12\ta=5\tb=3\tc=2\tpacked=15\ttotal=17",
+   "13\ta=5\tb=3\tc=2\tpacked=15\ttotal=17"
+  ],
+  "sample": "5 3 2",
+  "answer": "17"
+ },
+ {
+  "lines": [
+   "4\ta=0",
+   "5\ta=2",
+   "6\ta=2\tb=0",
+   "7\ta=2\tb=9",
+   "8\ta=2\tb=9\tc=0",
+   "9\ta=2\tb=9\tc=1",
+   "10\ta=2\tb=9\tc=1\tpacked=18",
+   "11\ta=2\tb=9\tc=1\tpacked=18\ttotal=19",
+   "12\ta=2\tb=9\tc=1\tpacked=18\ttotal=19",
+   "13\ta=2\tb=9\tc=1\tpacked=18\ttotal=19"
+  ],
+  "sample": "2 9 1",
+  "answer": "19"
+ },
+ {
+  "lines": [
+   "4\ta=0",
+   "5\ta=10",
+   "6\ta=10\tb=0",
+   "7\ta=10\tb=1",
+   "8\ta=10\tb=1\tc=0",
+   "9\ta=10\tb=1\tc=10",
+   "10\ta=10\tb=1\tc=10\tpacked=10",
+   "11\ta=10\tb=1\tc=10\tpacked=10\ttotal=20",
+   "12\ta=10\tb=1\tc=10\tpacked=10\ttotal=20",
+   "13\ta=10\tb=1\tc=10\tpacked=10\ttotal=20"
+  ],
+  "sample": "10 1 10",
+  "answer": "20"
+ }
+]

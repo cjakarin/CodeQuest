@@ -1,0 +1,29 @@
+[
+  {
+    "lines": [
+      "6\tn=6",
+      "7\tn=6\tpairs=15",
+      "8\tn=6\tpairs=15"
+    ],
+    "answer": "15",
+    "sample": "6"
+  },
+  {
+    "lines": [
+      "6\tn=5",
+      "7\tn=5\tpairs=10",
+      "8\tn=5\tpairs=10"
+    ],
+    "answer": "10",
+    "sample": "5"
+  },
+  {
+    "lines": [
+      "6\tn=9",
+      "7\tn=9\tpairs=36",
+      "8\tn=9\tpairs=36"
+    ],
+    "answer": "36",
+    "sample": "9"
+  }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "lines": [
+   "4\ta=0\tb=0\tc=0",
+   "5\ta=4\tb=6\tc=1",
+   "6\ta=4\tb=6\tc=1\tanswer=0",
+   "7\ta=4\tb=6\tc=1\tanswer=4",
+   "9\ta=4\tb=6\tc=1\tanswer=6",
+   "14\ta=4\tb=6\tc=1\tanswer=6",
+   "15\ta=4\tb=6\tc=1\tanswer=6"
+  ],
+  "sample": "4 6 1",
+  "answer": "6"
+ },
+ {
+  "lines": [
+   "4\ta=0\tb=0\tc=0",
+   "5\ta=3\tb=4\tc=5",
+   "6\ta=3\tb=4\tc=5\tanswer=0",
+   "7\ta=3\tb=4\tc=5\tanswer=3",
+   "9\ta=3\tb=4\tc=5\tanswer=4",
+   "12\ta=3\tb=4\tc=5\tanswer=5",
+   "14\ta=3\tb=4\tc=5\tanswer=5",
+   "15\ta=3\tb=4\tc=5\tanswer=5"
+  ],
+  "sample": "3 4 5",
+  "answer": "5"
+ },
+ {
+  "lines": [
+   "4\ta=0\tb=0\tc=0",
+   "5\ta=1\tb=10\tc=1",
+   "6\ta=1\tb=10\tc=1\tanswer=0",
+   "7\ta=1\tb=10\tc=1\tanswer=1",
+   "9\ta=1\tb=10\tc=1\tanswer=10",
+   "14\ta=1\tb=10\tc=1\tanswer=10",
+   "15\ta=1\tb=10\tc=1\tanswer=10"
+  ],
+  "sample": "1 10 1",
+  "answer": "10"
+ }
+]

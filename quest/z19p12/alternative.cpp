@@ -1,0 +1,33 @@
+#include <algorithm>
+#include <cstdlib>
+#include <iostream>
+using namespace std;
+int main() {
+  int n = 0;
+  cin >> n;
+  long long y[61] = {};
+  long long x[61] = {};
+  for (int j = 1; j <= n; j++) {
+    cin >> x[j];
+  }
+  {
+    for (int i = 1; i <= n; i++) {
+      for (int k = x[i]; k; k /= 3) {
+        y[i]++;
+      }
+    }
+  }
+  long long sumY = 0;
+  for (int j = 1; j <= n; j++) {
+    sumY += y[j];
+  }
+  long long answer = 0;
+  long long total = sumY, left = 0;
+  answer = total;
+  for (int i = 1; i <= n; i++) {
+    left += y[i];
+    answer = min(answer, abs(total - 2 * left));
+  }
+  cout << answer;
+  return 0;
+}

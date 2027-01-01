@@ -1,0 +1,16 @@
+**
+!public/**
+!quest/**
+!slides/*.png
+!slides/*.pdf
+!*.js
+!package*.json
+!course.json
+!archive.json
+!runner.py
+!home-worker.py
+
+!previous.json
+!first-previous.json
+!revision.json
+!setup.mjs

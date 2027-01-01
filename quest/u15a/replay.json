@@ -1,0 +1,55 @@
+[
+  {
+    "lines": [
+      "8\ts=[A A B B A]",
+      "9\ts=[A A B B A]\tcur=0\tbest=0",
+      "12\ts=[A A B B A]\tcur=1\tbest=0\tx=A",
+      "16\ts=[A A B B A]\tcur=1\tbest=1\tx=A",
+      "12\ts=[A A B B A]\tcur=2\tbest=1\tx=A",
+      "16\ts=[A A B B A]\tcur=2\tbest=2\tx=A",
+      "14\ts=[A A B B A]\tcur=0\tbest=2\tx=B",
+      "16\ts=[A A B B A]\tcur=0\tbest=2\tx=B",
+      "14\ts=[A A B B A]\tcur=0\tbest=2\tx=B",
+      "16\ts=[A A B B A]\tcur=0\tbest=2\tx=B",
+      "12\ts=[A A B B A]\tcur=1\tbest=2\tx=A",
+      "16\ts=[A A B B A]\tcur=1\tbest=2\tx=A",
+      "18\ts=[A A B B A]\tcur=1\tbest=2"
+    ],
+    "answer": "2",
+    "sample": "AABBA"
+  },
+  {
+    "lines": [
+      "8\ts=[B A]",
+      "9\ts=[B A]\tcur=0\tbest=0",
+      "14\ts=[B A]\tcur=0\tbest=0\tx=B",
+      "16\ts=[B A]\tcur=0\tbest=0\tx=B",
+      "12\ts=[B A]\tcur=1\tbest=0\tx=A",
+      "16\ts=[B A]\tcur=1\tbest=1\tx=A",
+      "18\ts=[B A]\tcur=1\tbest=1"
+    ],
+    "answer": "1",
+    "sample": "BA"
+  },
+  {
+    "lines": [
+      "8\ts=[A A A B B B]",
+      "9\ts=[A A A B B B]\tcur=0\tbest=0",
+      "12\ts=[A A A B B B]\tcur=1\tbest=0\tx=A",
+      "16\ts=[A A A B B B]\tcur=1\tbest=1\tx=A",
+      "12\ts=[A A A B B B]\tcur=2\tbest=1\tx=A",
+      "16\ts=[A A A B B B]\tcur=2\tbest=2\tx=A",
+      "12\ts=[A A A B B B]\tcur=3\tbest=2\tx=A",
+      "16\ts=[A A A B B B]\tcur=3\tbest=3\tx=A",
+      "14\ts=[A A A B B B]\tcur=0\tbest=3\tx=B",
+      "16\ts=[A A A B B B]\tcur=0\tbest=3\tx=B",
+      "14\ts=[A A A B B B]\tcur=0\tbest=3\tx=B",
+      "16\ts=[A A A B B B]\tcur=0\tbest=3\tx=B",
+      "14\ts=[A A A B B B]\tcur=0\tbest=3\tx=B",
+      "16\ts=[A A A B B B]\tcur=0\tbest=3\tx=B",
+      "18\ts=[A A A B B B]\tcur=0\tbest=3"
+    ],
+    "answer": "3",
+    "sample": "AAABBB"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "lines": [
+      "7\ta=5\tb=3\tc=4",
+      "8\ta=5\tb=3\tc=4\tm=5",
+      "9\ta=5\tb=3\tc=4\tm=5\tsum=50",
+      "10\ta=5\tb=3\tc=4\tm=5\tsum=50"
+    ],
+    "answer": "1",
+    "sample": "5 3 4"
+  },
+  {
+    "lines": [
+      "7\ta=3\tb=3\tc=6",
+      "8\ta=3\tb=3\tc=6\tm=6",
+      "9\ta=3\tb=3\tc=6\tm=6\tsum=54",
+      "10\ta=3\tb=3\tc=6\tm=6\tsum=54"
+    ],
+    "answer": "0",
+    "sample": "3 3 6"
+  },
+  {
+    "lines": [
+      "7\ta=5\tb=12\tc=13",
+      "8\ta=5\tb=12\tc=13\tm=13",
+      "9\ta=5\tb=12\tc=13\tm=13\tsum=338",
+      "10\ta=5\tb=12\tc=13\tm=13\tsum=338"
+    ],
+    "answer": "1",
+    "sample": "5 12 13"
+  }
+]

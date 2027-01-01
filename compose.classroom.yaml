@@ -1,0 +1,44 @@
+name: codequest-classroom
+services:
+  web:
+    build:
+      context: .
+      dockerfile: home.Dockerfile
+      target: web
+    environment:
+      CQ_EDITION: classroom
+      DB: /data/classroom.sqlite
+      CLASSROOM_ORIGIN: "${CLASSROOM_ORIGIN:-}"
+    ports:
+      - "${CLASSROOM_BIND:-127.0.0.1}:${CLASSROOM_PORT:-3032}:3030"
+    volumes:
+      - progress:/data
+      - channel:/channel:ro
+    read_only: true
+    tmpfs:
+      - /tmp:size=32m
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    depends_on:
+      - judge
+  judge:
+    build:
+      context: .
+      dockerfile: home.Dockerfile
+      target: judge
+    network_mode: none
+    volumes:
+      - channel:/channel
+    read_only: true
+    tmpfs:
+      - /tmp:rw,exec,nosuid,size=96m
+    cap_drop: [ALL]
+    cap_add: [CHOWN, SETUID, SETGID, KILL, DAC_OVERRIDE]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 640m
+    pids_limit: 48
+    cpus: 1.5
+    restart: unless-stopped
+volumes:
+  progress:
+  channel:

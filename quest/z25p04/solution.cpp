@@ -1,0 +1,31 @@
+#include <algorithm>
+#include <iostream>
+#include <vector>
+using namespace std;
+
+int main() {
+  int n = 0;
+  cin >> n;
+  vector<long long> y(n + 1);
+  vector<long long> x(n + 1);
+  for (int j = 1; j <= n; j++) {
+    cin >> x[j];
+  }
+  {
+    vector<long long> a;
+    for (int i = 1; i <= n; i++) {
+      if (find(a.begin(), a.end(), x[i]) == a.end()) {
+        a.push_back(x[i]);
+      }
+      y[i] = a.size();
+    }
+  }
+  long long answer = 0;
+  for (int i = 1; i <= n; i++) {
+    if (i > 1 && y[i] == y[i - 1]) {
+      answer += y[i];
+    }
+  }
+  cout << answer;
+  return 0;
+}

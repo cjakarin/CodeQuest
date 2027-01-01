@@ -1,0 +1,42 @@
+[
+  {
+    "lines": [
+      "8\ts=[A A B B A]",
+      "9\ts=[A A B B A]\tst=[]",
+      "14\ts=[A A B B A]\tst=[A]\tx=A",
+      "12\ts=[A A B B A]\tst=[]\tx=A",
+      "14\ts=[A A B B A]\tst=[B]\tx=B",
+      "12\ts=[A A B B A]\tst=[]\tx=B",
+      "14\ts=[A A B B A]\tst=[A]\tx=A",
+      "17\ts=[A A B B A]\tst=[A]"
+    ],
+    "answer": "1",
+    "sample": "AABBA"
+  },
+  {
+    "lines": [
+      "8\ts=[B A]",
+      "9\ts=[B A]\tst=[]",
+      "14\ts=[B A]\tst=[B]\tx=B",
+      "14\ts=[B A]\tst=[B A]\tx=A",
+      "17\ts=[B A]\tst=[B A]"
+    ],
+    "answer": "2",
+    "sample": "BA"
+  },
+  {
+    "lines": [
+      "8\ts=[A A A B B B]",
+      "9\ts=[A A A B B B]\tst=[]",
+      "14\ts=[A A A B B B]\tst=[A]\tx=A",
+      "12\ts=[A A A B B B]\tst=[]\tx=A",
+      "14\ts=[A A A B B B]\tst=[A]\tx=A",
+      "14\ts=[A A A B B B]\tst=[A B]\tx=B",
+      "12\ts=[A A A B B B]\tst=[A]\tx=B",
+      "14\ts=[A A A B B B]\tst=[A B]\tx=B",
+      "17\ts=[A A A B B B]\tst=[A B]"
+    ],
+    "answer": "2",
+    "sample": "AAABBB"
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "lines": [
+      "6\tn=6",
+      "7\tn=6\tdiagonals=9",
+      "8\tn=6\tdiagonals=9"
+    ],
+    "answer": "9",
+    "sample": "6"
+  },
+  {
+    "lines": [
+      "6\tn=5",
+      "7\tn=5\tdiagonals=5",
+      "8\tn=5\tdiagonals=5"
+    ],
+    "answer": "5",
+    "sample": "5"
+  },
+  {
+    "lines": [
+      "6\tn=9",
+      "7\tn=9\tdiagonals=27",
+      "8\tn=9\tdiagonals=27"
+    ],
+    "answer": "27",
+    "sample": "9"
+  }
+]

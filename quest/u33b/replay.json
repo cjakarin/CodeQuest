@@ -1,0 +1,37 @@
+[
+  {
+    "lines": [
+      "7\tn=12",
+      "8\tn=12\tcount=0",
+      "11\tn=12\tcount=1\td=2",
+      "13\tn=6\tcount=1\td=2",
+      "13\tn=3\tcount=1\td=2",
+      "18\tn=3\tcount=2",
+      "20\tn=3\tcount=2"
+    ],
+    "answer": "2",
+    "sample": "12"
+  },
+  {
+    "lines": [
+      "7\tn=49",
+      "8\tn=49\tcount=0",
+      "11\tn=49\tcount=1\td=7",
+      "13\tn=7\tcount=1\td=7",
+      "13\tn=1\tcount=1\td=7",
+      "20\tn=1\tcount=1"
+    ],
+    "answer": "1",
+    "sample": "49"
+  },
+  {
+    "lines": [
+      "7\tn=13",
+      "8\tn=13\tcount=0",
+      "18\tn=13\tcount=1",
+      "20\tn=13\tcount=1"
+    ],
+    "answer": "1",
+    "sample": "13"
+  }
+]

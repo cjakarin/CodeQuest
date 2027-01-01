@@ -1,0 +1,53 @@
+[
+ {
+  "lines": [
+   "4\ta=0",
+   "5\ta=3",
+   "6\ta=3\tb=0",
+   "7\ta=3\tb=4",
+   "8\ta=3\tb=4\tc=0",
+   "9\ta=3\tb=4\tc=2",
+   "10\ta=3\tb=4\tc=2\tlength=12",
+   "11\ta=3\tb=4\tc=2\tlength=12\trim=32",
+   "12\ta=3\tb=4\tc=2\tlength=12\trim=32\tcost=64",
+   "13\ta=3\tb=4\tc=2\tlength=12\trim=32\tcost=64",
+   "14\ta=3\tb=4\tc=2\tlength=12\trim=32\tcost=64"
+  ],
+  "sample": "3 4 2",
+  "answer": "32 64"
+ },
+ {
+  "lines": [
+   "4\ta=0",
+   "5\ta=2",
+   "6\ta=2\tb=0",
+   "7\ta=2\tb=9",
+   "8\ta=2\tb=9\tc=0",
+   "9\ta=2\tb=9\tc=1",
+   "10\ta=2\tb=9\tc=1\tlength=18",
+   "11\ta=2\tb=9\tc=1\tlength=18\trim=54",
+   "12\ta=2\tb=9\tc=1\tlength=18\trim=54\tcost=54",
+   "13\ta=2\tb=9\tc=1\tlength=18\trim=54\tcost=54",
+   "14\ta=2\tb=9\tc=1\tlength=18\trim=54\tcost=54"
+  ],
+  "sample": "2 9 1",
+  "answer": "54 54"
+ },
+ {
+  "lines": [
+   "4\ta=0",
+   "5\ta=10",
+   "6\ta=10\tb=0",
+   "7\ta=10\tb=1",
+   "8\ta=10\tb=1\tc=0",
+   "9\ta=10\tb=1\tc=10",
+   "10\ta=10\tb=1\tc=10\tlength=10",
+   "11\ta=10\tb=1\tc=10\tlength=10\trim=22",
+   "12\ta=10\tb=1\tc=10\tlength=10\trim=22\tcost=220",
+   "13\ta=10\tb=1\tc=10\tlength=10\trim=22\tcost=220",
+   "14\ta=10\tb=1\tc=10\tlength=10\trim=22\tcost=220"
+  ],
+  "sample": "10 1 10",
+  "answer": "22 220"
+ }
+]

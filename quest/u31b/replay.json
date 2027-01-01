@@ -1,0 +1,35 @@
+[
+  {
+    "lines": [
+      "7\tn=12",
+      "8\tn=12\tbest=26",
+      "11\tn=12\tbest=26\td=1",
+      "11\tn=12\tbest=16\td=2",
+      "11\tn=12\tbest=14\td=3",
+      "14\tn=12\tbest=14"
+    ],
+    "answer": "14",
+    "sample": "12"
+  },
+  {
+    "lines": [
+      "7\tn=49",
+      "8\tn=49\tbest=100",
+      "11\tn=49\tbest=100\td=1",
+      "11\tn=49\tbest=28\td=7",
+      "14\tn=49\tbest=28"
+    ],
+    "answer": "28",
+    "sample": "49"
+  },
+  {
+    "lines": [
+      "7\tn=13",
+      "8\tn=13\tbest=28",
+      "11\tn=13\tbest=28\td=1",
+      "14\tn=13\tbest=28"
+    ],
+    "answer": "28",
+    "sample": "13"
+  }
+]

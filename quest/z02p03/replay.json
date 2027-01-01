@@ -1,0 +1,35 @@
+[
+ {
+  "lines": [
+   "4\ta=0",
+   "5\ta=8",
+   "6\ta=8\tanswer=64",
+   "7\ta=8\tanswer=64",
+   "8\ta=8\tanswer=64"
+  ],
+  "sample": "8",
+  "answer": "64"
+ },
+ {
+  "lines": [
+   "4\ta=0",
+   "5\ta=4",
+   "6\ta=4\tanswer=16",
+   "7\ta=4\tanswer=16",
+   "8\ta=4\tanswer=16"
+  ],
+  "sample": "4",
+  "answer": "16"
+ },
+ {
+  "lines": [
+   "4\ta=0",
+   "5\ta=7",
+   "6\ta=7\tanswer=49",
+   "7\ta=7\tanswer=49",
+   "8\ta=7\tanswer=49"
+  ],
+  "sample": "7",
+  "answer": "49"
+ }
+]

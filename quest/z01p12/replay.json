@@ -1,0 +1,50 @@
+[
+ {
+  "lines": [
+   "4\ta=0",
+   "5\ta=4",
+   "6\ta=4\tb=0",
+   "7\ta=4\tb=3",
+   "8\ta=4\tb=3\tc=0",
+   "9\ta=4\tb=3\tc=1",
+   "10\ta=4\tb=3\tc=1\touter=30",
+   "11\ta=4\tb=3\tc=1\touter=30\tframe=18",
+   "12\ta=4\tb=3\tc=1\touter=30\tframe=18",
+   "13\ta=4\tb=3\tc=1\touter=30\tframe=18"
+  ],
+  "sample": "4 3 1",
+  "answer": "18"
+ },
+ {
+  "lines": [
+   "4\ta=0",
+   "5\ta=2",
+   "6\ta=2\tb=0",
+   "7\ta=2\tb=9",
+   "8\ta=2\tb=9\tc=0",
+   "9\ta=2\tb=9\tc=1",
+   "10\ta=2\tb=9\tc=1\touter=44",
+   "11\ta=2\tb=9\tc=1\touter=44\tframe=26",
+   "12\ta=2\tb=9\tc=1\touter=44\tframe=26",
+   "13\ta=2\tb=9\tc=1\touter=44\tframe=26"
+  ],
+  "sample": "2 9 1",
+  "answer": "26"
+ },
+ {
+  "lines": [
+   "4\ta=0",
+   "5\ta=10",
+   "6\ta=10\tb=0",
+   "7\ta=10\tb=1",
+   "8\ta=10\tb=1\tc=0",
+   "9\ta=10\tb=1\tc=10",
+   "10\ta=10\tb=1\tc=10\touter=630",
+   "11\ta=10\tb=1\tc=10\touter=630\tframe=620",
+   "12\ta=10\tb=1\tc=10\touter=630\tframe=620",
+   "13\ta=10\tb=1\tc=10\touter=630\tframe=620"
+  ],
+  "sample": "10 1 10",
+  "answer": "620"
+ }
+]

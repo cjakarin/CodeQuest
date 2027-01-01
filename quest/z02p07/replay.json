@@ -1,0 +1,35 @@
+[
+ {
+  "lines": [
+   "4\ta=0\tb=0\tc=0",
+   "5\ta=7\tb=3\tc=5",
+   "6\ta=7\tb=3\tc=5\tanswer=-14",
+   "7\ta=7\tb=3\tc=5\tanswer=-14",
+   "8\ta=7\tb=3\tc=5\tanswer=-14"
+  ],
+  "sample": "7 3 5",
+  "answer": "-14"
+ },
+ {
+  "lines": [
+   "4\ta=0\tb=0\tc=0",
+   "5\ta=3\tb=4\tc=5",
+   "6\ta=3\tb=4\tc=5\tanswer=-3",
+   "7\ta=3\tb=4\tc=5\tanswer=-3",
+   "8\ta=3\tb=4\tc=5\tanswer=-3"
+  ],
+  "sample": "3 4 5",
+  "answer": "-3"
+ },
+ {
+  "lines": [
+   "4\ta=0\tb=0\tc=0",
+   "5\ta=1\tb=10\tc=1",
+   "6\ta=1\tb=10\tc=1\tanswer=9",
+   "7\ta=1\tb=10\tc=1\tanswer=9",
+   "8\ta=1\tb=10\tc=1\tanswer=9"
+  ],
+  "sample": "1 10 1",
+  "answer": "9"
+ }
+]

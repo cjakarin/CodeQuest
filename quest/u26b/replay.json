@@ -1,0 +1,29 @@
+[
+  {
+    "lines": [
+      "7\ta=14\tb=7",
+      "8\ta=14\tb=7\tbatches=5",
+      "9\ta=14\tb=7\tbatches=5"
+    ],
+    "answer": "4",
+    "sample": "14 7"
+  },
+  {
+    "lines": [
+      "7\ta=3\tb=2",
+      "8\ta=3\tb=2\tbatches=1",
+      "9\ta=3\tb=2\tbatches=1"
+    ],
+    "answer": "0",
+    "sample": "3 2"
+  },
+  {
+    "lines": [
+      "7\ta=0\tb=9",
+      "8\ta=0\tb=9\tbatches=5",
+      "9\ta=0\tb=9\tbatches=5"
+    ],
+    "answer": "16",
+    "sample": "0 9"
+  }
+]

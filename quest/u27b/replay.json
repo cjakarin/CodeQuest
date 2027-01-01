@@ -1,0 +1,65 @@
+[
+  {
+    "lines": [
+      "8\tn=5",
+      "9\tn=5\ta=[0 0 0 0 0]",
+      "11\tn=5\ta=[5 0 0 0 0]\ti=0",
+      "11\tn=5\ta=[5 2 0 0 0]\ti=1",
+      "11\tn=5\ta=[5 2 0 0 0]\ti=2",
+      "11\tn=5\ta=[5 2 0 7 0]\ti=3",
+      "11\tn=5\ta=[5 2 0 7 0]\ti=4",
+      "13\tn=5\ta=[5 2 0 7 0]\ttotal=0\tcount=0",
+      "15\tn=5\ta=[5 2 0 7 0]\ttotal=5\tcount=0\tx=5",
+      "15\tn=5\ta=[5 2 0 7 0]\ttotal=7\tcount=0\tx=2",
+      "15\tn=5\ta=[5 2 0 7 0]\ttotal=7\tcount=0\tx=0",
+      "15\tn=5\ta=[5 2 0 7 0]\ttotal=14\tcount=0\tx=7",
+      "15\tn=5\ta=[5 2 0 7 0]\ttotal=14\tcount=0\tx=0",
+      "19\tn=5\ta=[5 2 0 7 0]\ttotal=14\tcount=1\tx=5",
+      "19\tn=5\ta=[5 2 0 7 0]\ttotal=14\tcount=2\tx=7",
+      "22\tn=5\ta=[5 2 0 7 0]\ttotal=14\tcount=2"
+    ],
+    "answer": "2",
+    "sample": "5\n5 2 0 7 0"
+  },
+  {
+    "lines": [
+      "8\tn=2",
+      "9\tn=2\ta=[0 0]",
+      "11\tn=2\ta=[4 0]\ti=0",
+      "11\tn=2\ta=[4 4]\ti=1",
+      "13\tn=2\ta=[4 4]\ttotal=0\tcount=0",
+      "15\tn=2\ta=[4 4]\ttotal=4\tcount=0\tx=4",
+      "15\tn=2\ta=[4 4]\ttotal=8\tcount=0\tx=4",
+      "19\tn=2\ta=[4 4]\ttotal=8\tcount=1\tx=4",
+      "19\tn=2\ta=[4 4]\ttotal=8\tcount=2\tx=4",
+      "22\tn=2\ta=[4 4]\ttotal=8\tcount=2"
+    ],
+    "answer": "2",
+    "sample": "2\n4 4"
+  },
+  {
+    "lines": [
+      "8\tn=6",
+      "9\tn=6\ta=[0 0 0 0 0 0]",
+      "11\tn=6\ta=[50 0 0 0 0 0]\ti=0",
+      "11\tn=6\ta=[50 49 0 0 0 0]\ti=1",
+      "11\tn=6\ta=[50 49 50 0 0 0]\ti=2",
+      "11\tn=6\ta=[50 49 50 2 0 0]\ti=3",
+      "11\tn=6\ta=[50 49 50 2 1 0]\ti=4",
+      "11\tn=6\ta=[50 49 50 2 1 0]\ti=5",
+      "13\tn=6\ta=[50 49 50 2 1 0]\ttotal=0\tcount=0",
+      "15\tn=6\ta=[50 49 50 2 1 0]\ttotal=50\tcount=0\tx=50",
+      "15\tn=6\ta=[50 49 50 2 1 0]\ttotal=99\tcount=0\tx=49",
+      "15\tn=6\ta=[50 49 50 2 1 0]\ttotal=149\tcount=0\tx=50",
+      "15\tn=6\ta=[50 49 50 2 1 0]\ttotal=151\tcount=0\tx=2",
+      "15\tn=6\ta=[50 49 50 2 1 0]\ttotal=152\tcount=0\tx=1",
+      "15\tn=6\ta=[50 49 50 2 1 0]\ttotal=152\tcount=0\tx=0",
+      "19\tn=6\ta=[50 49 50 2 1 0]\ttotal=152\tcount=1\tx=50",
+      "19\tn=6\ta=[50 49 50 2 1 0]\ttotal=152\tcount=2\tx=49",
+      "19\tn=6\ta=[50 49 50 2 1 0]\ttotal=152\tcount=3\tx=50",
+      "22\tn=6\ta=[50 49 50 2 1 0]\ttotal=152\tcount=3"
+    ],
+    "answer": "3",
+    "sample": "6\n50 49 50 2 1 0"
+  }
+]

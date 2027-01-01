@@ -1,0 +1,50 @@
+[
+ {
+  "lines": [
+   "4\ta=0",
+   "5\ta=3",
+   "6\ta=3\tb=0",
+   "7\ta=3\tb=7",
+   "8\ta=3\tb=7\tc=0",
+   "9\ta=3\tb=7\tc=2",
+   "10\ta=3\tb=7\tc=2\tlap=20",
+   "11\ta=3\tb=7\tc=2\tlap=20\tdist=40",
+   "12\ta=3\tb=7\tc=2\tlap=20\tdist=40",
+   "13\ta=3\tb=7\tc=2\tlap=20\tdist=40"
+  ],
+  "sample": "3 7 2",
+  "answer": "40"
+ },
+ {
+  "lines": [
+   "4\ta=0",
+   "5\ta=2",
+   "6\ta=2\tb=0",
+   "7\ta=2\tb=9",
+   "8\ta=2\tb=9\tc=0",
+   "9\ta=2\tb=9\tc=1",
+   "10\ta=2\tb=9\tc=1\tlap=22",
+   "11\ta=2\tb=9\tc=1\tlap=22\tdist=22",
+   "12\ta=2\tb=9\tc=1\tlap=22\tdist=22",
+   "13\ta=2\tb=9\tc=1\tlap=22\tdist=22"
+  ],
+  "sample": "2 9 1",
+  "answer": "22"
+ },
+ {
+  "lines": [
+   "4\ta=0",
+   "5\ta=10",
+   "6\ta=10\tb=0",
+   "7\ta=10\tb=1",
+   "8\ta=10\tb=1\tc=0",
+   "9\ta=10\tb=1\tc=10",
+   "10\ta=10\tb=1\tc=10\tlap=22",
+   "11\ta=10\tb=1\tc=10\tlap=22\tdist=220",
+   "12\ta=10\tb=1\tc=10\tlap=22\tdist=220",
+   "13\ta=10\tb=1\tc=10\tlap=22\tdist=220"
+  ],
+  "sample": "10 1 10",
+  "answer": "220"
+ }
+]

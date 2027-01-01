@@ -1,0 +1,40 @@
+name: codequest-alpha
+services:
+  web:
+    build:
+      context: .
+      dockerfile: home.Dockerfile
+      target: web
+    ports:
+      - "127.0.0.1:${ALPHA_PORT:-3031}:3030"
+    volumes:
+      - progress:/data
+      - channel:/channel:ro
+    read_only: true
+    tmpfs:
+      - /tmp:size=32m
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    depends_on:
+      - judge
+  judge:
+    build:
+      context: .
+      dockerfile: home.Dockerfile
+      target: judge
+    network_mode: none
+    volumes:
+      - channel:/channel
+    read_only: true
+    tmpfs:
+      - /tmp:rw,exec,nosuid,size=96m
+    cap_drop: [ALL]
+    cap_add: [CHOWN, SETUID, SETGID, KILL, DAC_OVERRIDE]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 640m
+    pids_limit: 48
+    cpus: 1.5
+    restart: unless-stopped
+volumes:
+  progress:
+  channel:

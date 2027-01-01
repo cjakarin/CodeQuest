@@ -1,0 +1,63 @@
+[
+  {
+    "lines": [
+      "9\ts=[A A B A B B]",
+      "10\ts=[A A B A B B]\tst=[]",
+      "11\ts=[A A B A B B]\tst=[]\tok=1",
+      "12\ts=[A A B A B B]\tst=[]\tok=1\tdepth=0",
+      "15\ts=[A A B A B B]\tst=[A]\tok=1\tdepth=0\tx=A",
+      "21\ts=[A A B A B B]\tst=[A]\tok=1\tdepth=1\tx=A",
+      "15\ts=[A A B A B B]\tst=[A A]\tok=1\tdepth=1\tx=A",
+      "21\ts=[A A B A B B]\tst=[A A]\tok=1\tdepth=2\tx=A",
+      "19\ts=[A A B A B B]\tst=[A]\tok=1\tdepth=2\tx=B",
+      "21\ts=[A A B A B B]\tst=[A]\tok=1\tdepth=2\tx=B",
+      "15\ts=[A A B A B B]\tst=[A A]\tok=1\tdepth=2\tx=A",
+      "21\ts=[A A B A B B]\tst=[A A]\tok=1\tdepth=2\tx=A",
+      "19\ts=[A A B A B B]\tst=[A]\tok=1\tdepth=2\tx=B",
+      "21\ts=[A A B A B B]\tst=[A]\tok=1\tdepth=2\tx=B",
+      "19\ts=[A A B A B B]\tst=[]\tok=1\tdepth=2\tx=B",
+      "21\ts=[A A B A B B]\tst=[]\tok=1\tdepth=2\tx=B",
+      "23\ts=[A A B A B B]\tst=[]\tok=1\tdepth=2"
+    ],
+    "answer": "1",
+    "sample": "AABABB"
+  },
+  {
+    "lines": [
+      "9\ts=[B A]",
+      "10\ts=[B A]\tst=[]",
+      "11\ts=[B A]\tst=[]\tok=1",
+      "12\ts=[B A]\tst=[]\tok=1\tdepth=0",
+      "17\ts=[B A]\tst=[]\tok=0\tdepth=0\tx=B",
+      "21\ts=[B A]\tst=[]\tok=0\tdepth=0\tx=B",
+      "15\ts=[B A]\tst=[A]\tok=0\tdepth=0\tx=A",
+      "21\ts=[B A]\tst=[A]\tok=0\tdepth=1\tx=A",
+      "23\ts=[B A]\tst=[A]\tok=0\tdepth=1"
+    ],
+    "answer": "0",
+    "sample": "BA"
+  },
+  {
+    "lines": [
+      "9\ts=[A A A B B B]",
+      "10\ts=[A A A B B B]\tst=[]",
+      "11\ts=[A A A B B B]\tst=[]\tok=1",
+      "12\ts=[A A A B B B]\tst=[]\tok=1\tdepth=0",
+      "15\ts=[A A A B B B]\tst=[A]\tok=1\tdepth=0\tx=A",
+      "21\ts=[A A A B B B]\tst=[A]\tok=1\tdepth=1\tx=A",
+      "15\ts=[A A A B B B]\tst=[A A]\tok=1\tdepth=1\tx=A",
+      "21\ts=[A A A B B B]\tst=[A A]\tok=1\tdepth=2\tx=A",
+      "15\ts=[A A A B B B]\tst=[A A A]\tok=1\tdepth=2\tx=A",
+      "21\ts=[A A A B B B]\tst=[A A A]\tok=1\tdepth=3\tx=A",
+      "19\ts=[A A A B B B]\tst=[A A]\tok=1\tdepth=3\tx=B",
+      "21\ts=[A A A B B B]\tst=[A A]\tok=1\tdepth=3\tx=B",
+      "19\ts=[A A A B B B]\tst=[A]\tok=1\tdepth=3\tx=B",
+      "21\ts=[A A A B B B]\tst=[A]\tok=1\tdepth=3\tx=B",
+      "19\ts=[A A A B B B]\tst=[]\tok=1\tdepth=3\tx=B",
+      "21\ts=[A A A B B B]\tst=[]\tok=1\tdepth=3\tx=B",
+      "23\ts=[A A A B B B]\tst=[]\tok=1\tdepth=3"
+    ],
+    "answer": "1",
+    "sample": "AAABBB"
+  }
+]

@@ -1,0 +1,1431 @@
+@font-face {
+  font-family: out;
+  src: url(/en.woff2);
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: thai;
+  src: url(/thai.woff2);
+  font-weight: 100 900;
+  font-display: swap;
+}
+:root {
+  --ink: #202331;
+  --secondary: #424859;
+  --muted: #616777;
+  --line: #e0e2e9;
+  --soft: #f4f5f8;
+  --brand: #503ab6;
+  --tint: #efedff;
+  --success: #136445;
+  --code: #202536;
+  font:
+    16px/1.6 out,
+    thai,
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+  background: #f7f8fa;
+  accent-color: var(--brand);
+}
+* {
+  box-sizing: border-box;
+}
+body,
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+h1,
+h2,
+h3,
+h4,
+b,
+strong,
+summary {
+  font-weight: 600;
+}
+h1,
+h2,
+h3 {
+  line-height: 1.4;
+  text-wrap: balance;
+}
+h1 {
+  font-size: 32px;
+  margin: 12px 0 16px;
+}
+h2 {
+  font-size: 26px;
+  margin: 4px 0 12px;
+}
+h3 {
+  font-size: 20px;
+  margin: 24px 0 8px;
+}
+h3:first-child {
+  margin-top: 0;
+}
+small,
+h4,
+.foot {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+p {
+  color: var(--secondary);
+  margin: 8px 0 16px;
+  overflow-wrap: anywhere;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+  max-width: 100%;
+}
+button,
+.shortcuts a,
+.lesson-deck a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: transparent;
+  padding: 8px 16px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  line-height: 1.5;
+  text-decoration: none;
+  transition:
+    background-color 140ms cubic-bezier(0.22, 1, 0.36, 1),
+    color 140ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+button:hover,
+.shortcuts a:hover,
+.lesson-deck a:hover {
+  background: var(--soft);
+}
+button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+button.active,
+.task:focus-visible {
+  background: var(--tint);
+  color: var(--brand);
+}
+.primary {
+  background: var(--brand);
+  color: white;
+}
+.primary:hover {
+  background: #392895;
+}
+.soft,
+.shortcuts a {
+  background: white;
+  border-color: #d7d9e2;
+  color: var(--secondary);
+}
+.soft:hover,
+.shortcuts a:hover {
+  color: var(--brand);
+  background: var(--tint);
+}
+:focus-visible {
+  outline: 3px solid var(--brand);
+  outline-offset: 3px;
+}
+main:focus {
+  outline: none;
+}
+.skip {
+  position: fixed;
+  top: -80px;
+  left: 16px;
+  z-index: 1100;
+  background: white;
+  padding: 12px;
+}
+.skip:focus {
+  top: 12px;
+}
+a,
+summary {
+  color: var(--brand);
+}
+summary {
+  cursor: pointer;
+  font-size: 15px;
+  padding: 8px 0;
+}
+details {
+  margin: 12px 0;
+}
+svg {
+  width: 18px;
+  height: 18px;
+  stroke-width: 1.5;
+  flex: none;
+}
+canvas {
+  image-rendering: pixelated;
+}
+main,
+nav {
+  width: min(100%, 1408px);
+  margin: auto;
+  padding-inline: 32px;
+}
+main {
+  padding-block: 24px 64px;
+}
+header {
+  border-bottom: 1px solid var(--line);
+  background: white;
+}
+nav,
+.line,
+.tabs,
+.account,
+.actions,
+.viz-top,
+.viz-controls,
+.tally,
+.finale,
+.note,
+.lesson-deck footer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+nav,
+.line,
+.viz-top,
+.viz-controls,
+.finale {
+  justify-content: space-between;
+}
+nav {
+  min-height: 72px;
+}
+.logo,
+.logo:hover {
+  padding: 0;
+  background: none;
+  gap: 0;
+  font-size: 24px;
+  font-weight: 600;
+}
+.logo canvas {
+  width: 48px;
+  height: 48px;
+  margin-left: -8px;
+}
+.logo span {
+  color: var(--brand);
+}
+.logo b {
+  font-size: 13px;
+  color: var(--muted);
+  font-weight: 500;
+  margin-left: 8px;
+}
+.tabs {
+  gap: 4px;
+}
+.tabs button {
+  color: var(--secondary);
+  padding: 8px 12px;
+}
+.tabs .active {
+  color: var(--brand);
+  background: var(--tint);
+}
+.tally {
+  gap: 0;
+  font-size: 14px;
+  margin-right: 8px;
+}
+.tally canvas {
+  width: 36px;
+  height: 36px;
+}
+.account {
+  min-width: 0;
+}
+.account button {
+  max-width: 184px;
+  overflow-wrap: anywhere;
+}
+.actions,
+.viz-controls,
+.viz-top,
+.lesson-deck footer {
+  flex-wrap: wrap;
+}
+.actions {
+  margin: 12px 0;
+}
+.hero {
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+  isolation: isolate;
+  background: white;
+  box-shadow: 0 0 0 1px var(--line);
+  display: flex;
+  align-items: center;
+  min-height: 248px;
+}
+.hero canvas {
+  position: absolute;
+  inset: 0 0 0 auto;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: 80% 54%;
+  mask-image: linear-gradient(90deg, transparent 28%, black 58%);
+  z-index: -1;
+}
+.intro {
+  padding: 32px 40px;
+  width: 51%;
+}
+.intro small {
+  color: var(--brand);
+  font-weight: 500;
+}
+.hero h1 {
+  font-size: clamp(32px, 3.4vw, 48px);
+  margin: 8px 0 0;
+  line-height: 1.25;
+}
+.hero p {
+  font-size: 18px;
+  margin: 4px 0 20px;
+  max-width: 34ch;
+}
+.hero .actions {
+  margin: 0;
+}
+.hero button {
+  min-height: 44px;
+}
+.layout,
+.split,
+.sample,
+.filters,
+.skillset,
+.io-inputs,
+.io-vars,
+.workbench {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+}
+.layout {
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 32px;
+  margin-top: 28px;
+}
+.card,
+.journey,
+.review-task,
+.finale,
+.path,
+dialog {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: white;
+  padding: 24px;
+  min-width: 0;
+  color: var(--ink);
+}
+aside.card {
+  padding: 16px;
+  position: sticky;
+  top: 16px;
+}
+progress {
+  display: block;
+  width: 100%;
+  height: 6px;
+  appearance: none;
+  border: none;
+  background: var(--line);
+  border-radius: 4px;
+  overflow: hidden;
+  margin: 12px 0;
+}
+progress::-webkit-progress-bar {
+  background: var(--line);
+}
+progress::-webkit-progress-value {
+  background: var(--brand);
+}
+progress::-moz-progress-bar {
+  background: var(--brand);
+}
+.worlds {
+  position: relative;
+  max-height: min(68vh, 640px);
+  overflow-y: auto;
+  scrollbar-width: thin;
+  padding: 4px;
+}
+.worlds h4 {
+  margin: 16px 8px 8px;
+}
+.worlds h4:first-child {
+  margin-top: 4px;
+}
+.worlds button {
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr) 24px;
+  width: 100%;
+  text-align: left;
+  padding: 4px 8px;
+  min-height: 36px;
+  font-size: 14px;
+  line-height: 20px;
+  margin-bottom: 4px;
+  overflow-wrap: anywhere;
+}
+.worlds small {
+  text-align: right;
+  font-size: 13px;
+}
+.index,
+.score {
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+}
+.active .index,
+.active small,
+.passed .index,
+.passed .score {
+  color: inherit;
+}
+.picker {
+  display: none;
+}
+.world > .line {
+  margin-bottom: 16px;
+}
+.world > .line > small {
+  flex: none;
+}
+.world h2 {
+  margin: 4px 0 0;
+}
+.journey {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  padding: 16px 20px;
+}
+.journey > .line,
+.milestones {
+  width: 100%;
+}
+.journey > .line strong {
+  font-size: 18px;
+}
+.milestones {
+  display: flex;
+  gap: 4px;
+  margin: 4px 0;
+}
+.milestones span {
+  flex: 1;
+  height: 8px;
+  border-radius: 2px;
+  background: var(--line);
+}
+.milestones span:nth-child(6n + 1):not(:first-child) {
+  margin-left: 8px;
+}
+.milestones .cleared {
+  background: var(--brand);
+}
+.journey .actions {
+  order: 1;
+  margin: 0 auto 0 0;
+  gap: 12px;
+}
+.journey .actions button {
+  color: var(--brand);
+}
+.journey details {
+  order: 2;
+  margin: 0;
+}
+.journey details[open] {
+  width: 100%;
+  order: 3;
+}
+.journey summary {
+  font-weight: 500;
+  font-size: 14px;
+}
+.journey details p {
+  font-size: 15px;
+}
+.skillset {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  align-items: stretch;
+}
+.skillset > div,
+.io-vars span,
+.io-out,
+.coach,
+.io-lab,
+.stephelp {
+  background: var(--soft);
+  border-radius: 12px;
+  padding: 16px;
+}
+.finale {
+  margin: 12px 0;
+  padding: 16px 20px;
+  gap: 16px;
+}
+.finale canvas {
+  width: 56px;
+  height: 56px;
+  flex: none;
+}
+.finale div {
+  flex: 1;
+}
+.finale h3,
+.finale p {
+  margin: 0;
+}
+.finale p {
+  font-size: 14px;
+}
+.finale small {
+  font-weight: 500;
+  color: var(--brand);
+}
+.finale button {
+  flex: none;
+}
+.path {
+  padding: 8px;
+  margin: 16px 0;
+}
+.row,
+.task {
+  display: flex;
+  text-align: left;
+  width: 100%;
+  gap: 16px;
+  justify-content: flex-start;
+}
+.row {
+  position: relative;
+  min-height: 88px;
+  padding: 12px 16px;
+}
+.grow {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.row strong {
+  display: block;
+  font-size: 19px;
+  margin-top: 4px;
+}
+.row.now {
+  background: #f4f2ff;
+  color: var(--brand);
+}
+.row:hover,
+.task:hover {
+  background: var(--tint);
+}
+.tile {
+  display: grid;
+  place-items: center;
+  position: relative;
+  width: 48px;
+  height: 48px;
+  background: white;
+  box-shadow: 0 0 0 1px var(--line);
+  border-radius: 12px;
+}
+.tile canvas {
+  width: 48px;
+}
+.row:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 40px;
+  top: calc(50% + 24px);
+  height: calc(100% - 48px);
+  border-left: 2px dashed #c7c3dc;
+  z-index: 1;
+}
+.note {
+  align-items: baseline;
+  font-size: 14px;
+  color: var(--muted);
+}
+.note svg {
+  align-self: flex-start;
+  margin-top: 2px;
+}
+.foot {
+  text-align: center;
+  margin-top: 32px;
+}
+.ladder {
+  padding: 12px 20px;
+}
+.mock {
+  margin: 16px 0;
+}
+.mock strong {
+  margin-right: 16px;
+}
+.task {
+  border-radius: 0;
+  border-top: 1px solid var(--line);
+  padding: 12px 8px;
+  min-height: 56px;
+}
+.task .index {
+  width: 24px;
+  text-align: center;
+}
+.task .score {
+  width: 60px;
+  font-size: 14px;
+  text-align: right;
+}
+.task.passed {
+  color: var(--success);
+}
+.shortcuts a {
+  padding: 8px 12px;
+}
+.shortcuts {
+  margin-bottom: 20px;
+}
+.coach {
+  margin-bottom: 20px;
+  color: var(--secondary);
+}
+.quiztext,
+.stephelp p,
+.review-task p {
+  white-space: pre-line;
+}
+#why:not(:empty),
+#feedback:not(:empty) {
+  background: var(--soft);
+  padding: 12px;
+  border-radius: 8px;
+}
+.problem-tabs {
+  margin: 12px 0 20px;
+}
+.editor-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.to-code {
+  display: none;
+}
+[id] {
+  scroll-margin-top: 16px;
+}
+.tabnum {
+  min-width: 44px;
+  min-height: 40px;
+  padding: 8px;
+  background: white;
+  border-color: var(--line);
+}
+.tabnum.active {
+  background: var(--brand);
+  color: white;
+}
+.problem-tabs > span {
+  margin-right: 8px;
+}
+input,
+select,
+textarea {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid #b8bdc9;
+  border-radius: 8px;
+  padding: 8px 12px;
+  min-height: 44px;
+  display: block;
+  background: white;
+  margin-top: 4px;
+}
+label {
+  display: block;
+  font-size: 15px;
+  font-weight: 500;
+  margin: 12px 0;
+  min-width: 0;
+}
+label input,
+label select {
+  font-weight: 400;
+  font-size: 16px;
+}
+pre,
+textarea,
+.traceSrc {
+  font:
+    15px/1.6 ui-monospace,
+    Menlo,
+    monospace;
+  white-space: pre;
+  overflow: auto;
+  background: var(--code);
+  color: #f4f7ff;
+  border-radius: 8px;
+  margin: 12px 0 16px;
+  padding: 16px;
+  tab-size: 2;
+  max-width: 100%;
+}
+textarea {
+  resize: vertical;
+  min-height: 72px;
+}
+#code,
+#first {
+  min-height: 304px;
+}
+#input,
+.sample pre,
+#result,
+.workbench textarea {
+  background: var(--soft);
+  color: var(--ink);
+}
+.sample {
+  gap: 12px;
+  font-size: 14px;
+}
+.sample pre {
+  margin-top: 4px;
+}
+#result,
+.io-frame pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+#result[data-tone="pass"],
+.io-frame .hit,
+.watch .updated {
+  background: #d6f6e8;
+  color: var(--success);
+}
+#result[data-tone="error"],
+#result[data-tone="retry"] {
+  background: #fff2e7;
+  color: #8e3811;
+}
+.stephelp small {
+  display: block;
+  margin: 8px 0;
+}
+.stephelp {
+  margin-bottom: 16px;
+}
+.stephelp .io-lab {
+  padding: 0;
+}
+#solution:not(:empty) {
+  margin-top: 20px;
+}
+.filters {
+  grid-template-columns: 2fr 1.5fr 1fr auto;
+  gap: 16px;
+  align-items: end;
+  padding: 16px 20px;
+}
+.filters label {
+  margin: 0;
+}
+.bank-group {
+  margin-bottom: 16px;
+}
+.bank > .line p {
+  margin: 0;
+}
+#value {
+  width: 88px;
+  margin: 0;
+}
+.lane {
+  padding: 20px 0 12px;
+  border-top: 1px solid var(--line);
+  margin-top: 20px;
+}
+.blocks {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+.blocks span {
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  font-size: 20px;
+  background: var(--soft);
+}
+.blocks .hot {
+  background: var(--brand);
+  color: white;
+}
+dialog {
+  max-width: min(440px, 94vw);
+  box-shadow: 0 8px 24px #0001;
+}
+dialog::backdrop {
+  background: #11182766;
+}
+.close {
+  float: right;
+}
+#toast:not(:empty) {
+  position: fixed;
+  inset: auto 16px 24px;
+  margin: auto;
+  width: max-content;
+  max-width: calc(100% - 32px);
+  padding: 12px 16px;
+  background: var(--code);
+  color: white;
+  z-index: 1100;
+  border-radius: 8px;
+}
+.lesson-deck {
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  margin: 16px 0;
+}
+.lesson-deck img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16/9;
+}
+.lesson-deck footer {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 8px;
+  background: white;
+}
+.lesson-deck a {
+  margin-left: auto;
+  color: var(--brand);
+}
+.replay {
+  margin: 16px 0 24px;
+  min-width: 0;
+}
+.replay input[type="range"] {
+  width: 100%;
+  accent-color: var(--brand);
+  padding: 0;
+}
+.traceSrc {
+  background: var(--code);
+  color: #dddff3;
+  white-space: pre;
+  overflow: auto;
+  font: 14px/1.8 monospace;
+  border-radius: 12px;
+  padding: 8px 0;
+  min-height: 132px;
+  margin: 12px 0;
+}
+.traceSrc div {
+  min-width: 100%;
+  width: max-content;
+  padding-right: 12px;
+}
+.traceSrc .hit {
+  color: white;
+  background: var(--brand);
+}
+.traceSrc small {
+  display: inline-block;
+  text-align: right;
+  width: 36px;
+  margin-right: 12px;
+  color: #c0bbed;
+  font: 12px monospace;
+}
+.watch {
+  max-height: 244px;
+  overflow: auto;
+  padding: 8px 0;
+  font: 14px/1.6 monospace;
+}
+.watch div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 8px;
+}
+.watch b {
+  min-width: 40px;
+  color: var(--brand);
+}
+.watch span {
+  background: var(--soft);
+  padding: 4px 8px;
+  border-radius: 5px;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+.watch small {
+  font: 12px monospace;
+  color: inherit;
+  opacity: 0.68;
+  margin-right: 8px;
+  vertical-align: super;
+}
+.watch .updated {
+  color: #07583e;
+  background: #c4f4df;
+}
+.readout {
+  font-weight: 600;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.lesson-deck.expanded {
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: var(--code);
+}
+.lesson-deck.expanded img {
+  object-fit: contain;
+  min-height: 0;
+  flex: 1;
+}
+.lesson-deck.expanded footer {
+  justify-content: center;
+  gap: 8px;
+}
+.lesson-deck.expanded a {
+  margin: 0;
+}
+body:has(.lesson-deck.expanded) {
+  overflow: hidden;
+}
+
+.review-task {
+  max-width: 704px;
+  margin: 24px auto;
+}
+.io-lab,
+.workbench {
+  margin-block: 16px;
+}
+.io-inputs,
+.io-vars {
+  gap: 8px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 100px), 1fr));
+  align-items: end;
+}
+.io-vars span,
+.io-out {
+  background: white;
+  border: 1px solid var(--line);
+  padding: 8px 12px;
+  overflow-wrap: anywhere;
+}
+.io-out {
+  margin-top: 8px;
+}
+.io-vars b {
+  display: block;
+  font-size: 20px;
+}
+.io-frame p {
+  min-height: 48px;
+}
+.workbench {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+}
+.workbench label,
+.workbench textarea {
+  margin: 0;
+}
+.preview .traceSrc {
+  display: none;
+}
+.replay [role="status"],
+.watch > div {
+  overflow-wrap: anywhere;
+}
+.replay input[type="range"] {
+  border: 0;
+  background: none;
+}
+.viz-controls button {
+  padding: 8px;
+}
+
+.lesson-deck button,
+.lesson-deck a {
+  padding: 8px;
+}
+.lesson-deck.expanded img {
+  height: 0;
+}
+@media (max-width: 1040px) {
+  main,
+  nav {
+    padding-inline: 20px;
+  }
+  .layout {
+    grid-template-columns: 248px minmax(0, 1fr);
+    gap: 20px;
+  }
+  .intro {
+    padding: 24px;
+    width: 54%;
+  }
+  .hero canvas {
+    object-position: 65% 50%;
+    mask-image: linear-gradient(90deg, transparent 36%, black 64%);
+  }
+  .journey {
+    gap: 4px 16px;
+  }
+  .journey .actions {
+    width: 100%;
+  }
+  .tabs button {
+    padding-inline: 8px;
+  }
+  .task {
+    gap: 8px;
+  }
+  .filters {
+    grid-template-columns: 1fr 1fr;
+  }
+  .tally {
+    display: none;
+  }
+}
+@media (max-width: 840px) {
+  nav {
+    flex-wrap: wrap;
+    gap: 0;
+    padding-top: 4px;
+  }
+  .tabs {
+    order: 3;
+    flex: 1 0 100%;
+    justify-content: center;
+    padding-bottom: 8px;
+  }
+  .layout,
+  .split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  aside.card {
+    position: static;
+  }
+  .picker {
+    display: block;
+    margin: 0;
+  }
+  .worlds {
+    display: none;
+  }
+  .to-code {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    text-decoration: none;
+    font-size: 15px;
+    padding: 8px;
+  }
+  .world h2 {
+    font-size: 24px;
+  }
+  .world > .line {
+    align-items: start;
+  }
+  .intro {
+    width: 60%;
+  }
+  .hero canvas {
+    object-position: 56% center;
+    mask-image: linear-gradient(90deg, transparent 40%, black 66%);
+  }
+  .tally {
+    display: flex;
+  }
+}
+@media (max-width: 680px) {
+  main,
+  nav {
+    padding-inline: 16px;
+  }
+  main {
+    padding-block: 16px 40px;
+  }
+  .logo {
+    font-size: 20px;
+  }
+  .logo canvas {
+    width: 40px;
+    height: 40px;
+  }
+  .logo b,
+  .tally {
+    display: none;
+  }
+  .tabs {
+    justify-content: space-between;
+    gap: 0;
+    padding: 4px 0 8px;
+  }
+  .tabs button {
+    font-size: 14px;
+    padding: 8px;
+    min-height: 44px;
+  }
+  .account button {
+    max-width: 40vw;
+    padding: 8px;
+  }
+  h1 {
+    font-size: 28px;
+  }
+  h2,
+  .world h2 {
+    font-size: 22px;
+  }
+  h3 {
+    font-size: 18px;
+  }
+  .hero {
+    flex-direction: column;
+    border-radius: 16px;
+    min-height: 0;
+  }
+  .intro {
+    width: 100%;
+    padding: 20px 16px 12px;
+  }
+  .hero h1 {
+    font-size: 30px;
+  }
+  .hero p {
+    font-size: 16px;
+    margin-bottom: 12px;
+  }
+  .hero canvas {
+    order: 2;
+    position: relative;
+    width: 100%;
+    height: auto;
+    display: block;
+    mask-image: linear-gradient(0deg, black 64%, transparent);
+    margin-top: 0;
+    object-fit: contain;
+  }
+  .hero .actions {
+    gap: 8px;
+  }
+  button,
+  .shortcuts a {
+    padding: 8px 12px;
+    min-height: 44px;
+  }
+  .card,
+  .journey,
+  .finale,
+  .review-task {
+    padding: 16px;
+  }
+  .layout {
+    margin-top: 16px;
+    gap: 20px;
+  }
+  .world > .line {
+    display: block;
+  }
+  .world h2 {
+    margin: 4px 0;
+  }
+  .world > .line > small {
+    display: none;
+  }
+  .finale {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .finale div {
+    flex-basis: 72%;
+  }
+  .finale button {
+    width: 100%;
+  }
+  .journey > .line {
+    flex-wrap: wrap;
+  }
+  .journey .actions {
+    gap: 8px;
+  }
+  .journey {
+    column-gap: 12px;
+  }
+  .stl-tools {
+    display: grid;
+    grid-template-columns: 72px 1fr 1fr;
+  }
+  .stl-tools button {
+    padding: 8px 4px;
+  }
+  .stl-tools button:last-child {
+    grid-column: 1/-1;
+    justify-self: start;
+  }
+  .milestones {
+    gap: 2px;
+  }
+  .journey summary {
+    padding-block: 12px;
+  }
+  .skillset {
+    grid-template-columns: 1fr;
+  }
+  .row {
+    padding: 12px 8px;
+    gap: 12px;
+  }
+  .row:not(:last-child)::after {
+    left: 32px;
+  }
+  .row small,
+  .task small {
+    font-size: 13px;
+  }
+  .row strong {
+    font-size: 17px;
+  }
+  .task {
+    display: grid;
+    grid-template-columns: 24px 1fr 56px;
+    gap: 0 8px;
+    padding: 12px 0;
+  }
+  .task .index,
+  .task .score {
+    grid-row: 1/3;
+  }
+  .task .score {
+    grid-column: 3;
+    width: auto;
+  }
+  .task small {
+    grid-column: 2;
+  }
+  .shortcuts {
+    gap: 4px;
+  }
+  .shortcuts a,
+  .lesson-deck button,
+  .lesson-deck a {
+    font-size: 14px;
+    padding-inline: 8px;
+  }
+  .problem-tabs {
+    gap: 4px;
+  }
+  .problem-tabs > span {
+    width: 100%;
+    font-size: 14px;
+  }
+  .tabnum {
+    flex: 1;
+    min-width: 36px;
+    gap: 0;
+    padding: 4px;
+  }
+  .tabnum svg {
+    width: 16px;
+  }
+  .filters {
+    gap: 8px;
+  }
+  .filters label:first-child,
+  .filters label:nth-child(2) {
+    grid-column: 1/-1;
+  }
+  .bank > .line {
+    flex-wrap: wrap;
+    margin-top: 12px;
+  }
+  .bank > .line .actions {
+    margin: 0 0 12px;
+  }
+  pre,
+  textarea,
+  .traceSrc {
+    font-size: 14px;
+    padding: 12px;
+  }
+  textarea {
+    font-size: 16px;
+  }
+  #code,
+  #first {
+    min-height: 260px;
+  }
+  .io-lab,
+  .stephelp {
+    padding: 12px;
+  }
+  .viz-controls {
+    gap: 4px;
+  }
+  .viz-controls button {
+    padding: 8px;
+  }
+  .lesson-deck a {
+    margin-left: 0;
+  }
+  .line {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 380px) {
+  main,
+  nav {
+    padding-inline: 12px;
+  }
+  .stl-tools {
+    grid-template-columns: 1fr 1fr;
+  }
+  .stl-tools #value {
+    grid-column: 1/-1;
+    width: 100%;
+  }
+  .hero button,
+  .tabs button,
+  .shortcuts a {
+    padding-inline: 4px;
+    font-size: 14px;
+  }
+  .hero h1 {
+    font-size: 26px;
+  }
+  .hero button svg {
+    display: none;
+  }
+  .row svg {
+    display: none;
+  }
+  .account button {
+    max-width: 38vw;
+  }
+  .account button svg {
+    display: none;
+  }
+  .tabs button {
+    font-size: 13px;
+  }
+  .sample {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  button,
+  a {
+    transition: none;
+  }
+}
+
+.primer, .warmup {
+  margin: 1rem 0;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.primer summary, .warmup summary { cursor: pointer; font-weight: 600; }
+.warmup .actions { display: flex; flex-wrap: wrap; gap: .6rem; }
+.warmup input { flex: 1 1 8rem; min-width: 0; width: 8rem; }
+.warmup h3 { margin: .5rem 0; }
+.warmup [role=status]:not(:empty), .editor-tip {
+  padding: .75rem;
+  border-radius: 8px;
+  background: var(--soft);
+}
+#why button { margin-top: .65rem; }
+.tabs{overflow-x:auto;flex-wrap:nowrap}
+.tabs button{white-space:nowrap}
+.school{max-width:1100px}
+.school.welcome{max-width:540px;margin:5vh auto}
+.school .card{margin-block:16px;display:block;padding:clamp(16px,3vw,30px)}
+.school .line,.school .actions{flex-wrap:wrap;gap:16px}
+.school form.actions{align-items:end}
+.school form:not(.actions),.school label{display:grid;gap:6px}
+.school form:not(.actions){gap:18px;margin-block:16px}
+.school .actions{margin-block:12px}
+.school label{max-width:100%;min-width:0}
+.school :is(input,select){min-width:0;max-width:100%;border:1px solid #bfc3cf;border-radius:8px;background:white;padding:9px;font:inherit;color:inherit}
+.school input[type=checkbox]{width:20px;height:20px}
+.school .choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,275px),1fr));gap:8px}
+.school .choices label{display:flex;align-items:center;cursor:pointer}
+.school .wide{overflow-x:auto}
+.school table{width:100%;border-collapse:collapse;text-align:left;white-space:nowrap}
+.school :is(th,td){padding:10px;border-bottom:1px solid var(--line)}
+.school :is(strong,thead){color:var(--brand)}
+.school h1{margin:10px 0;font-size:clamp(26px,4vw,36px)}
+.school [role=alert]{color:#992424}
+.school summary{cursor:pointer;font-weight:600}
+.school :is(h2,button){overflow-wrap:anywhere}

@@ -1,0 +1,74 @@
+[
+ {
+  "lines": [
+   "4\ta=0",
+   "5\ta=3",
+   "6\ta=3\tb=0",
+   "7\ta=3\tb=5",
+   "8\ta=3\tb=5\tc=0",
+   "9\ta=3\tb=5\tc=8",
+   "10\ta=3\tb=5\tc=8\td=0",
+   "11\ta=3\tb=5\tc=8\td=4",
+   "12\ta=3\tb=5\tc=8\td=4\te=0",
+   "13\ta=3\tb=5\tc=8\td=4\te=6",
+   "14\ta=3\tb=5\tc=8\td=4\te=6\tf=0",
+   "15\ta=3\tb=5\tc=8\td=4\te=6\tf=9",
+   "16\ta=3\tb=5\tc=8\td=4\te=6\tf=9\tpeople=12",
+   "17\ta=3\tb=5\tc=8\td=4\te=6\tf=9\tpeople=12\tseats=3",
+   "18\ta=3\tb=5\tc=8\td=4\te=6\tf=9\tpeople=12\tseats=3\tincome=68",
+   "19\ta=3\tb=5\tc=8\td=4\te=6\tf=9\tpeople=12\tseats=3\tincome=68\tnet=59",
+   "20\ta=3\tb=5\tc=8\td=4\te=6\tf=9\tpeople=12\tseats=3\tincome=68\tnet=59",
+   "21\ta=3\tb=5\tc=8\td=4\te=6\tf=9\tpeople=12\tseats=3\tincome=68\tnet=59"
+  ],
+  "sample": "3 5 8 4 6 9",
+  "answer": "3 68 59"
+ },
+ {
+  "lines": [
+   "4\ta=0",
+   "5\ta=2",
+   "6\ta=2\tb=0",
+   "7\ta=2\tb=9",
+   "8\ta=2\tb=9\tc=0",
+   "9\ta=2\tb=9\tc=1",
+   "10\ta=2\tb=9\tc=1\td=0",
+   "11\ta=2\tb=9\tc=1\td=8",
+   "12\ta=2\tb=9\tc=1\td=8\te=0",
+   "13\ta=2\tb=9\tc=1\td=8\te=3",
+   "14\ta=2\tb=9\tc=1\td=8\te=3\tf=0",
+   "15\ta=2\tb=9\tc=1\td=8\te=3\tf=7",
+   "16\ta=2\tb=9\tc=1\td=8\te=3\tf=7\tpeople=9",
+   "17\ta=2\tb=9\tc=1\td=8\te=3\tf=7\tpeople=9\tseats=9",
+   "18\ta=2\tb=9\tc=1\td=8\te=3\tf=7\tpeople=9\tseats=9\tincome=19",
+   "19\ta=2\tb=9\tc=1\td=8\te=3\tf=7\tpeople=9\tseats=9\tincome=19\tnet=12",
+   "20\ta=2\tb=9\tc=1\td=8\te=3\tf=7\tpeople=9\tseats=9\tincome=19\tnet=12",
+   "21\ta=2\tb=9\tc=1\td=8\te=3\tf=7\tpeople=9\tseats=9\tincome=19\tnet=12"
+  ],
+  "sample": "2 9 1 8 3 7",
+  "answer": "9 19 12"
+ },
+ {
+  "lines": [
+   "4\ta=0",
+   "5\ta=10",
+   "6\ta=10\tb=0",
+   "7\ta=10\tb=1",
+   "8\ta=10\tb=1\tc=0",
+   "9\ta=10\tb=1\tc=10",
+   "10\ta=10\tb=1\tc=10\td=0",
+   "11\ta=10\tb=1\tc=10\td=1",
+   "12\ta=10\tb=1\tc=10\td=1\te=0",
+   "13\ta=10\tb=1\tc=10\td=1\te=10",
+   "14\ta=10\tb=1\tc=10\td=1\te=10\tf=0",
+   "15\ta=10\tb=1\tc=10\td=1\te=10\tf=1",
+   "16\ta=10\tb=1\tc=10\td=1\te=10\tf=1\tpeople=11",
+   "17\ta=10\tb=1\tc=10\td=1\te=10\tf=1\tpeople=11\tseats=-1",
+   "18\ta=10\tb=1\tc=10\td=1\te=10\tf=1\tpeople=11\tseats=-1\tincome=109",
+   "19\ta=10\tb=1\tc=10\td=1\te=10\tf=1\tpeople=11\tseats=-1\tincome=109\tnet=108",
+   "20\ta=10\tb=1\tc=10\td=1\te=10\tf=1\tpeople=11\tseats=-1\tincome=109\tnet=108",
+   "21\ta=10\tb=1\tc=10\td=1\te=10\tf=1\tpeople=11\tseats=-1\tincome=109\tnet=108"
+  ],
+  "sample": "10 1 10 1 10 1",
+  "answer": "-1 109 108"
+ }
+]

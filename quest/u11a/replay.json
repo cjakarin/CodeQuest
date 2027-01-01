@@ -1,0 +1,36 @@
+[
+  {
+    "lines": [
+      "7\ts=[A A B B A]",
+      "8\ts=[A A B B A]\tc=0",
+      "11\ts=[A A B B A]\tc=1\tx=A",
+      "11\ts=[A A B B A]\tc=2\tx=A",
+      "11\ts=[A A B B A]\tc=3\tx=A",
+      "14\ts=[A A B B A]\tc=3"
+    ],
+    "answer": "3",
+    "sample": "AABBA"
+  },
+  {
+    "lines": [
+      "7\ts=[B A]",
+      "8\ts=[B A]\tc=0",
+      "11\ts=[B A]\tc=1\tx=A",
+      "14\ts=[B A]\tc=1"
+    ],
+    "answer": "1",
+    "sample": "BA"
+  },
+  {
+    "lines": [
+      "7\ts=[A A A B B B]",
+      "8\ts=[A A A B B B]\tc=0",
+      "11\ts=[A A A B B B]\tc=1\tx=A",
+      "11\ts=[A A A B B B]\tc=2\tx=A",
+      "11\ts=[A A A B B B]\tc=3\tx=A",
+      "14\ts=[A A A B B B]\tc=3"
+    ],
+    "answer": "3",
+    "sample": "AAABBB"
+  }
+]

@@ -1,0 +1,63 @@
+[
+  {
+    "lines": [
+      "6\tn=5",
+      "7\tn=5\tbest=-1\tpos=0",
+      "9\tn=5\tbest=-1\tpos=0\ti=1",
+      "10\tn=5\tbest=-1\tpos=0\ti=1\tx=50",
+      "12\tn=5\tbest=50\tpos=0\ti=1\tx=50",
+      "13\tn=5\tbest=50\tpos=1\ti=1\tx=50",
+      "9\tn=5\tbest=50\tpos=1\ti=2",
+      "10\tn=5\tbest=50\tpos=1\ti=2\tx=49",
+      "9\tn=5\tbest=50\tpos=1\ti=3",
+      "10\tn=5\tbest=50\tpos=1\ti=3\tx=80",
+      "12\tn=5\tbest=80\tpos=1\ti=3\tx=80",
+      "13\tn=5\tbest=80\tpos=3\ti=3\tx=80",
+      "9\tn=5\tbest=80\tpos=3\ti=4",
+      "10\tn=5\tbest=80\tpos=3\ti=4\tx=80",
+      "9\tn=5\tbest=80\tpos=3\ti=5",
+      "10\tn=5\tbest=80\tpos=3\ti=5\tx=2",
+      "16\tn=5\tbest=80\tpos=3"
+    ],
+    "answer": "3",
+    "sample": "5\n50 49 80 80 2"
+  },
+  {
+    "lines": [
+      "6\tn=2",
+      "7\tn=2\tbest=-1\tpos=0",
+      "9\tn=2\tbest=-1\tpos=0\ti=1",
+      "10\tn=2\tbest=-1\tpos=0\ti=1\tx=4",
+      "12\tn=2\tbest=4\tpos=0\ti=1\tx=4",
+      "13\tn=2\tbest=4\tpos=1\ti=1\tx=4",
+      "9\tn=2\tbest=4\tpos=1\ti=2",
+      "10\tn=2\tbest=4\tpos=1\ti=2\tx=4",
+      "16\tn=2\tbest=4\tpos=1"
+    ],
+    "answer": "1",
+    "sample": "2\n4 4"
+  },
+  {
+    "lines": [
+      "6\tn=6",
+      "7\tn=6\tbest=-1\tpos=0",
+      "9\tn=6\tbest=-1\tpos=0\ti=1",
+      "10\tn=6\tbest=-1\tpos=0\ti=1\tx=50",
+      "12\tn=6\tbest=50\tpos=0\ti=1\tx=50",
+      "13\tn=6\tbest=50\tpos=1\ti=1\tx=50",
+      "9\tn=6\tbest=50\tpos=1\ti=2",
+      "10\tn=6\tbest=50\tpos=1\ti=2\tx=49",
+      "9\tn=6\tbest=50\tpos=1\ti=3",
+      "10\tn=6\tbest=50\tpos=1\ti=3\tx=50",
+      "9\tn=6\tbest=50\tpos=1\ti=4",
+      "10\tn=6\tbest=50\tpos=1\ti=4\tx=2",
+      "9\tn=6\tbest=50\tpos=1\ti=5",
+      "10\tn=6\tbest=50\tpos=1\ti=5\tx=1",
+      "9\tn=6\tbest=50\tpos=1\ti=6",
+      "10\tn=6\tbest=50\tpos=1\ti=6\tx=0",
+      "16\tn=6\tbest=50\tpos=1"
+    ],
+    "answer": "1",
+    "sample": "6\n50 49 50 2 1 0"
+  }
+]

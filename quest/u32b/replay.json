@@ -1,0 +1,59 @@
+[
+  {
+    "lines": [
+      "6\ta=18\tb=24",
+      "7\ta=18\tb=24\tx=18\ty=24",
+      "9\ta=18\tb=24\tx=18\ty=24\tr=18",
+      "10\ta=18\tb=24\tx=24\ty=24\tr=18",
+      "11\ta=18\tb=24\tx=24\ty=18\tr=18",
+      "9\ta=18\tb=24\tx=24\ty=18\tr=6",
+      "10\ta=18\tb=24\tx=18\ty=18\tr=6",
+      "11\ta=18\tb=24\tx=18\ty=6\tr=6",
+      "9\ta=18\tb=24\tx=18\ty=6\tr=0",
+      "10\ta=18\tb=24\tx=6\ty=6\tr=0",
+      "11\ta=18\tb=24\tx=6\ty=0\tr=0",
+      "13\ta=18\tb=24\tx=6\ty=0\tnextTime=72",
+      "14\ta=18\tb=24\tx=6\ty=0\tnextTime=72"
+    ],
+    "answer": "72",
+    "sample": "18 24"
+  },
+  {
+    "lines": [
+      "6\ta=7\tb=11",
+      "7\ta=7\tb=11\tx=7\ty=11",
+      "9\ta=7\tb=11\tx=7\ty=11\tr=7",
+      "10\ta=7\tb=11\tx=11\ty=11\tr=7",
+      "11\ta=7\tb=11\tx=11\ty=7\tr=7",
+      "9\ta=7\tb=11\tx=11\ty=7\tr=4",
+      "10\ta=7\tb=11\tx=7\ty=7\tr=4",
+      "11\ta=7\tb=11\tx=7\ty=4\tr=4",
+      "9\ta=7\tb=11\tx=7\ty=4\tr=3",
+      "10\ta=7\tb=11\tx=4\ty=4\tr=3",
+      "11\ta=7\tb=11\tx=4\ty=3\tr=3",
+      "9\ta=7\tb=11\tx=4\ty=3\tr=1",
+      "10\ta=7\tb=11\tx=3\ty=3\tr=1",
+      "11\ta=7\tb=11\tx=3\ty=1\tr=1",
+      "9\ta=7\tb=11\tx=3\ty=1\tr=0",
+      "10\ta=7\tb=11\tx=1\ty=1\tr=0",
+      "11\ta=7\tb=11\tx=1\ty=0\tr=0",
+      "13\ta=7\tb=11\tx=1\ty=0\tnextTime=77",
+      "14\ta=7\tb=11\tx=1\ty=0\tnextTime=77"
+    ],
+    "answer": "77",
+    "sample": "7 11"
+  },
+  {
+    "lines": [
+      "6\ta=9\tb=9",
+      "7\ta=9\tb=9\tx=9\ty=9",
+      "9\ta=9\tb=9\tx=9\ty=9\tr=0",
+      "10\ta=9\tb=9\tx=9\ty=9\tr=0",
+      "11\ta=9\tb=9\tx=9\ty=0\tr=0",
+      "13\ta=9\tb=9\tx=9\ty=0\tnextTime=9",
+      "14\ta=9\tb=9\tx=9\ty=0\tnextTime=9"
+    ],
+    "answer": "9",
+    "sample": "9 9"
+  }
+]

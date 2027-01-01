@@ -1,0 +1,20 @@
+#include <iostream>
+using namespace std;
+int main() {
+  int n = 0;
+  cin >> n;
+  long long answer = 0;
+  long long record = -1;
+  for (int i = 1; i <= n; i++) {
+    long long value = 0;
+    cin >> value;
+    long long current = 0;
+    current = (i * value + 1) / 2;
+    if (current > record) {
+      answer++;
+      record = current;
+    }
+  }
+  cout << answer;
+  return 0;
+}

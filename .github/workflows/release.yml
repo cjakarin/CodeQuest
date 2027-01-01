@@ -1,0 +1,29 @@
+name: Test and release
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: |
+          npm ci --ignore-scripts
+          node curriculum-test.mjs
+          node first-test.mjs
+          node worlds-test.mjs
+          node classroom-test.mjs
+          python3 pack-editions.py
+          cd ..
+          sha256sum -c CodeQuest-Alpha-*.sha256
+      - if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" ../CodeQuest-Alpha-*.zip ../CodeQuest-Alpha-*.sha256 --verify-tag --title "CodeQuest Alpha $GITHUB_REF_NAME" --notes "ดาวน์โหลด Home สำหรับฝึกเอง หรือ Classroom สำหรับห้องเรียน ทั้งสองชุดมีตัวตรวจ C++17 และคู่มือ README.md ดูรายละเอียดที่ https://cjakarin.github.io/CodeQuest/" --generate-notes

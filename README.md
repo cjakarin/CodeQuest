@@ -1,0 +1,31 @@
+# CodeQuest Alpha
+
+เรียน C++17 ภาษาไทยจากโปรแกรมแรกถึงสนามซ้อมค่าย 1 โดย จักริน ชวชาติ
+
+[ลองโจทย์และดูหลักสูตร](https://cjakarin.github.io/CodeQuest/) · [ดาวน์โหลดทั้งสองรุ่น](https://github.com/cjakarin/CodeQuest/releases/latest)
+
+ทั้ง 30 Worlds มี 90 บทเรียนและ 540 โจทย์ พร้อมสไลด์ คำใบ้ 5 ระดับ ภาพจำลองทีละขั้น World Boss และ Grader C++17
+
+| รุ่น | เหมาะกับ | เปิดจากซอร์สหลังติดตั้ง Docker |
+|---|---|---|
+| [Home](HOME.md) | นักเรียนฝึกบนเครื่องส่วนตัว | `docker compose up -d --build` แล้วเปิด http://localhost:3031 |
+| [Classroom](CLASSROOM.md) | ครูมอบหมายงานและติดตามผล | `docker compose -f compose.classroom.yaml up -d --build` แล้วเปิด http://localhost:3032 |
+
+สำหรับ Classroom ที่เปิดจากซอร์ส ให้รัน `docker compose -f compose.classroom.yaml exec web node setup.mjs` เพื่อสร้างรหัสตั้งผู้ดูแลคนแรก หากดาวน์โหลด ZIP แยกรุ่น ให้ทำตาม README ใน ZIP
+
+ข้อมูลผู้เรียนเก็บคนละ volume ระหว่างสองรุ่น อย่าลบ volume ตอนอัปเกรด ระบบเหมาะกับกลุ่มทดลองที่ไว้ใจได้ หลีกเลี่ยงการเปิดตัวตรวจสู่สาธารณะ ซอร์สรวมเฉลยและชุดตรวจ ใช้สำหรับการฝึกซ้อม
+
+## ตรวจสอบและออกรุ่น
+
+ใช้ Node.js 24 และ Python 3 จากโฟลเดอร์หลัก
+
+```sh
+npm ci
+node curriculum-test.mjs
+node first-test.mjs
+node worlds-test.mjs
+node classroom-test.mjs
+python3 pack-editions.py
+```
+
+เมื่อ push tag รูปแบบ v0.1.0 ระบบ Actions จะตรวจ สร้าง ZIP พร้อม SHA-256 และเผยแพร่ Release หน้าเว็บจาก docs บน main ใช้ลิงก์ดาวน์โหลดรุ่นล่าสุดเสมอ

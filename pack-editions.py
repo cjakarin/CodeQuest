@@ -7,6 +7,7 @@ for label in ('Home','Classroom'):
     school = label == 'Classroom'
     dest = Path('../CodeQuest-Alpha-'+label+'.zip')
     contents = {str(p):p for p in files if not school or p.name != 'pack.py'}
+    contents['README.md'] = contents.pop('HOME.md')
     if school:
         for name in ['classroom.js','public/classroom-ui.js','setup.mjs','classroom-test.mjs']:
             contents[name] = Path(name)

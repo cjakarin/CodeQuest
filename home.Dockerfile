@@ -8,7 +8,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends python3 && rm -
 WORKDIR /app
 COPY package*.json ./
 RUN npm ci --omit=dev --ignore-scripts --no-audit --no-fund
-COPY . .
+COPY --chown=node:node . .
 USER node
 ENV PORT=3030 DB=/data/alpha.sqlite HOST=0.0.0.0 JUDGE_SOCKET=/channel/judge.sock
 CMD ["node","server.js"]

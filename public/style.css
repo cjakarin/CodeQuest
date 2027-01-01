@@ -1429,3 +1429,8 @@ body:has(.lesson-deck.expanded) {
 .school [role=alert]{color:#992424}
 .school summary{cursor:pointer;font-weight:600}
 .school :is(h2,button){overflow-wrap:anywhere}
+.school .choices input[type=checkbox]{flex-shrink:0}
+.school .actions > label,.school form,.school select{min-width:0;max-width:100%}
+.school .actions > label{overflow-wrap:anywhere}
+.school #selection{margin:0;color:var(--secondary)}
+.school.welcome pre{white-space:pre-wrap;overflow-wrap:anywhere}

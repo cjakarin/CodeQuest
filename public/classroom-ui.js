@@ -5,7 +5,8 @@ export function login(main, api, setup) {
   function render(signup) {
     const heading = setup ? "ตั้งผู้ดูแลคนแรก" : signup ? "สมัครบัญชี" : "เข้าสู่ห้องเรียน";
     main.innerHTML = `<section class="card"><div class="logo"><canvas data-art="knight"></canvas>Code<span>Quest</span><b>Classroom</b></div>
- <h1>${heading}</h1><p>${setup ? "ให้ผู้ดูแลเครื่องสร้างรหัสด้วยคำสั่งในคู่มือติดตั้ง รหัสใช้ได้ 15 นาที" : signup ? "บัญชีใหม่เริ่มต้นเป็นนักเรียน ครูขอเปลี่ยนสิทธิ์กับผู้ดูแลได้" : "ใช้บัญชีของโรงเรียนนี้แยกจาก Home"}</p>
+ <h1>${heading}</h1><p>${setup ? "เปิด Terminal ในโฟลเดอร์ Classroom ที่แตกไฟล์ ZIP แล้วรันคำสั่งนี้ รหัสใช้ได้ครั้งเดียวภายใน 15 นาที" : signup ? "บัญชีใหม่เริ่มต้นเป็นนักเรียน ครูขอเปลี่ยนสิทธิ์กับผู้ดูแลได้" : "ใช้บัญชีของโรงเรียนนี้แยกจาก Home"}</p>
+ ${setup ? "<pre>docker compose exec web node setup.mjs</pre><small>ถ้าใช้ซอร์สจาก GitHub ให้ดูคำสั่งใน CLASSROOM.md</small>" : ""}
  <form>${setup ? '<label>รหัสตั้งผู้ดูแล<input type="password" name="setup" required autocomplete="off"></label>' : ""}
  <label>ชื่อผู้ใช้ · 3–24 ตัวอักษร<input required name="name" minlength="3" maxlength="24" autocomplete="username"></label>
  <label>รหัสผ่าน · อย่างน้อย 8 ตัวอักษร<input type="password" required name="password" minlength="8" maxlength="128" autocomplete="${signup ? "new" : "current"}-password"></label>
@@ -38,15 +39,16 @@ const time = (t) =>
     dateStyle: "medium",
     timeStyle: "short",
   });
-export async function mount({ main, api, esc, notify, all }) {
+export async function mount({ main, api, esc, notify, all, units }) {
   const root = document.createElement("div");
   main.replaceChildren(root);
   const task = (id) => all.find((p) => p.id === id);
+  const unit = new Map(units);
   const options = (n) =>
     Array.from(
       { length: 30 },
       (_, i) =>
-        `<option value="${i + 1}" ${i + 1 === n ? "selected" : ""}>World ${String(i + 1).padStart(2, "0")}</option>`,
+        `<option value="${i + 1}" ${i + 1 === n ? "selected" : ""}>World ${String(i + 1).padStart(2, "0")} · ${esc(unit.get(i + 1))}</option>`,
     ).join("");
   const table = (heads, rows) =>
     `<div class="wide"><table><thead><tr>${heads.map((h) => `<th>${h}</th>`).join("")}</tr></thead><tbody>${rows.join("")}</tbody></table></div>`;
@@ -111,7 +113,7 @@ export async function mount({ main, api, esc, notify, all }) {
  <div class="actions"><label>ชื่องาน<input required name="title" maxlength="80"></label><label>ประเภท<select name="kind"><option value="homework">การบ้าน</option><option value="exam">สอบฝึกซ้อม</option></select></label>
  <label>วันและเวลาปิดรับ<input type="datetime-local" name="ends" required></label></div>
  <label>เลือกโจทย์ 1–18 ข้อ<select id="pick">${options(world)}</select></label><div class="choices"></div>
- <button class="primary">เริ่มรับงานทันที</button></form></details>`
+ <p id="selection" role="status"></p><button class="primary">เริ่มรับงานทันที</button></form></details>`
      : ""
  }
  ${r ? `<h2>งานในห้อง · ${esc(r.title)}</h2><p>${d.work.length ? "นับคะแนนสูงสุดต่อข้อที่ส่งในเวลารับงานหลังเข้าห้อง · ขีดหมายถึงยังไม่มีผลตรวจ" : "ยังไม่มีงานที่มอบหมาย"}</p>${d.work.map((w) => assignment(w, staff, d.now)).join("")}` : ""}`;
@@ -125,6 +127,28 @@ export async function mount({ main, api, esc, notify, all }) {
               `<label><input type="checkbox" name="tasks" value="${p.id}"> ${p.slot}. ${esc(p.title)}</label>`,
           )
           .join(""));
+      const choices = root.querySelector(".choices");
+      const count = () => {
+        const n = choices.querySelectorAll("input:checked").length;
+        root.querySelector("#selection").textContent = n
+          ? "เลือก " + n + " ข้อ · คะแนนเต็ม " + n * 100
+          : "เลือกอย่างน้อย 1 ข้อเพื่อเริ่มรับงาน";
+        root.querySelector("form[data-op=assign] button").disabled = !n;
+      };
+      const update = pick.onchange;
+      pick.onchange = () => {
+        if (
+          choices.querySelector("input:checked") &&
+          !confirm("การเปลี่ยน World จะล้างข้อที่เลือกไว้ ต้องการเปลี่ยนหรือไม่")
+        ) {
+          pick.value = choices.dataset.world;
+          return;
+        }
+        choices.dataset.world = pick.value;
+        update();
+        count();
+      };
+      choices.onchange = count;
       pick.onchange();
     }
   }
@@ -139,8 +163,34 @@ export async function mount({ main, api, esc, notify, all }) {
         modal.showModal();
         return;
       }
+      const opened = [...root.querySelectorAll("details")].map((el) => el.open);
+      const draft = root.querySelector("form[data-op=assign]");
+      if (!root.isConnected) return;
+      const keep = next.room === selected && data.op !== "assign";
       render(next);
-      if (detail) root.querySelector(detail).open = true;
+      if (keep) {
+        root
+          .querySelectorAll("details")
+          .forEach((el, i) => (el.open = Boolean(opened[i])));
+        if (draft && root.querySelector("#pick")) {
+          for (const selector of [
+            "[name=title]",
+            "[name=kind]",
+            "[name=ends]",
+            "#pick",
+          ]) {
+            root.querySelector("form[data-op=assign] " + selector).value =
+              draft.querySelector(selector).value;
+          }
+          root.querySelector("#pick").onchange();
+          const chosen = new Set(new FormData(draft).getAll("tasks"));
+          for (const box of root.querySelectorAll(".choices input"))
+            box.checked = chosen.has(box.value);
+          root.querySelector(".choices").onchange();
+        }
+      }
+      if (detail && root.querySelector(detail))
+        root.querySelector(detail).open = true;
     } catch (e) {
       notify(e.message);
     }

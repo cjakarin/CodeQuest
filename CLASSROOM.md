@@ -5,11 +5,11 @@
 ## ติดตั้งจาก ZIP
 
 1. แตกไฟล์แล้วเปิด Terminal ในโฟลเดอร์ที่มี `compose.yaml` ใช้ Docker Desktop หรือ Docker Engine พร้อม Compose v2 และ Linux containers ต้องใช้อินเทอร์เน็ตตอนติดตั้งครั้งแรก
-2. รัน `docker compose up -d --build`
+2. รัน `docker compose up -d --build --wait`
 3. รัน `docker compose exec web node setup.mjs` ที่เครื่องกลาง เก็บรหัสไว้กับผู้ดูแล รหัสมีอายุ 15 นาที ใช้ครั้งเดียว ออกใหม่ได้ก่อนสร้างผู้ดูแลเท่านั้น
 4. เปิด [Classroom](http://localhost:3032) กรอกรหัสที่ได้ ตั้งชื่อและรหัสผ่านของผู้ดูแลคนแรก บัญชีนี้ใช้จัดการครูและทุกห้องได้
 
-ถ้าใช้ซอร์สรวมในโฟลเดอร์ alpha ให้เติม `-f compose.classroom.yaml` หลัง `docker compose` ทุกคำสั่ง เช่น `docker compose -f compose.classroom.yaml up -d --build` หากรัน Node โดยตรง ใช้ Node 24 ติดตั้งด้วย `npm ci` แล้ว `CQ_EDITION=classroom node server.js` และ `node setup.mjs` จากอีก Terminal ในโฟลเดอร์เดียวกัน ตัวตรวจแบบ Node ต้องมี Docker และ image สำหรับตรวจตามที่กำหนดใน judge.js แนะนำใช้ Compose สำหรับติดตั้งใหม่
+ถ้า clone ซอร์สจาก GitHub โดยตรง ให้เติม `-f compose.classroom.yaml` หลัง `docker compose` ทุกคำสั่ง เช่น `docker compose -f compose.classroom.yaml up -d --build --wait` หากรัน Node โดยตรง ใช้ Node 24 ติดตั้งด้วย `npm ci` แล้ว `CQ_EDITION=classroom node server.js` และ `node setup.mjs` จากอีก Terminal ในโฟลเดอร์เดียวกัน ตัวตรวจแบบ Node ต้องมี Docker และ image สำหรับตรวจตามที่กำหนดใน judge.js แนะนำใช้ Compose สำหรับติดตั้งใหม่
 
 ## เริ่มคาบแรก
 
@@ -37,3 +37,9 @@ CLASSROOM_ORIGIN=http://192.168.1.20:3032
 ระบบนี้เหมาะกับการทดลองในกลุ่มที่ไว้ใจได้ ผู้ที่เข้าถึงเว็บสมัครบัญชีได้ มีผู้ตรวจหนึ่งตัว รับรวมได้ 60 งานที่กำลังตรวจและรอคิวในหน่วยความจำ การรีสตาร์ตระหว่างตรวจอาจทำให้งานค้างต้องส่งใหม่ ยังไม่ได้ทดสอบโหลดระดับโรงเรียน ห้ามเปิดสู่สาธารณะหรือใช้ตรวจโค้ดที่ไม่ไว้ใจ การสอบเป็นการซ้อม ผู้เรียนยังเข้าถึงประวัติเดิมหรือสำเนา Home ได้ ห้ามแจกชุดติดตั้งพร้อมข้อมูลผู้ใช้
 
 ตรวจระบบด้วย `node classroom-test.mjs` และ `node worlds-test.mjs` บน Node 24
+
+## ตรวจสอบการติดตั้ง
+
+คำสั่งติดตั้งที่มี `--wait` จะรอทั้งเว็บและตัวตรวจพร้อมก่อนสร้างรหัส Admin ตรวจด้วย `docker compose ps` ทั้ง web และ judge ควรแสดง healthy หากยังเปิดไม่ได้ ให้ดู `docker compose logs --tail 40 web judge` หาก Compose ไม่รู้จัก --wait ให้อัปเดต Docker Desktop หรือปลั๊กอิน Compose
+
+หากใช้ ZIP v0.1.0 แล้วพบ permission denied ที่ /app/package.json ให้แตก ZIP รุ่นใหม่ในโฟลเดอร์ใหม่ คัดลอกเฉพาะ .env ของตนเองถ้ามี แล้วรันคำสั่งติดตั้งอีกครั้งโดยใช้ชื่อโปรเจกต์ Compose เดิมเพื่อใช้ข้อมูลเดิม ห้ามลบ volume

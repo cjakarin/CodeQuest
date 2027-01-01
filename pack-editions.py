@@ -25,8 +25,12 @@ for label in ('Home','Classroom'):
                 archive.writestr(target,p.read_text().replace('node check.mjs','node classroom-test.mjs'))
             else:
                 archive.write(p,target)
+            # writestr defaults to 0600 on Unix. All release members are public files.
+            archive.getinfo(target).external_attr = 0o100644 << 16
     with ZipFile(dest) as archive:
         assert archive.testzip() is None
+        for entry in archive.infolist():
+            assert entry.external_attr >> 16 == 0o100644, entry.filename
         assert (dest.stem+'/classroom.js' in archive.namelist()) == school
     dest.with_suffix('.sha256').write_text(sha256(dest.read_bytes()).hexdigest()+'  '+dest.name+'\n')
     print(dest,dest.stat().st_size,flush=True)

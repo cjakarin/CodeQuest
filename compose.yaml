@@ -15,14 +15,27 @@ services:
       - /tmp:size=32m
     cap_drop: [ALL]
     security_opt: [no-new-privileges:true]
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3030/').then(r=>process.exit(r.ok?0:1))"]
+      interval: 20s
+      start_period: 5s
+      timeout: 5s
+      retries: 3
     depends_on:
-      - judge
+      judge:
+        condition: service_healthy
   judge:
     build:
       context: .
       dockerfile: home.Dockerfile
       target: judge
     network_mode: none
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import socket; socket.socket(socket.AF_UNIX).connect('/channel/judge.sock')"]
+      interval: 20s
+      start_period: 5s
+      timeout: 5s
+      retries: 3
     volumes:
       - channel:/channel
     read_only: true

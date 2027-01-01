@@ -24,7 +24,7 @@ async function schoolPage(){
   main.innerHTML="<p>กำลังเปิดห้องเรียน…</p>";
   document.title="ห้องเรียน · CodeQuest Alpha";
   refresh();
-  await schoolUI.mount({main,api,esc,notify,all:all.filter(p=>p.slot)});
+  await schoolUI.mount({main,api,esc,notify,all:all.filter(p=>p.slot),units:tasks.filter(t=>!t.legacy).map(t=>[t.world,t.unit])});
   window.scrollTo(0,0);
 }
 let state,

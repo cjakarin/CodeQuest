@@ -1,7 +1,7 @@
 from pathlib import Path
 from hashlib import sha256
 from zipfile import ZipFile, ZIP_DEFLATED
-files=[Path(x) for x in '.gitignore .gitattributes revision.json HOME.md QA-Revision.md first-test.mjs worlds-test.mjs curriculum-test.mjs edition.js server.js mastery.js judge.js first-previous.json check.mjs package.json package-lock.json compose.yaml home.Dockerfile .dockerignore home-worker.py runner.py course.json previous.json archive.json course.py readable.py build.py capture.py pack.py'.split()]
+files=[Path(x) for x in '.gitignore .gitattributes revision.json HOME.md COMPLEXITY.md QA-Revision.md first-test.mjs worlds-test.mjs curriculum-test.mjs cost.js cost-test.mjs costs.json astcost.py profile_cost.py edition.js server.js mastery.js judge.js first-previous.json check.mjs package.json package-lock.json compose.yaml home.Dockerfile .dockerignore home-worker.py runner.py course.json previous.json archive.json course.py readable.py build.py capture.py pack.py'.split()]
 if not Path('HOME.md').exists(): files[files.index(Path('HOME.md'))]=Path('README.md')
 files += sorted(Path('forge').glob('*.py'))+[Path('forge')/x for x in ['route.json','baseline.json','revision-search.json','revision-plan.md','first-search.json','first-plan.md','first-novelty-report.md','prior.json','search.json','design.md','novelty-report.md','qa.json']]
 for folder in ['public','slides','quest']:

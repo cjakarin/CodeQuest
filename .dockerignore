@@ -14,3 +14,7 @@
 !first-previous.json
 !revision.json
 !setup.mjs
+
+!astcost.py
+!profile_cost.py
+!costs.json

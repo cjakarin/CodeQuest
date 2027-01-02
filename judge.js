@@ -48,7 +48,12 @@ async function execute(task, code, input, submit, replay = false) {
   );
   const file = (dir, i) =>
     read("quest/" + task.id + "/" + dir + "/" + dir + "." + i, "utf8");
-  const inputs = submit ? cases.map((i) => file("input", i)) : [input];
+  const inputs =
+    replay === "profile"
+      ? input
+      : submit
+        ? cases.map((i) => file("input", i))
+        : [input];
   const name = "quest-" + randomUUID();
   active++;
   try {
@@ -76,7 +81,9 @@ async function execute(task, code, input, submit, replay = false) {
             "/tmp",
             "--entrypoint",
             "python3",
-            process.env.RUNNER_IMAGE || "code-duel-runner:2",
+            replay === "profile"
+              ? process.env.ANALYSIS_IMAGE || "codequest-judge:0.2.0"
+              : process.env.RUNNER_IMAGE || "code-duel-runner:2",
             "-I",
             "-c",
             runner,
@@ -105,6 +112,7 @@ async function execute(task, code, input, submit, replay = false) {
           });
           p.stdin.end(payload);
         });
+    if (replay === "profile") return res;
     if (res.error) return { error: res.error };
     if (!submit) {
       const [status, msg] = res.results[0];

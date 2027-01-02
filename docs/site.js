@@ -68,3 +68,18 @@ document
   .querySelectorAll(".cols a")
   .forEach((a, i) => (a.onclick = () => install(i === 1)));
 install(false);
+const showGrowth = () => {
+  const n = +el("size").value;
+  el("sizeLabel").textContent = n;
+  const pairCount = (n * (n - 1)) / 2;
+  for (const [key, count] of [
+    ["scan", n],
+    ["pairs", pairCount],
+  ]) {
+    el(key).max = Math.max(n, pairCount);
+    el(key).value = count;
+    el(key + "Label").textContent = count.toLocaleString("en-US");
+  }
+};
+el("size").oninput = showGrowth;
+showGrowth();

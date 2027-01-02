@@ -7,6 +7,7 @@ import { readFileSync as read } from "node:fs";
 import { randomBytes, scrypt, timingSafeEqual } from "node:crypto";
 import { promisify } from "node:util";
 import {createMastery} from "./mastery.js";
+import {costs,target} from "./cost.js";
 import { judge } from "./judge.js";
 const hash = promisify(scrypt),
   token = () => randomBytes(32).toString("hex");
@@ -81,7 +82,8 @@ function displayTask(row) {
   return row;
 }
 const problems = tasks.flatMap((t) => t.problems);
-const school=classroom?(await import("./classroom.js")).createClassroom(db,problems,versionKey):null;
+const metrics=costs(db);
+const school=classroom?(await import("./classroom.js")).createClassroom(db,problems,versionKey,metrics):null;
 const labs=JSON.parse(read("quest/labs.json"));
 const traceHeader=read("quest/trace.h","utf8");
 // Scores before hint tracking are retained. Independence can be demonstrated on review.
@@ -117,6 +119,7 @@ async function simulate(id,input,task,problem){
  return {lines:events.trim().split("\n"),answer:answer.trim(),sample:data};
 }
 const assets = {
+  "/efficiency.js":"public/efficiency.js",
   "/first.js":"public/first.js",
   "/coach.js": "public/coach.js",
   "/replay.js": "public/replay.js",
@@ -265,6 +268,13 @@ http
         throw Error("เปิดคำใบ้และเฉลยได้เมื่อจบการสอบ");
       const task = tasks.find((t) => t.id === id);
       const problem = problems.find((p) => p.id === id);
+      if(action==="analysis"){
+        const h=q("select * from history where rowid=? and uid=?").get(body.attempt,uid);
+        if(!h)throw Error("ไม่พบงานส่ง");
+        const record=displayTask(h);
+        if(record.previous || school?.locked(uid,record.task))throw Error("ยังเปิดรายงานนี้ไม่ได้");
+        return json({report:metrics.byAttempt(body.attempt),code:h.code,world:+record.task.slice(1,3)});
+      }
       if(action==="lab" && labs[id]){
         const {code,trials}=labs[id];return json({code,trials});
       }
@@ -284,6 +294,7 @@ http
         if (!problem) throw Error("ไม่พบโจทย์");
         return json({
           ...(problem.hints?{help:foundation.hint(uid,problem,5),mastery:foundation.report(uid)}:{}),
+          reference:target(id),latestCost:metrics.last(uid,versionKey(id))?.time,
           proof: problem.proof,
           code: read("quest/" + id + "/solution.cpp", "utf8"),
           alternative: id.startsWith("z")
@@ -341,13 +352,23 @@ http
             q(
               "update progress set score=max(score,?) where uid=? and task=?",
             ).run(result.score || 0, uid, key);
-            q("insert into history values(?,?,?,?,?)").run(
+            const attempt=q("insert into history values(?,?,?,?,?)").run(
               uid,
               key,
               receivedAt,
               result.score || 0,
               code,
-            );
+            ).lastInsertRowid;
+            if(problem.slot && result.groups){
+              try{
+                const previous=metrics.last(uid,key);
+                const report=await metrics.measure(problem,code,attempt);
+                if(!school?.locked(uid,id)){
+                  result.efficiency=report;
+                  if(previous)result.previous={time:previous.time,runs:previous.runs.map(({n,total})=>({n,total}))};
+                }
+              }catch(error){console.warn("Analysis unavailable",error.name)}
+            }
           }
         }
       }
@@ -372,7 +393,7 @@ http
           .all(uid)
           .map(displayTask),
         history: q(
-          "select * from history where uid=? order by at desc limit 40",
+          "select history.*,c.attempt from history left join cq_cost c on history.rowid=c.attempt where uid=? order by at desc,history.rowid desc limit 40",
         )
           .all(uid)
           .map(displayTask),

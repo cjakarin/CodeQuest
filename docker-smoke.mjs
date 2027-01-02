@@ -99,8 +99,30 @@ for (const edition of ["Home", "Classroom"]) {
       students.map(async (s) => {
         const { result } = await s.call("submit", { id, code, input: "7" });
         assert.equal(result.score, 100);
+        if (school) assert(!result.efficiency);
+        else assert(result.efficiency.runs[0].total > 0);
       }),
     );
+    if (!school) {
+      const code =
+        "#include <iostream>\nint main(){int n; std::cin>>n; long long count=0;\nfor(int i=0;i<n;++i){\n for(int j=0;j<n;++j){\n count++;\n }\n}std::cout<<count;}";
+      const { result } = await students[0].call("submit", {
+        id: "z27p01",
+        code,
+        input: "",
+      });
+      assert.equal(result.efficiency.time, "n²");
+      assert.equal(result.efficiency.runs.at(-1).hits[5], 3600);
+      assert.equal(result.score, 0);
+      const next = await students[0].call("submit", {
+        id: "z27p01",
+        code: readFileSync(join(cwd, "quest/z27p01/solution.cpp"), "utf8"),
+        input: "",
+      });
+      assert.equal(next.result.previous.time, "n²");
+      assert.equal(next.result.efficiency.time, "n");
+      assert.equal(next.result.score, 100);
+    }
     compose("stop");
     compose("up", "-d", "--wait", "--wait-timeout", "120");
     locate();
@@ -119,9 +141,12 @@ for (const edition of ["Home", "Classroom"]) {
         work.results.map((s) => s.score),
         [100, 100],
       );
+      assert.equal(work.results[0].cells[0].efficiency.goal, "1");
       const read = { op: "code", attempt: work.results[0].cells[0].attempt };
       await students[0].call("school", read, true);
       assert.equal((await teacher.call("school", read)).submission.code, code);
+      await students[0].call("analysis", { attempt: read.attempt }, true);
+      assert((await teacher.call("school", read)).efficiency.runs.length);
       await teacher.call("school", { op: "close", work: work.id });
       assert.equal((await students[0].call("solution", { id })).code, code);
     }

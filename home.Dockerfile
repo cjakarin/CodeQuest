@@ -1,6 +1,6 @@
 FROM python:3.12-bookworm AS judge
-RUN g++ --version
-COPY runner.py home-worker.py /
+RUN apt-get update && apt-get install -y --no-install-recommends python3-clang-14 && rm -rf /var/lib/apt/lists/* && g++ --version
+COPY runner.py home-worker.py astcost.py profile_cost.py /
 CMD ["python3","-I","/home-worker.py"]
 
 FROM node:24-bookworm-slim AS web

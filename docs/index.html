@@ -5,7 +5,7 @@
 <body><header><nav><a class="brand" href="./"><canvas data-art="knight" aria-hidden="true"></canvas>Code<span>Quest</span></a>
 <a href="#course">หลักสูตร</a><a href="#setup">วิธีติดตั้ง</a><a href="https://github.com/cjakarin/CodeQuest">GitHub</a></nav></header>
 <main>
-<div class="hero"><div><p class="tag">CodeQuest Alpha · TOI Zero และค่าย 1</p>
+<div class="hero"><div><p class="tag">CodeQuest Alpha v0.2.0 · TOI Zero และค่าย 1</p>
 <h1>เขียน C++<br>จากโปรแกรมแรก<br>ถึงโจทย์ค่าย 1</h1>
 <p>ฝึกทีละขั้นกับ 90 บทเรียนและ 540 โจทย์ภาษาไทย<br>ส่งโค้ดให้ระบบตรวจ หรือลองเปิดคำใบ้ทีละระดับ</p>
 <div class="actions"><a class="primary" href="#download">เลือกรุ่นดาวน์โหลด</a><a href="#preview">ดูหน้าจอจริง</a></div></div>
@@ -17,6 +17,21 @@
 <section id="preview"><h2>ลองดูหนึ่งรอบการฝึก</h2><p>เลือกบทเรียน เขียนโค้ด แล้วตรวจผล ถ้ายังติดอยู่ ลองเปิดคำใบ้ 5 ระดับหรือดูเฉลยทีละขั้น</p>
 <div class="tabs"><button data-img="01-Path.png" aria-pressed="true">เส้นทางเรียน</button><button data-img="07-Grader.png">ตรวจ C++</button><button data-img="06-Replay.png">ดูวิธีคิด</button><button data-img="teacher.png">ห้องเรียนครู</button></div>
 <a id="full" href="01-Path.png"><img id="screen" src="01-Path.png" loading="lazy" alt="เส้นทางเรียน"></a><small>แตะภาพเพื่อเปิดขนาดเต็ม · ภาพจากบัญชีสาธิต</small></section>
+<section id="efficiency">
+<p class="tag">World 19 · วิเคราะห์จำนวนครั้ง</p>
+<h2>ถ้าเพิ่มข้อมูลเป็นสองเท่า ต้องทำงานอีกกี่ครั้ง</h2>
+<p>ลองเปรียบเทียบการอ่านข้อมูลทีละตัวกับการเทียบทุกคู่โดยไม่นับซ้ำ</p>
+<div class="experiment">
+<label for="size">จำนวนสมาชิก n = <output id="sizeLabel">16</output></label>
+<input id="size" type="range" min="2" max="60" value="16">
+<div class="growthRow">อ่านทีละตัว · O(n)<progress aria-label="จำนวนการอ่าน" id="scan" value="16" max="120"></progress><output id="scanLabel">16</output></div>
+<div class="growthRow">เทียบทุกคู่ · O(n²)<progress aria-label="จำนวนคู่" id="pairs" value="120" max="120"></progress><output id="pairLabel">120</output></div>
+<small>เทียบทุกคู่ใช้ n × (n − 1) ÷ 2 ครั้ง แถบใช้สเกลเดียวกันในแต่ละขนาด เป็นตัวอย่างการนับ ไม่ใช่เวลาที่วัดจากเครื่อง</small>
+</div>
+<p>ใน Home และ Classroom เมื่อส่ง C++ ระบบจะแสดงจำนวนครั้งที่ผ่านแต่ละบรรทัดจากชุดทดลอง เมื่อถึง World 19 จะเห็นกราฟและค่าประเมินเวลาและพื้นที่ ครูดูรายงานจากคะแนนของงานที่มอบหมายได้</p>
+<p>Big O เป็นค่าประเมิน ระบบอาจสรุปไม่ได้และไม่หักคะแนนจากผลวิเคราะห์</p>
+<a href="https://github.com/cjakarin/CodeQuest/blob/main/COMPLEXITY.md">อ่านวิธีวัดและข้อจำกัด</a>
+</section>
 <section id="course"><h2>เส้นทางทั้ง 30 Worlds</h2><p>แต่ละ World มี 3 บทเรียนและ 18 โจทย์ ไล่จากอุ่นเครื่องไปถึง World Boss</p><a href="z271.pdf">อ่านสไลด์ Stack ของ World 27 (PDF)</a>
 <div class="worlds"><!--worlds--><details class="world"><summary><span>01</span>โปรแกรมแรกและการรับส่งข้อมูล</summary><ol><li>รับให้ครบ พิมพ์ให้ตรง</li><li>แปลงเรื่องเป็นการคำนวณ</li><li>แยกงานและตรวจข้อผิดพลาด</li></ol></details>
 <details class="world"><summary><span>02</span>ตัวแปรและนิพจน์</summary><ol><li>ตั๋วรถไฟ</li><li>คลังอาหาร</li><li>กรอบสวน</li></ol></details>

@@ -1434,3 +1434,19 @@ body:has(.lesson-deck.expanded) {
 .school .actions > label{overflow-wrap:anywhere}
 .school #selection{margin:0;color:var(--secondary)}
 .school.welcome pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.cost{margin-block:20px;padding:16px;background:var(--soft);border:1px solid var(--line);border-radius:12px;min-width:0;overflow-wrap:anywhere}
+.cost h3,.cost p,.cost summary,.cost .measured{margin:8px 0}
+.cost summary{cursor:pointer;font-weight:500}
+.cost details{margin-block:12px;min-width:0}
+.cost pre.heat{padding:8px 0;max-height:320px;overflow:auto;white-space:pre;font-size:13px}
+.heat span{display:block;min-width:100%;width:max-content;padding-inline:8px}
+.heat .hot{background:#ffdb84;color:#262132}
+.heat .warm{background:#464564;color:white}
+.cost select{max-width:100%;font:inherit;border:1px solid var(--line);background:white;border-radius:8px;padding:4px 8px}
+.cost .growth input,.cost svg{width:100%;display:block;max-height:240px}
+.cost svg text{font:11px out,sans-serif}
+.measures div{display:grid;grid-template-columns:72px 1fr 72px;gap:4px;align-items:center;text-align:right}
+.measures progress{width:100%;min-width:0}
+.cost small{color:var(--secondary);display:block;line-height:1.65}
+dialog:has(.cost){width:min(840px,96vw)}
+.cost.ref{background:white}

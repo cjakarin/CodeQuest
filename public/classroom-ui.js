@@ -1,3 +1,4 @@
+import { paint, summary } from "./efficiency.js";
 export const roles = { admin: "ผู้ดูแลระบบ", teacher: "ครู", student: "นักเรียน" };
 export function login(main, api, setup) {
   document.title = "CodeQuest Classroom";
@@ -58,11 +59,18 @@ export async function mount({ main, api, esc, notify, all, units }) {
   function assignment(w, staff, now) {
     const open = w.ends > now,
       exam = w.kind === "exam";
+    const flagged = w.results.filter((r) =>
+      r.cells.some((c) => c?.efficiency?.compare > 0),
+    );
+    const uncertain = w.results.filter((r) =>
+      r.cells.some((c) => c && c.efficiency?.compare == null),
+    );
     return `<section class="card"><div class="line"><strong>${exam ? "สอบฝึกซ้อม" : "การบ้าน"} · ${open ? "ส่งได้ถึง" : "ปิดแล้ว"} ${time(w.ends)}</strong>${open && staff ? btn("close", w.id, "ปิดรับงาน") : ""}</div>
  <h2>${esc(w.title)}</h2>
  ${exam && open ? "<p>ปิดคำใบ้และเฉลยของข้อที่เลือกจนจบการสอบ</p>" : ""}
  <div class="actions">${w.tasks.map((k, i) => `<button class="soft" data-do="solve:${k}">${i + 1}. ${esc(task(k).title)}</button>`).join("")}</div>
- ${staff ? "<p>กดคะแนนเพื่อดูโค้ดที่ได้คะแนนดีที่สุด</p>" : ""}
+ ${staff ? "<p>กดคะแนนเพื่อดูโค้ดและการทำงานรายบรรทัดของครั้งที่ได้คะแนนดีที่สุด เปรียบเทียบเวลาโดยประมาณกับเฉลยหลัก</p>" : ""}
+ ${staff && w.results.length ? `<label>ดูผลการวิเคราะห์<select class="cost-filter"><option value="all">ทุกคน (${w.results.length})</option><option value="slow">โตเร็วกว่าเป้าหมาย (${flagged.length})</option><option value="unknown">ต้องตรวจเพิ่ม (${uncertain.length})</option></select></label>` : ""}
  ${table(
    [
      "ชื่อ",
@@ -71,7 +79,7 @@ export async function mount({ main, api, esc, notify, all, units }) {
    ],
    w.results.map(
      (r) =>
-       `<tr><th>${esc(r.name)}</th>${r.cells.map((c) => `<td>${!c ? "–" : staff ? btn("code", c.attempt, c.score) : c.score}</td>`).join("")}<td><b>${r.score}</b></td></tr>`,
+       `<tr data-slow="${flagged.includes(r)}" data-unknown="${uncertain.includes(r)}"><th>${esc(r.name)}</th>${r.cells.map((c) => `<td>${!c ? "–" : staff ? btn("code", c.attempt, c.score) + "<br><small>" + summary(c.efficiency) + "</small>" : c.score}</td>`).join("")}<td><b>${r.score}</b></td></tr>`,
    ),
  )}
  </section>`;
@@ -159,6 +167,24 @@ export async function mount({ main, api, esc, notify, all, units }) {
         const modal = document.querySelector("dialog"),
           s = next.submission;
         modal.innerHTML = `<button data-do="close" class="close">ปิด</button><h2>${s.score}/100 · ${time(s.at)}</h2><pre>${esc(s.code)}</pre>`;
+        if (next.efficiency) {
+          const host = document.createElement("div");
+          modal.querySelector("pre").replaceWith(host);
+          paint(
+            host,
+            next.efficiency,
+            s.code,
+            next.efficiency.world,
+            esc,
+            null,
+            true,
+          );
+          if (!next.efficiency.runs.length)
+            host.insertAdjacentHTML(
+              "beforeend",
+              "<pre>" + esc(s.code) + "</pre>",
+            );
+        }
         modal.setAttribute("aria-label", "โค้ดที่ส่งตรวจ");
         modal.showModal();
         return;
@@ -196,6 +222,14 @@ export async function mount({ main, api, esc, notify, all, units }) {
     }
   }
   root.onchange = (e) => {
+    if (e.target.matches(".cost-filter")) {
+      const mode = e.target.value;
+      for (const tr of e.target
+        .closest("section")
+        .querySelectorAll("tbody tr")) {
+        tr.hidden = mode !== "all" && tr.dataset[mode] !== "true";
+      }
+    }
     if (e.target.id === "rooms") change({ room: +e.target.value });
     if (e.target.id === "world") {
       world = +e.target.value;

@@ -1,3 +1,4 @@
+import {paint,reference} from "./efficiency.js";
 import { report, lab, diagnoseFirst } from "./first.js";
 import { coach, diagnose } from "./coach.js";
 import { mountReplay, mountSlides } from "./replay.js";
@@ -370,7 +371,7 @@ function historyPage() {
     (state.history
       .map(
         (h, i) =>
-          `<details class="card"><summary>${esc(h.previous ? "รุ่นก่อน · " + h.previous : all.find((p) => p.id === h.task)?.title || h.task)} · ${h.score}/100　${new Date(h.at).toLocaleString("th-TH", { dateStyle: "medium", timeStyle: "short" })}</summary><pre>${esc(h.code)}</pre>${h.previous ? "" : button("solve:" + h.task, "กลับไปฝึก")}</details>`,
+          `<details class="card"><summary>${esc(h.previous ? "รุ่นก่อน · " + h.previous : all.find((p) => p.id === h.task)?.title || h.task)} · ${h.score}/100　${new Date(h.at).toLocaleString("th-TH", { dateStyle: "medium", timeStyle: "short" })}</summary><pre>${esc(h.code)}</pre>${h.attempt&&!h.previous?button("analysis:"+h.attempt,"ดูประสิทธิภาพ","soft"):""}${h.previous ? "" : button("solve:" + h.task, "กลับไปฝึก")}</details>`,
       )
       .join("") ||
       "<p>ยังไม่มีการส่ง ลองเริ่มจากโจทย์แรกได้เลย</p>" +
@@ -642,12 +643,14 @@ function workbench(root, id, { code, trials }) {
   return () => release?.();
 }
 async function solution() {
-  const { code, trials, alternative, proof, help } = await api("solution", {
+  const { code, trials, alternative, proof, help,reference:ref,latestCost } = await api("solution", {
     id: problem.id,
   });
   if (help) hints(help);
   $("#solution").innerHTML =
     `<div class="split"><section class="card"><h2>ดูการทำงานทีละขั้น</h2><p>${esc(help?.items[2] || problem.hint)}</p><label>ข้อมูลทดลอง<select id="trial">${trials.map((x, i) => `<option value="${i}">ชุดที่ ${i + 1} · ${esc(x.sample.replaceAll("\n", " / "))}</option>`).join("")}</select></label><div class="replay"></div></section><section class="card"><h3>เฉลย C++17</h3>${problem.foundation ? '<p class="quiztext">'+esc(proof)+'</p><details><summary>ทบทวนตัวอย่างทีละขั้น</summary><p class="quiztext">'+esc(help.items[3])+'</p></details>' : ""}${/\dLL\b/.test(code+(alternative||""))?"<p>ตัวอักษร LL หลังตัวเลข เช่น <code>0LL</code> บอก C++ ว่าตัวเลขนั้นมีชนิด <code>long long</code> ค่ายังคงเป็นศูนย์</p>":""}<pre>${esc(code)}</pre>${alternative ? `<details><summary>เฉลยอีกวิธี</summary><pre>${esc(alternative)}</pre></details>` : ""}${nextPractice()}</section></div>`;
+  const comparison=reference(ref,latestCost?{time:latestCost}:null,esc);
+  if(comparison)$("#solution").insertAdjacentHTML("afterbegin",world<19?"<details><summary>อ่านเพิ่ม · Big O ของสองวิธี (World 19)</summary>"+comparison+"</details>":comparison);
   if (problem.foundation && world > 1) {
     stop?.();
     const root = $("#solution .card");
@@ -693,6 +696,14 @@ document.addEventListener("click", async (e) => {
     if(a==="school"&&schoolUI)return await schoolPage();
     if (["push", "pop", "front", "tail", "reset"].includes(a))
       return simulate(a, v);
+    if(a==="analysis"){
+      const data=await api("analysis",{attempt:+v});
+      if(!data.report)throw Error("ไม่มีผลวิเคราะห์");
+      modal.innerHTML=button("close","ปิด","close")+"<div id='cost-history'></div>";
+      paint($("#cost-history"),data.report,data.code,data.world,esc);
+      modal.setAttribute("aria-label","ผลวิเคราะห์โค้ด");
+      modal.showModal();return;
+    }
     if (a === "close") return modal.close();
     if (a === "account" || a === "signup") return account(a === "signup");
     if (a === "logout") {
@@ -782,6 +793,7 @@ document.addEventListener("click", async (e) => {
       document
         .querySelectorAll('[data-do="run"],[data-do="submit"]')
         .forEach((b) => (b.disabled = true));
+      const submitted=$("#code").value;
       const { result: r } = await api(a, {
         id: problem.id,
         code: $("#code").value,
@@ -826,6 +838,11 @@ document.addEventListener("click", async (e) => {
               : "ลองแทนค่าด้วย 100 และ 1 สลับกันเพื่อตรวจกรณีขอบ");
         $("#outcome").innerHTML =
           `<p>ส่ง ${result.attempts} ครั้ง · Mastery ${mastery().value}%</p>${r.score === 100 && problem.slot === 18 ? "<h3>ชนะ World Boss แล้ว</h3>" : ""}${r.score === 100 && mastery().next ? button(mastery().next, mastery().next.startsWith("solve") ? "ฝึกข้อถัดไป" : mastery().next.startsWith("review") ? "ทบทวนวันนี้" : "เรียนต่อ", "primary") : ""} ${button("home", "ดูความก้าวหน้า", "soft")}`;
+        if(r.efficiency){
+          const host=document.createElement("div");
+          $("#outcome").append(host);
+          paint(host,r.efficiency,submitted,world,esc,r.previous);
+        }
         if (problem.slot === 18) {
           $(".finale h3").textContent = mastery().boss
             ? "ผ่านด่านแล้ว"

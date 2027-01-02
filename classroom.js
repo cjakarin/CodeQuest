@@ -8,7 +8,7 @@ const title = (value) => {
     fail("กรอกชื่อ 1–80 ตัวอักษร");
   return value.trim();
 };
-export function createClassroom(db, problems, versionKey) {
+export function createClassroom(db, problems, versionKey, metrics) {
   const q = (sql) => db.prepare(sql);
   db.exec(`
     create table if not exists cq_setup(id integer primary key,digest text,expires integer);
@@ -199,6 +199,7 @@ export function createClassroom(db, problems, versionKey) {
                 w.ends,
               ) || null,
           );
+          if(staff)cells.forEach((c,i)=>{if(c)c.efficiency=metrics.preview(c.attempt,w.tasks[i])});
           return {
             id: s.id,
             name: s.name,
@@ -217,6 +218,7 @@ export function createClassroom(db, problems, versionKey) {
       );
       if (!allowed) fail("ไม่พบงานส่งในห้องนี้");
       return {
+        efficiency:metrics.byAttempt(b.attempt),
         submission: q("select code,score,at from history where rowid=?").get(
           b.attempt,
         ),

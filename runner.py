@@ -8,6 +8,8 @@ import sys
 import tempfile
 
 source, inputs, *flags = json.load(sys.stdin)
+if flags and flags[0]=='profile':
+    os.execv(sys.executable,[sys.executable,'-I','/profile_cost.py',json.dumps([source,inputs],ensure_ascii=False)])
 replay = bool(flags and flags[0])
 binary = os.path.abspath('main')
 cpp = os.path.abspath('main.cpp')

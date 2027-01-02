@@ -78,7 +78,7 @@ const showGrowth = () => {
   ]) {
     el(key).max = Math.max(n, pairCount);
     el(key).value = count;
-    el(key + "Label").textContent = count.toLocaleString("en-US");
+    el(key === "pairs" ? "pairLabel" : "scanLabel").textContent = count.toLocaleString("en-US");
   }
 };
 el("size").oninput = showGrowth;

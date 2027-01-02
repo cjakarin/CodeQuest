@@ -3,6 +3,9 @@ Run in the judge build image with the repository mounted read-only at /src.
 """
 from pathlib import Path
 import json, subprocess, tempfile, re, hashlib
+import sys
+students=Path(sys.argv[1]) if len(sys.argv)>1 else None
+kinds=['student'] if students else ['solution','alternative']
 root=Path('quest').resolve()
 tasks={p['id']:p for t in json.load(open('course.json')) for p in t['problems']}
 assert len(tasks)==540
@@ -20,8 +23,8 @@ for w in range(1,31):
    for kind in ['input','output']:
     assert sorted(f.name for f in (d/kind).glob(kind+'.*'))==[kind+'.%03d'%j for j in range(count)]
    report[key]={'cases':count,'groups':[8,count-8]}
-   for kind in ['solution','alternative']:
-    raw=(d/(kind+'.cpp')).read_text()
+   for kind in kinds:
+    raw=((students/(key+'.cpp')) if students else (d/(kind+'.cpp'))).read_text()
     code=re.sub(r'^#include.*$', '',raw,flags=re.M)
     ns=key+kind
     source.append('namespace '+ns+' {\n'+code+'\n}')
@@ -50,4 +53,4 @@ int main(){
   subprocess.run(['g++','-std=c++17','-O1','all.cpp','-o','verify'],cwd=tmp,check=True,timeout=100)
   subprocess.run(['./verify'],cwd=tmp,check=True,timeout=60)
   print('World',w,'verified',flush=True)
-print('programs',2*len(report),'executions',2*sum(p['cases'] for p in report.values()))
+print('programs',len(kinds)*len(report),'executions',len(kinds)*sum(p['cases'] for p in report.values()))

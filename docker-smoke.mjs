@@ -123,6 +123,17 @@ for (const edition of ["Home", "Classroom"]) {
       assert.equal(next.result.efficiency.time, "n");
       assert.equal(next.result.efficiency.confidence, "estimate");
       assert.equal(next.result.score, 100);
+      // Correct but cubic prefix recomputation must not inherit the reference bound.
+      const sample = execFileSync(
+        "python3", ["-c", "from benchmark.students import source; print(source('z24p02')[0])"],
+        { encoding: "utf8" },
+      );
+      const trial = await students[0].call("submit", {
+        id: "z24p02", code: sample, input: "",
+      });
+      assert.equal(trial.result.score, 100);
+      assert.equal(trial.result.efficiency.confidence, "estimate");
+      assert.equal(trial.result.efficiency.time, "n³");
     }
     compose("stop");
     compose("up", "-d", "--wait", "--wait-timeout", "120");

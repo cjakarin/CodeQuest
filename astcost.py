@@ -253,15 +253,31 @@ class Model:
         v, start = m.groups()
         local.discard(v)
         cond = cond.split("&&")[0]
-        factor = re.fullmatch(v + r"(?:[*/]=[2-9]\d*|>>=1|<<=1)", step)
+        # Normalize common textbook updates before analyzing the trip count.
+        explicit = re.fullmatch(v + r"=" + v + r"([+*/-])([1-9]\d*)", step)
+        if explicit:
+            step = v + explicit[1] + "=" + explicit[2]
+        factor = re.fullmatch(v + r"(?:[*/]=(?:[2-9]|[1-9]\d+)|>>=1|<<=1)", step)
         plus = re.fullmatch(r"(?:\+\+" + v + "|" + v + r"\+\+|" + v + r"\+=\w+)", step)
         minus = re.fullmatch(r"(?:--" + v + "|" + v + r"--|" + v + r"-=\d+)", step)
-        if not (factor or plus or minus):
+        if not (factor or plus or minus) or step in (v + "+=0", v + "-=0"):
             return "unknown"
+        # A != sentinel is safe only for a unit stride towards an exact stop.
+        if cond.startswith(v + "!="):
+            if step not in (v + "++", "++" + v, v + "+=1") or start not in ("0", "1"):
+                return "unknown"
+            stop = cond[len(v) + 2 :]
+            if not re.fullmatch(r"\w+(?:\+1)?", stop):
+                return "unknown"
+            cond = v + "<" + stop
         split = re.fullmatch(r"(.+?)([<>]=?)(.+)", cond)
         if not split and not (factor and cond == v):
             return "unknown"
         lhs, op, end = split.groups() if split else (v, ">", "0")
+        if end == v:
+            lhs, op, end = v, op.translate(str.maketrans("<>", "><")), lhs
+        if (plus and op.startswith(">")) or (minus and op.startswith("<")):
+            return "unknown"
         if not re.search(r"\b" + v + r"\b", lhs):
             return "unknown"
         if re.fullmatch(v + r"\+=\w+", step) and not self.bounded(
@@ -321,6 +337,53 @@ class Model:
                     return "alphabet"
         return "linear"
 
+    def counted_while(self, node, local, offsets):
+        # Require an adjacent initialization and an unconditional final step.
+        # An update behind a branch, a reset or a changing limit is ambiguous.
+        text = self.text(node)
+        if node.kind == "DO_STMT":
+            parts = re.fullmatch(r"do\{(.*)\}while\(([^()]*)\);?", text)
+            if not parts:
+                return "unknown"
+            body, head = parts.groups()
+        else:
+            head, body = header(text)
+        match = re.fullmatch(r"(" + ID + r")([<>]=?|!=)(\w+(?:[+-]\d+)?)", head)
+        if not match or "continue" in body:
+            return "unknown"
+        counter, op, limit = match.groups()
+        init = re.search(
+            r"\b" + counter + r"\s*=\s*(\w+)\s*;\s*$",
+            self.src[: node.start].decode(errors="replace"),
+        )
+        if not init:
+            return "unknown"
+        step = re.search(
+            r"(?:^|[;}])((?:\+\+|--)"
+            + counter
+            + "|"
+            + counter
+            + r"(?:\+\+|--|[+-]=[1-9]\d*|="
+            + counter
+            + r"[+-]1));?$",
+            body,
+        )
+        if not step:
+            return "unknown"
+        for name in [counter] + re.findall(ID, limit):
+            if re.search(
+                r"\b"
+                + name
+                + r"(?:[+*/%-]=|=(?!=)|\+\+|--)|(?:\+\+|--|>>|&)"
+                + name
+                + r"\b",
+                body[: step.start(1)],
+            ):
+                return "unknown"
+        return self.for_loop(
+            counter + "=" + init[1] + ";" + head + ";" + step[1], body, local, offsets
+        )
+
     def while_loop(self, head, body, outer, local):
         if "for(" in body or "while(" in body:
             return "unknown"
@@ -361,6 +424,8 @@ class Model:
             and queue[2] + "=" not in loop
         ):
             return "amortized"
+        # y[left++] consumes one item and advances the same edge as two statements.
+        body = re.sub(r"\[(\w+)\+\+\];?", r"[\1];\1++;", body)
         # The left edge is initialized outside this scan and is never reset.
         for v in re.findall(r"\b(\w+)\+\+;", body):
             if (
@@ -507,7 +572,7 @@ class Model:
             if k == "FOR_STMT":
                 mode = self.for_loop(head, body, local, offsets)
                 # A fixed bound only applies to a counter with the expected update.
-                if mode in {"window", "fixed", "alphabet", "positive-window", "log"}:
+                if mode != "unknown":
                     first = head.split(";")[0].split("=")[0]
                     counter = re.sub(
                         r"^(?:unsigned)?(?:int|longlong|long|size_t|auto)", "", first
@@ -523,8 +588,10 @@ class Model:
                         mode = "unknown"
             elif k == "CXX_FOR_RANGE_STMT":
                 mode = "fixed" if head.rsplit(":", 1)[-1] in self.small else "linear"
-            elif k == "WHILE_STMT":
-                mode = self.while_loop(head, body, outer, local)
+            elif k in ("WHILE_STMT", "DO_STMT"):
+                mode = self.counted_while(n, local, offsets)
+                if mode == "unknown" and k == "WHILE_STMT":
+                    mode = self.while_loop(head, body, outer, local)
             if mode == "positive-window":
                 total = body.split("+=")[0]
                 if not outer or not re.search(

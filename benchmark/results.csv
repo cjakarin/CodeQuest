@@ -1,0 +1,541 @@
+﻿รหัส,ชื่อ,ชุด,รูปแบบ,เคสโจทย์,เวลาเฉลยหลัก,เวลาเฉลยทางเลือก,เกณฑ์จำลอง,v0.2.1,v0.2.2,for มาตรฐาน v0.2.1,for มาตรฐาน v0.2.2,SHA-256
+z01p01,วิทยุทวนเลข,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),4d2535d6c6075cdf9ff5e7a0dd4bfa336e46b43abda48a57dfe02321e9e5b36e
+z01p02,เข็มกลัดอาสา,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),3c5792c3e5061b0b730a49095a1efbf73a73a86c259e90e22644eee6d8b7c142
+z01p03,ประตูกลาง,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),143c60d94626a1a211dd8dd27db17626a538559450b9f7128a8ecdfdf5a4b8e5
+z01p04,ป้ายรถเที่ยวกลับ,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),a2a99267c1a77dd360b13f7d6718367560a9e127d216cd5a2daa5eee5d378b01
+z01p05,สะพานสองฝั่ง,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),09ba858a5f2322a9c034e60179e04ecdab585e0fe4b472ddb1d4cfc4ea17145c
+z01p06,ตรารถไฟ,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),cfa4931a9c9db8664a797bcfa642efab692a3f6515d1ef52c12291e00b0cfaa7
+z01p07,สะสมดาว,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),4531efcd29fd6c8292265f0fd3be4b14405bac503926d250f670a6af25e7d23d
+z01p08,สายวัดหุ่นยนต์,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),8d96afefaf6d0c44af3a25266eaa6f18c57c0bc6bb17bfc3b8f749b567ca7826
+z01p09,ตะกร้าผลไม้,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),3aa615aacaf36c8160808efa59c18713d4931e68c7ecbd7b6ff680cd65f2bc2e
+z01p10,เสาธงริมทาง,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),6ffd2b0682cb6c1a1fa0da9d35943b34ddbda780f506fd5fa9048fec03f6f9ce
+z01p11,รอบสนาม,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),c07e826e505e90b162440817fde3558ec618dcd4152ebf7eb422666bf62c929e
+z01p12,กรอบรูปสีฟ้า,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),a6390774acef72bc4f9b47ab076170fa01be5bab9e4180dba5fbc2a79cb549f3
+z01p13,ห้องเรียนเคลื่อนที่,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),99cbaecea18ef91334aa56fb5dbaa2c0aa8f59591d40eaaa00845fd96c3a99d0
+z01p14,กระบอกลูกแก้ว,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),c9ad38f89518b3dcd2c3416993d10846ea9aac9c3f7bb3d541fd0dbf3f93f41a
+z01p15,เหรียญร้านเกม,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),389dd8f5529adb50fe2d2b0a848d4157655dd3b09482970ca1a836c4fdda63e6
+z01p16,แปลงดอกไม้ต่อกัน,dev,fixed,32,O(1),O(1),O(1),O(1),O(1),O(1),O(1),e4fe80b1121386219d8cfa88c07661c0045c1dbaf409eca4096a392d15287945
+z01p17,โพสต์การ์ดสองเมือง,dev,fixed,32,O(1),O(1),O(1),O(1),O(1),O(1),O(1),2ded273b110e26ba4aded7e8ad99b00254c00daf00230ce02f218d38bf4dc864
+z01p18,รอบสุดท้ายของโรงละคร,dev,fixed,32,O(1),O(1),O(1),O(1),O(1),O(1),O(1),538a3a59be859580ed69703e65ff4ad6ecca3fa96437c2c89fad8c948b804252
+z02p01,รถโดยสาร,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),842f06cec26d81589482dd1e1e26b36a4419b646e923bc2894b11972a3146103
+z02p02,แจกอาหาร,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),23c1c2eedf81deb1fa719360402e98375c6dde031d80c608db3de19a754d8681
+z02p03,ลานจัตุรัส,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),01d123b2e42d9b2f9c14f1c84c4373d9dd4c92fafd675df3c986722b18cc73a4
+z02p04,ตาข่ายสนาม,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),8c13fb2a39dc4a73ce73c5154149abf9575e1c439f94c9f7087167aa1fcd0723
+z02p05,ปริมาตรตู้,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),5bcd362832896cb3a84897aeb07346e1f4b5521b9bc163d7b5cf92d56de9f96a
+z02p06,นาฬิกาจับเวลา,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),223b543ccf30e330e5441ea86edac247c7d7ac84a62387c1def75bb72da596d7
+z02p07,ตู้ขายน้ำ,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),a42320a0d129f8d4be2bfd319e8201a681997e8d96be94c4cf57a0fb079ce2e9
+z02p08,โดรนย้อนลม,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),72a843868d8b79164f1f320ac726eb0f5a2143e62410e3fdbbf48207ef0998ce
+z02p09,ปูพื้นห้อง,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),315d623020e5fa28621452a6bc858f1a16bff356b8534b233300355fc7e17c32
+z02p10,หมุนลูกบาศก์,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),e867de149a708b4789f617a9794fe6df56268a19ab0dccaa92797bed1b396377
+z02p11,ค่าโทร,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),26b5f54d960c2869ea2dcd25b6d7d5268ae4238033655c7e71ab3b24abd070cf
+z02p12,แนวต้นไม้,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),a4ad2e00d3ac0bb13eb91024eeb2069c37da074f45672d3cc02578238502aa19
+z02p13,บัตรลับ,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),6d854d648bf1241ed3d1b0294e75b4adfd05e7d2bbbaacab01ec2a42d27acff0
+z02p14,ผลต่างพื้นที่,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),9fb3cfd79ff24fed91b22dc5cded7af3a131d79549217553ebe646ef6d300cfa
+z02p15,ใบเสร็จตกหล่น,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),aad8209b1eaa69c22d3002f1782903e5e1ecceac687168fcf45b5b088254703b
+z02p16,หุ่นเดินทาง,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),7ddafefc1f7307558138092a5e7a17efa260ea60d2629e86e1c51014a5877e30
+z02p17,กันสาดสามด้าน,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),dd81c975949426287df00ed298c96f2be6811010aca0f9802469fa6112827f62
+z02p18,คลังลูกบาศก์,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),6d2e576d29bf025d0ef90014990f7220427872c7be7738dd23f97d3693ca2563
+z03p01,จัดรถ,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),1e22344200f76a5faa53298c7c65b5c7217158ec4f83cbcdc7e83e12b73fd498
+z03p02,เข็มชั่วโมง,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),52b5674a6242bf13ea455edb1295a63a38309b2ad99643a667c3ef2a61cf518d
+z03p03,แบ่งขนม,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),308992cded09657c278c80ea9252036eeafebbbf257fca3ae0baefd858bb5836
+z03p04,กล่องไปรษณีย์,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),2b60807e385e79ba8ce4cdc4de2c0f1e53430fc92c428cb8c423a41213da5342
+z03p05,ป้ายหลักสิบ,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),b1b2d846d87e610907a422287154220269f322c1a702d18fe0ae07de55dfab24
+z03p06,เพลงถัดไป,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),02fe90d4b57e9f83fdcc147556d0cc42830e28e33f6a4e418cb0c19199b178ac
+z03p07,หน่วยเวลา,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),e08392ffa8dfa746004285dcaf2947087e1d5bf724844e41518889f65b81e091
+z03p08,แบ่งห้องสอบ,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),8a70f15f6a1fec10f4a2f91352fbc1cec9488becedef8b37a68aefba7ceb9b3f
+z03p09,นาฬิกาสองเขต,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),b15b26011740b5266d23f904560498e3bdb80699fb00c04e4d2197ebb3da6ece
+z03p10,เงินออมร่วม,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),ae4c4bddb86e78cdbe2601b752e46efbed01963c34da6535f34992d5fa043be2
+z03p11,คืนคูปอง,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),24070d9f52b5100d66afd239e29a64e5b0919c538ee35e8ae852d09267ebc635
+z03p12,กดลิฟต์,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),c33e0da9d7680f13e5c8893f9bea0b19507b1ea55192c67b463f2f8c6065f8d8
+z03p13,แพ็กคู่,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),4cfd833461abefa8da4ef16bba2eccb9e1b99097bec19598919af72fb5597181
+z03p14,รหัสย้อน,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),0eeb8b6ba0bf0e1c7a06f11137b3780980db6e6100e5683762c79beea5c75438
+z03p15,ส่งพัสดุ,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),3f0d4d79534f73854161cc2c06004e4b04239a18dfb7630f1b17bbde21755fc1
+z03p16,ห้องที่นั่ง,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),4c91a155ed1ac6a49292044155fb79f29fccb647b15938af87cd2eb3e5f33698
+z03p17,เปลี่ยนรถ,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),f6a5067b8b75a90e228e9e004b596bf85d7bd9d61b34981d9a018540d61c2be0
+z03p18,ตู้เหรียญ,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),356df97df205f536729082a814c011cd9d673b73d276d331804db94cce08146f
+z04p01,คูปองตลาด,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),37b172bb63a196acca2168a882ddd7e4a6fde4f0c51c8c5f430348f17320d482
+z04p02,ร้านสมุด,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),8a791b0363bd19868830b21f3154f0e8b5e7109577f0a91ad0563e028d4bf0d9
+z04p03,แผนที่จิ๋ว,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),0c3d8c518761ce0961bbddc1ed1792353f531b13028c8f4b94823f42ca03869f
+z04p04,น้ำผลไม้,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),f0d3d2f7b1ecdff8f308b4175cfa77b1806a2334ba55f33cfe1a04b36bfabcb4
+z04p05,ธงสามเหลี่ยม,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),6e7386969923f43c0ae3c96120b20f14a2fd3485f5d99469cfa7cd335a64d4db
+z04p06,ขนมเป็นโหล,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),d42971c172feb9496704660f7183175465fd26027e51f2f7b5a09c471437e41b
+z04p07,สระระเหย,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),2042208f55efa5d1086593b1af2714a5f74875d9c2ef439daf9e777c124bc468
+z04p08,ราคาหลังลด,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),a42dc0ac4eb194dd3f910ee53add205481f00f2a9d28b64061d5215594025bfa
+z04p09,แบ่งค่าเช่า,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),4877100afbb66ce53c4f04b956c261a09d02dafabe014f27e26458475342a3cf
+z04p10,สีผสม,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),62e44711417183091d38927ae47a32fa406822cd4c04346a170153237a8aea90
+z04p11,ปูกระเบื้อง,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),8cd725ad2f7e181243da3ee1296564644b6a8f4ae9acbe9e608a1092224e203e
+z04p12,ค่าส่งตามน้ำหนัก,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),131d6a385c8f9ebcfea4b60030d1925a6c10c1c7ba2c35aedfc04db1c19b8c22
+z04p13,ทำสำเนา,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),81e1666aeb2488e8df89d14aa865ddadc3ffcab10ca4893449699dfc5ab6fc75
+z04p14,ไม้บรรทัด,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),ec97d40ef7d5bf1aeb5cbd31cfc8281290ffc0d6022170435c6a86def779be96
+z04p15,แต้มคืน,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),5ad19a3f08fa8c9c46d5b692f699e42ba5dca7f550dfd52bbf1d98e21f72ea1c
+z04p16,ออมสองปี,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),eef63db26c83a91ba3a18ab1296edc09cf5a804ceafe0eafe0285e20c1957c5b
+z04p17,จิตรกรรมผนัง,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),f2658252e4f61f56f346a41d11810fd33620ded7ae3ea968e2faed9833db9326
+z04p18,ส่วนลดสองชั้น,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),6c29a3ac7a8b5ece072a4e4a4dc5733b049f8924f5f8a85af6cb24b44c3fd61e
+z05p01,ใครโดดไกล,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),cc6a4013bbd54f6502c56d71092bfd55712ffef8a4480789a700fcd352f8fdd5
+z05p02,เกินยอด,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),6e1abe94efb3eaec2c686957c3cf70e7ecab58416ffebbd438b6c0d3dd7ddebd
+z05p03,คะแนนสูงสุด,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),97485ed27c04045fb10b458f0c914acfc9bfc43cda9d8df4ff235ae8b1f8c2e1
+z05p04,เรียงกระเป๋า,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),b63de6ceb41e5eb973caa08b08091f317801eaf546f70a7271dc5738aef5e78e
+z05p05,สัญญาณรอ,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),b74b492db2da334995ed89140c9809567c2477716cd062e9a733437b148dd2b6
+z05p06,ปันผลสองทีม,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),a7944f5cdffb1646e85d44a5839c6f4dff165faeb97066854e32f587f04d3690
+z05p07,สายชาร์จ,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),121531a18c3f0ac9fbb92beec8c001597c5351cd2a6c7cd9e6a6ed67867fe915
+z05p08,ค่าจอด,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),e483adf3fb73755bfe3bbee7a6469f6f6901c3375cdcd19798b6136280c30795
+z05p09,แข่งขันเสมอ,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),aa1a4757473b9caa4d9b9a027b3e13369188271c7a0b792ab582c7d7302cfbbf
+z05p10,ค่าส่งฟรี,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),e4a29d20b7b56e6083c8308db179c3a43eee4fdca05d1ecc11c08ae7bd26570e
+z05p11,ขอบเขตเสียง,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),d55f42a9ae86f4895ac20f4fbbdd7769669c739a69851012e0774f5644320c18
+z05p12,คิวพิเศษ,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),b7a79569f2cff8837c2db4503adfaf4a01feec04f758b7522b272f9142058581
+z05p13,รับซื้อ,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),700a1e5e64e19b0f98a7cb6b6eb52e45e3a0ce4c523de562ea8cf541dd981432
+z05p14,แบ่งงาน,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),a04472623591b4afcdb4d97b934e610b13d793838f8b7f2774ca3269aec35c5e
+z05p15,ส่วนลดสมาชิก,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),8098269ae34c4f51bc6ba01089623a6618ad284838ceefd844e0981b35c3a1d4
+z05p16,ผู้ตัดสิน,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),b6e036edb35466fc043d0fa29919cd9cd78710c14dfced92a9fdcb7482528d0d
+z05p17,แข่งสองรอบ,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),3ec451e35e174f53017b8399eebefa077feb4fc42de40b2a3aa61570937c58e0
+z05p18,เติมน้ำมัน,dev,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),821df9e78de58f4ace221951b235ea93f9fee9d67884d847e420ba928079263f
+z06p01,เขตปลอดภัย,holdout,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),7dc51f1f2fb519ade3912d30462a3a19a9eba132cad773d5b52032922bf3721f
+z06p02,สามเหลี่ยมไม้,holdout,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),680ede5760a6f66c24a4da054f8d9dcff8e40a4ab6253bd9aa10b703be1aa86b
+z06p03,โคมไฟ,holdout,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),6e42f2cc416adb1f3ca1c935dbfc5defc7bc1d0fbc5e46016f7cbd5fa67042dc
+z06p04,ด่านตรวจ,holdout,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),bf7d0baa601921994a7bd3c3e0599f2f272a8d71e62893393fddaaf4476f1c97
+z06p05,สีทั้งสาม,holdout,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),380530f783cc43e993edf5df7cc93fad56fb3b2097c0c3688f19b82a39f54be0
+z06p06,รหัสพิเศษ,holdout,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),b7e736cff1ae4f05bdd16af6e582fafd9a3474b978ed42e4f788649f39a33088
+z06p07,ตั๋วรอบดึก,holdout,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),5f663e9e0daddedb1447a03459cab14b52f6c4c190fbe78b7d01d4dd5770701e
+z06p08,ใบสมัคร,holdout,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),84166fe0d087d08646be603619fdc4d2ea9ae98f45f96668d6ade29780f72fd7
+z06p09,ป้ายเตือน,holdout,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),4d47257e90e8489234871414a8493e9ce06b39af1cfccf69dc6c7543162a6fe5
+z06p10,จุดในวง,holdout,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),34db6865ea2a95a9e9d6c757d39c124f65a8655932037308720bb5a47d85cafb
+z06p11,เขตร่วมบนราง,holdout,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),9b1475bd1667953309a20f13893a7e243afb5e0a0094aa0c3879daa6da26e51b
+z06p12,วันโบนัส,holdout,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),13d6c65f7ce213af88a89403fb97633423c18afaef21c839f2a4f68dfa702a55
+z06p13,ลำดับรถ,holdout,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),eee20fe4debb9b8b82fccda75ef4370cfd8b53ccbd7c355d39bcba447d12a4f2
+z06p14,จัดกรอบ,holdout,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),7ebff6a1cf05880fbacbebdba7c62892e662de8b7fd04a6aa6c575b25bd6a7d2
+z06p15,แฝดหนึ่งคู่,holdout,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),f096285c18d3a02b8d1b7e8150cc2728b5b6e058ae5bb983207d73d2f1757883
+z06p16,ตารางหมาก,holdout,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),00480de97cc29d85a358db6d9bf78dd3bc9c36ca54cc77c2da03279da082c5ad
+z06p17,ตรวจมุมฉาก,holdout,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),30ba30d6e1641695973b8191d3d5e45fdb64a0407043428603f88d41bb9e242c
+z06p18,ทางออกฉุกเฉิน,holdout,fixed,24,O(1),O(1),O(1),O(1),O(1),O(1),O(1),7320b2140945cceb1f2e01ba331edb5379d1ded56cc83b70086a921430d8feb0
+z07p01,กระปุกค่าย · รอบคี่,dev,do while,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),b32e750d1a8ce8969c025a806c50110f095dfd3beb6db2aa0fd05f3aab7e224f
+z07p02,บัตรเลขคู่ · เก็บครึ่ง,dev,for n >= i,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),87b16d61eb67d47ae5afe4f62a1cd00a01e522a92b894ca151edd2156e1b1d65
+z07p03,สะพานกระดาษ · สติกเกอร์,dev,for !=,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),90dc04b1cc32b16a68c966bc8576e1baec14ebef405ae3d06c03e94b02a758d1
+z07p04,รถเข็นผลไม้ · ระฆังแรก,dev,for i = i + 1,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),219104baa2afdc0e7a64c8ebc57071fa936a85ec7f08b4f156346859a68cb594
+z07p05,ทีมกรรเชียง · จุดเทียบท่า,dev,for ++i,24,O(n),O(n),O(n²),O(n²),O(n²),O(n²),O(n²),5f4ff4b9e07071027fd350d0a3d7b1b57de4597d744fb669c94b50894d00c023
+z07p06,ร้านขนม · สัญญาณอ่อน,dev,while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),8c8995350a9ef99c20d86134b7ca52405a9d973b0bac1bf413c62cb598d88cd7
+z07p07,ทุ่นน้ำ · ทีมผลัด,dev,do while,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),0af88e77aa8e09f3da48070df185a9b6633de0147dcff4c346e712adecdd99e3
+z07p08,กล่องบริจาค · ไม้ผลัด,dev,for n >= i,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),bb679c8571475fc61d6a7ac95e781f4c574b115ec8cc718f2c66a32d259f1ee9
+z07p09,ประตูรถไฟ · รอยเท้าซ้ำ,dev,for !=,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),b31c015ca641104374128413fbc24c0df4616518e89871feae53574931fcab39
+z07p10,ลวดพับ · รางวัลคนแรก,dev,for i = i + 1,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),8fa097bf6dc3d0a83a7bed30bd361e2994c115e3248f5de7b09a7b79caa3d478
+z07p11,เหรียญจากตู้ · หุบเขา,dev,for ++i,24,O(n),O(n),O(n),O(n),O(n),O(n),O(n),9df10b46dce6b6f02c591f1ad73fc572d30f74967369b60da8512edb537d0213
+z07p12,เรือกู้ภัย · วันไร้ฝน,dev,while,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),429626de32130a2bb907908013d745064fea9c17f5615083f8df82563ef49f1a
+z07p13,เงินฝากรายวัน · ขุมพลัง,dev,do while,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),25e6a106eee1072a1772b375e74c008af9546464499426fb8556878cf4832dad
+z07p14,ทางเข้าสวน · ผ้าใบ,dev,for n >= i,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),9f98dc687b12861eae0726a3e9154c5fb829bcf29efdbcb2ce3ffce664a9af20
+z07p15,ขั้นบันได · ถนนขึ้นเขา,dev,for !=,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),fd1fddd2d243dafc2682c26a10854946516af7649ffbcd3a874d0ad8b4f4e9fb
+z07p16,ตั๋วเรือ · ยามประตู,dev,for i = i + 1,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),53ec739a7022bd12170fda89cd960732dcfa53f3b0a091b8d54a58ddad651b0e
+z07p17,คลองฝึกพาย · สลับขั้ว,dev,for ++i,24,O(n),O(n),O(n²),O(n²),O(n²),O(n²),O(n²),265946fe934a61ffadd3a30630159dd707d2dabe5b849fdaa7312e787e7c7757
+z07p18,สะพานเก็บได้ · เครื่องหยอด,dev,while,32,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),231eaa55bc7eb66202e3822df889bc358b6d83e16a589258515b21cd1d24be30
+z08p01,อัฒจันทร์ · โคมคู่ขนาน,dev,for n >= i,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),b7d30bd17db29317b0bbba50b16c39de193df0d1b8db38f5c78e45539a6149ae
+z08p02,กระจกเลขคี่ · ประตูตรวจ,dev,for !=,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),9a4b26d7a981be398bc522be5f2d2bcd6811a567a94249c7b8588c0f3a2a2585
+z08p03,ลู่ฝึก · รับเฉพาะคู่,dev,for i = i + 1,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),5d268185c2718891e1765cb497b3ab193ddfa95768c39e550696885d1f82f0a8
+z08p04,บันไดคู่ · คลังเสริม,dev,for ++i,24,O(n),O(n),O(n),O(n),O(n),O(n),O(n),48fcab3c8e7bb0e39980ce396f57ac77fcbe8714fea13f384b2e9fe904c399c1
+z08p05,ดาวเหนือ · ส่วนต่างปลายทาง,dev,while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),4758ec42b68605ec559aa762c9ae4903165fc739ec1f127dcec829640a9a4f30
+z08p06,อิฐโรงเรียน · จุดเทียบท่า,dev,do while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),764211eb1f9e6b6f68f5f455429dd2529df2f753c9856e93689af8654f150ea9
+z08p07,โคมงานวัด · กล่องกลาง,dev,for n >= i,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),e0b555fc8aa138a3fa1c8fcd72858e27d8bd7e30f8c61e64f19b08b3e18c477b
+z08p08,บันไดหอคอย · ยอดสามเหลี่ยม,dev,for !=,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),c3718a2f7de9ec1c88d4e798df9911d2ccf81df96c1600e8115fa3dd237f1c01
+z08p09,ลานว่าว · ไม้ผลัด,dev,for i = i + 1,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),8b6dec62ea33832f9734cdbb9323858a5b4001b80d2aeba23bb681613c95375d
+z08p10,ก้าวเดิน · ศูนย์กระจาย,dev,for ++i,24,O(n),O(n),O(n²),O(n²),O(n²),O(n²),O(n²),8a0212fd86ab2b66f67fe747247c5fb6340f229f797ddea0131995b567d4d05a
+z08p11,กำแพงหิน · เวรสามวัน,dev,while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),f8f33aa019b4293ea00f45744e2a1c0067b62f2963a661c6cc747c0a8e0317d8
+z08p12,ท้องฟ้าจำลอง · เครื่องหยอด,dev,do while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),a71cf06365ff18169cdad15aca91727783e5b398b20775d82dd7b31a1a3c2fbc
+z08p13,โดมที่นั่ง · ไซเรน,dev,for n >= i,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),1c9b30cb3b17b502404f2d141ad4bd316af04c5a2e23b422d0a9e26ab473afa9
+z08p14,กองไม้ขีด · ข้ามกำแพง,dev,for !=,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),96df35d0b32950e488f0224fc34d17c49198eeacccfbd6119ab47e7503552711
+z08p15,ลานสเกต · ท่อส่ง,dev,for i = i + 1,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),201b310cf40414ae53286528aa83e38b03ebc3639c90a0ba9f2d5c09b46ab536
+z08p16,ลานขั้นบันได · ผ้าใบ,dev,for ++i,24,O(n),O(n),O(n),O(n),O(n),O(n),O(n),aa45c31bb1a1150be37cafe1ea87c645096770603fc127a7374bae4ef0be1e5a
+z08p17,ฝนดาวตก · ช่วงนิ่ง,dev,while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),9dd3d70e3f603242039b83cfdc741126e4674d095fce214b2684db0bd6469d5a
+z08p18,เส้นทางฝึกวิ่ง · หุบเขา,dev,do while,32,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),9a0d1f18a59cdd65e2914cbf847e2d7edbc7bf74f36abea40e91b8b9784491db
+z09p01,ป้ายรถ · เก็บครึ่ง,dev,for !=,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),ยังสรุปไม่ได้,O(n),3e4e454d958bb17db467edb419c1879c67861d911e26bc0c336ae52ff5f0c186
+z09p02,เลขหน้ากระจก · จุดสูงสุด,dev,for i = i + 1,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),ยังสรุปไม่ได้,O(n),fc6c4e012ea9f5712f9da6e93a4a6d746f2b97305ae90c2be426703b83fb885a
+z09p03,รอยพับ · โคมเลขคี่,dev,for ++i,24,O(n),O(n),O(n),O(n),O(n),O(n),O(n),4ca400ad525989ecdd3f2fb865d2c5923fec9a9c31a7455838c2e6dd5277afba
+z09p04,หมึกพิมพ์ · ขบวนคู่,dev,while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),ยังสรุปไม่ได้,O(n),015fa3a6a35e45aad3d82d9cf078213f3f9fb59b243ddf1b1d2d0d6a0cf63f22
+z09p05,ตราปั๊ม · เปลี่ยนเวร,dev,do while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),ยังสรุปไม่ได้,O(n),106ff71d43242bb604ab8d506874d842291aa3339f9e066a2fd4f5f9375fc7a9
+z09p06,เลขหน้า · ค่าขนส่ง,dev,for n >= i,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),ยังสรุปไม่ได้,O(n),53d434e8f3caeeaeb7426337fca8eaf6fa6b882768cff99c5886b1ad67ff5e0a
+z09p07,รหัสโรงเรียน · ทางขึ้นยาว,dev,for !=,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),ยังสรุปไม่ได้,O(n),d92b471e142ed082491f92fcfe0984e83cc4e306cc931e93ccbf91798b253fb1
+z09p08,ตราห้องสมุด · วันพัก,dev,for i = i + 1,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),ยังสรุปไม่ได้,O(n),e02aa4bd8791936104a6fffa46544c56035efcb03db21d38f78a74ba46528a27
+z09p09,ป้ายย้อน · ท่อส่ง,dev,for ++i,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),ยังสรุปไม่ได้,O(n),ee58f91e038674fa286897b7d8002adf3257ca6284ad19a992ce88e98282c063
+z09p10,ผ้าแบ่งครึ่ง · ยามประตู,dev,while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),6216bd5815889efdf22e0eae05817267f29402f5b0c1dcd6c73a8396e38d5f9b
+z09p11,บัตรคิว · จุดพลิกสี,dev,do while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),ยังสรุปไม่ได้,O(n),85c2f5dcd0c1c8b9852346d4f6b184fa3805b84c4eb3a2cd1f474b8faacaa184
+z09p12,บัตรพนักงาน · หอชมวิว,dev,for n >= i,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),ยังสรุปไม่ได้,O(n),ecfb8b85f1714a38a9833c9eb5d671349898b36518a25f6fb9815f7c43a5c8f5
+z09p13,ทะเบียนเรือ · สถานีสูง,dev,for !=,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),ยังสรุปไม่ได้,O(n),374df89ba66f8085107c3921bf549d01bb15a3117ef5097f33b561f54f87809e
+z09p14,ทะเบียนสลับ · หน้าผา,dev,for i = i + 1,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),ยังสรุปไม่ได้,O(n),4167073073992acb3ce3375c7291a4fc0e9494a2eb2060422ef291256ec9e2cd
+z09p15,กระดาษซ้อน · รอยเท้าซ้ำ,dev,for ++i,24,O(n),O(n),O(n),O(n),O(n),O(n),O(n),97931d78474853ff415f1d685f01e1acfe0de77c454efd73c4e97fa3e3b5a701
+z09p16,ใบเสร็จ · รางวัลคนแรก,dev,while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),ยังสรุปไม่ได้,O(n),a39d7501a6ded55e3cc3bff1696ae44b7155784a96cc3bf31c36776ef0d0c466
+z09p17,ตู้จดหมาย · สถิติต่อเนื่อง,dev,do while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),ยังสรุปไม่ได้,O(n),486ea9ac251c068a167b8a7b77bb642f98cb31ecfd4ce05fa5888e6b78cb6f91
+z09p18,แผ่นพับนิทรรศการ · ประภาคาร,dev,for n >= i,32,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),6de06b6aab4f300f1d28b3eef63359493fb5e7fdc335a79435182bbd1c649a19
+z10p01,สถิติสนาม · ประตูตรวจ,holdout,for i = i + 1,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),c9146c77c20d060bd259aac26f046e5f452b47ddc655fefecabeccd60ac2d52b
+z10p02,เทอร์โมมิเตอร์ · จอพกพา,holdout,for ++i,24,O(n),O(n),O(n³),O(n³),O(n³),O(n³),O(n³),287b7ee397963d5252d5e03f0829e756f7bf9435cff5b0cd7c9539b4ada2177f
+z10p03,เกณฑ์ห้องเรียน · คืนส่วนเกิน,holdout,while,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),c3e8ce308167c412c76f0a92480286bb552a77178f4e942488b40d62bf4a9ba8
+z10p04,ลานน้ำแข็ง · ทางลาดชัน,holdout,do while,24,O(n),O(n),O(n³),ยังสรุปไม่ได้,O(n³),O(n³),O(n³),20e8b71a14ca5d1c195fb1eb874ab9ec0fa14702b15cc0fc363a0cb17a2d395f
+z10p05,ขนส่งพัสดุ · เส้นฐาน,holdout,for n >= i,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),a335f2ebe4bc7ae97f70d4e715d06c7a8f74849902680d7ed676150a4780dcc5
+z10p06,คลังเย็น · แต้มสะสม,holdout,for !=,24,O(n),O(n),O(n³),ยังสรุปไม่ได้,O(n³),O(n³),O(n³),a012bbeca714e8835d21e14b6edcf105f6370b6ee43feac594eb82abfc566945
+z10p07,ตาชั่งดิจิทัล · รางวัลคนแรก,holdout,for i = i + 1,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),f27ecd767b252564b1ce0fc6c6c2bd66ddb72cdddc4521370f557c025dbb2bc9
+z10p08,สัญญาณวิทยุ · ศูนย์กระจาย,holdout,for ++i,24,O(n),O(n),O(n²),O(n²),O(n²),O(n²),O(n²),6e560a21fc09e49822b0880ca307445765779c159cdef7bbc78544cbc54c6985
+z10p09,ฤดูหนาว · คนสุดท้าย,holdout,while,24,O(n),O(n),O(n³),ยังสรุปไม่ได้,O(n³),O(n³),O(n³),2df3752861045b81c1123b9deba4c2f9a132717371dd7d0812796551a7c0c03d
+z10p10,สอบคัดตัว · หนี้ค้าง,holdout,do while,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),74a1da8ef8f97e4b8f37282ac3f904cc77a76cc5704ac2d0800c4620022b7b41
+z10p11,ตู้ไอศกรีม · ข้ามกำแพง,holdout,for n >= i,24,O(n),O(n),O(n³),ยังสรุปไม่ได้,O(n³),O(n³),O(n³),24eb7830947849778b80616ad5f34052d613071a908c03ee1bd82af4d5299577
+z10p12,ลังผลไม้ · ผ้าใบ,holdout,for !=,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),0b8761fb94362d7cd6974c3714aa612ab22e8dad2c740688ff0a254c3d1b404c
+z10p13,ระดับทะเล · สลับขั้ว,holdout,for i = i + 1,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),302f92481e10f14fba6fc75c2235d403b77d7306382d215331b8d1abc2e50d91
+z10p14,ห้องอบ · เขื่อนจำลอง,holdout,for ++i,24,O(n),O(n),O(n³),O(n³),O(n³),O(n³),O(n³),3df1938a4c66b2776f6a4ebc1ed2880a8c65caacbc11ca7ed42308284544f8e8
+z10p15,คะแนนรอบเช้า · กล่องกลาง,holdout,while,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),fd03415e66bcd3f3abc3dea1058d622c7cd9ea545240e03acacf3f7368d8d170
+z10p16,สวนเมืองหนาว · สถิติต่อเนื่อง,holdout,do while,24,O(n),O(n),O(n³),ยังสรุปไม่ได้,O(n³),O(n³),O(n³),20aaff80aa2b36c75a08147f8f67b881b3b758054c6b15213499069ac13bee67
+z10p17,โรงคัดเมล็ด · ร้านแลกแต้ม,holdout,for n >= i,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),4fb8b6a7bcfe9ee41988e3bedcd2e8110ab0e00e484a32dc45b16643ae5c3d23
+z10p18,สภานักเรียน · วันไร้ฝน,holdout,for !=,32,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),26f5dca040e0ad8b1426e3306c99beeb7ea97eee7b71b856cc4c08e2ff081a2c
+z11p01,ธงกีฬาสี · โคมเลขคี่,dev,for ++i,24,O(n),O(n),O(n),O(n),O(n),O(n),O(n),0d2a25183f0ba6a05c5f6d630292ba3cc9e322ec43e55faac9e4d1c0be0394e8
+z11p02,หน้าต่าง · ยอดรวม,dev,while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),f69310a96cf2e5a0a3797dd75cd6495301fb836adc7b41e1ab5fe6a5f5dd2779
+z11p03,สนามหมากรุก · จอพกพา,dev,do while,24,O(n²),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),7bb3bb65d49304fdd79a9284ca0d6c721755311325a841a9a3396229592a10c5
+z11p04,ตาข่ายไฟ · ธงสองฝั่ง,dev,for n >= i,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),eb9480099e75139234520c92ca38a467075dc9e91c9e51d6ffa0a7292f4308ab
+z11p05,ผ้าปัก · บันไดแคบ,dev,for !=,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),1e0721f8963b3e4172d86a54bf50d2d7db4fafc99f441644756c652c25c16f34
+z11p06,จอคอนเสิร์ต · ขบวนคู่,dev,for i = i + 1,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),a4e92f502a3166437ae99d521ec642c7cbc897aa4e45cef7e4f002c48a22f9d7
+z11p07,เข็มกากบาท · หอระฆัง,dev,for ++i,24,O(n),O(n),O(n),O(n),O(n),O(n),O(n),f2273f3146e708596ce669b53877805ce580dbe835883db92fb351d59c4aad64
+z11p08,ซุ้มดาว · ยามประตู,dev,while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),701ffdb9fbb105ca85a6f17600fb208773a9c5da6b0f992b46b13ecfc30e9806
+z11p09,กรอบโรงละคร · แชมป์สามช่อง,dev,do while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),19349fd9f091b7a48f6f8c245e3c342b681fae51110810e308eefb481563fcb5
+z11p10,พื้นลาน · กล่องกลาง,dev,for n >= i,24,O(n²),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),9590966afa112c30b1282f5dd79d71a2a188b6a515b80525d1d0509960b6a31d
+z11p11,ป้ายไฟ · เสียงสะท้อน,dev,for !=,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),5892a0f34bfa011573911f138a3efd50a11641e5448de5bd1568be3ebb857aaa
+z11p12,ผ้าคลุม · ไซเรน,dev,for i = i + 1,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),33d9e68d25cba61184fbfde3bd6159e821b600ee895c1f197f89994ad7fbb431
+z11p13,บันไดแสง · ช่วงนิ่ง,dev,for ++i,24,O(n),O(n),O(n),O(n),O(n),O(n),O(n),d9cf44032941312fdd50f6ff2de692047d3e5f436102bfb58fd938cd732a45a3
+z11p14,ช่องแสง · ขุมพลัง,dev,while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),56a1f48160ee782a6de13241be1165912a7b607c632104fb5af0f4d13ad311eb
+z11p15,ช่องหมาก · ทางขึ้นยาว,dev,do while,24,O(n²),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),18e8373f51e28462be8e55f94d3ddfc7efb19bca39cbd0e3a6b8cbeb0fba7c04
+z11p16,กำแพงแสง · ป้ายสลับสี,dev,for n >= i,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),b6b10655b0622e00bc5fafa8e10fe907036bd6f074b014d1dd769e507b2abe46
+z11p17,ลายทอ · กู้สัญญาณ,dev,for !=,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),58d50a0ddaa4ae8c5a21820c6e2b3de3c0176c19478374209ad4e776098723d1
+z11p18,ลานตาราง · หอชมวิว,dev,for i = i + 1,32,O(n²),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),3fe383981b8ea0c2de4c68cde33fc7ef92e50208891398b106af3aaff81c39ca
+z12p01,ทางจักรยาน · พื้นที่จอด,dev,while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),0e9c8c905367905f09c832c1fe79b8f45190eb576eaa6286ecb3705fe5569777
+z12p02,ร้านยา · รอบคี่,dev,do while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),1d9dd2335bd9d80f171017790febddf18d7d25a3013fcfe65bac93b54bb94109
+z12p03,บัตรห้องสมุด · บัตรโดยสาร,dev,for n >= i,24,O(n),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),f07c51a8608b22adc9bae60d107acacf1e63f0759679d0614492f902ebe9da5a
+z12p04,กระเป๋าหาย · ส่วนต่างปลายทาง,dev,for !=,24,O(n²),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),aca503b17fd6b5c0d18cc588d25dd5d38228c7afe24939de62d280b780fdf3df
+z12p05,ส่งของรอบเกาะ · สัญญาณอ่อน,dev,for i = i + 1,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),0f0f2ff7d56fa139f0beb42c58141205aa8d233e8de0ced2a94dc12bdb1e9346
+z12p06,จุดรับของ · เปลี่ยนเวร,dev,for ++i,24,O(n²),O(n),O(n),O(n),O(n),O(n),O(n),04a50bcf936a0ef3ad8c10da9fb1f5d4c3db83286e905e5d720d639fd61b5a27
+z12p07,หุ่นขนส่ง · กองทุนครึ่งทาง,dev,while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),f2ce6c7cbc0f7f4fb093521d5b74a7c89968aaad7813a0f740601dcad5c1159e
+z12p08,วงเวียน · หอระฆัง,dev,do while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),765200d1507ff16d6030982df5dd4c138e9ddc298c17a8d9957bb96254b95de9
+z12p09,ตลาดเช้า · ยอดร่วม,dev,for n >= i,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),9218ef583fe2316324e70ba20bb97bdc31e515b254d614141f24632a4835700a
+z12p10,ประตูหมุน · ตราชั่งจริง,dev,for !=,24,O(n),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),3c2d8285734d510ca79170e5494c8df50a81985d6b81d7e4e56ce7ccd5dc7cbd
+z12p11,สถานีรถไฟ · ป้ายสลับสี,dev,for i = i + 1,24,O(n²),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),63d68aa774bcc7780c9b3766658edeb0f5f1db07fdb5f2946a305d64ee3f97f5
+z12p12,ร้านแบ่งขนม · ประภาคาร,dev,for ++i,24,O(n),O(n),O(n),O(n),O(n),O(n),O(n),05941a323a56a4276dca210e083f5e5ba3b89b5907a625a5e02d314f1ccd2c01
+z12p13,สนามแข่ง · แถวว่าง,dev,while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),b7380c2a7138681757736c4a8a2d711e522ed68260b330fc1c062e1f902484db
+z12p14,เครื่องบันทึกยอด · ลานประมูล,dev,do while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),fd149c657355a65e56ca7e81277c9e05b57ba15e2b4248e2f1f611c79271d284
+z12p15,สายรัดข้อมือ · ค่ากลางรอบสนาม,dev,for n >= i,24,O(n),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),97997330c4d906a2aab27ee6ae3f4b94b604213eda8465b879c9aed9b6d251c7
+z12p16,ชานชาลา · หอส่ง,dev,for !=,24,O(n²),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),e9073f2b0afa421120dfd11b8724ea8b8736df8518d14d77a9c7d6459ec741a5
+z12p17,สายพานวงกลม · จุดรวมพล,dev,for i = i + 1,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),550201aed6a7fc9042c0af9a52abb6231b702952598946e8a9e72720e8a68153
+z12p18,ตั๋วผ่านทาง · ปันของ,dev,for ++i,32,O(n²),O(n²),O(n²),O(n²),O(n²),O(n²),O(n²),6e3660277ec4c49c563ba439987370a6c43e99b157a808c930417b74dba0c9be
+z13p01,เสียงลาก · ไฟดวงท้าย,dev,do while,24,O(n),O(n²),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),fb6613edb963bbb3f356389eb99903a3226774992c8bf7a639f46b68f510186d
+z13p02,ช่องวิทยุ · เศษบนถาด,dev,for n >= i,24,O(n),O(n²),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),acfdde7c099f9c7859b50690355c4986ec880257005eb7ae7cbba2f606d21410
+z13p03,จดหมายลับ · จุดพลิกสี,dev,for !=,24,O(n²),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),c02b43fa7984dd1f5ffc227113e8e5c8b949f19893ba2293b1e75d0142e28ac3
+z13p04,คำบรรยาย · แถวกึ่งกลาง,dev,for i = i + 1,24,O(n),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),f4db8dc90094edb86734a6365577b61f76b94ba8afc0f84f0aa575bd258e7104
+z13p05,โน้ตสามเสียง · เส้นฐาน,dev,for ++i,24,O(n),O(n²),O(n²),O(n²),O(n²),O(n²),O(n²),30beeac30a4081e3f17b6d62f9c3821eef19a14540d9b04ba06924850127537a
+z13p06,ปริศนาอักษร · คะแนนผ่าน,dev,while,24,O(n),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),f1650c3664425bb2708b091e009a685827d88fe1f4b0a9d13028eccd9361161a
+z13p07,จังหวะกลอง · ยอดสามเหลี่ยม,dev,do while,24,O(n),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),79614531fe710a16d1c097ba5ce0d534a6db6f1f1655a71b03373ec803bfebd9
+z13p08,คลื่นเสียง · ห้องอัด,dev,for n >= i,24,O(n),O(n²),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),2d9fdaf0f0003c146531afc75a2965bad529eaafd7918fe20fe44bf1a1eefa96
+z13p09,เสาอากาศ · รอบพีระมิด,dev,for !=,24,O(n),O(n²),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),b0962a79488beadf2cc1fb17fe2281c136675be97d378b8b433fa439496298df
+z13p10,กระจกคำ · กองทุนครึ่งทาง,dev,for i = i + 1,24,O(n²),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),e0949b05b90dff4622328196586d954f24b29418cb831a9f0c2f23fcc9c298f1
+z13p11,ตัวพิมพ์ตกหล่น · ทีมครึ่งหลัง,dev,for ++i,24,O(n),O(n²),O(n²),O(n²),O(n²),O(n²),O(n²),74b7144474376a76973f7ffb044c4afe3fb3b322d46be38df895d6334f23f57a
+z13p12,เพลงซ้อม · กองทุนสามสี,dev,while,24,O(n),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),ef08f411ffb1c7e71168605f73ca7f1fa067243f2c292d776356839e50ee09c4
+z13p13,เสียงนก · จุดคืนทุน,dev,do while,24,O(n),O(n²),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),dd4374c77ca8b101c447cd557f487ab7780276614a974962d0695456176beaa6
+z13p14,สายสื่อสาร · คืนรางวัล,dev,for n >= i,24,O(n),O(n²),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),7d902bc62a5a71d752aab8e5ab0962086ec67b5a7c92658c91b721e669f74139
+z13p15,แถบข้อความ · ยอดร่วม,dev,for !=,24,O(n²),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),e8797bef6b1b00ee64a13ce42226376a7169db8360ba64519ac1561bc19db0a0
+z13p16,นักแปล · เครื่องหยอด,dev,for i = i + 1,24,O(n),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),57e311edfadbcc0de00d648f5de96e2c76d65ded713e50b6ae37c37225f72328
+z13p17,คีย์เปียโน · วิทยุรบกวน,dev,for ++i,24,O(n),O(n²),O(n²),O(n²),O(n²),O(n²),O(n²),1c3aa7d61922996bf09c3265f05f6ac259e84e87878510559a5cf375ceb3c8ce
+z13p18,คำจารึก · กองเสบียง,dev,while,32,O(n²),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),5d38a9e48988a3a815ea08508df1258a19a5fc4c0fda44bd0450a319ae0f1619
+z14p01,ชั้นวาง · รับเฉพาะคู่,holdout,for n >= i,24,O(n²),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),259ad29c28600e3207419742e57fee926dfcffe818e2816237f03459af55b0cb
+z14p02,เสาสัญญาณ · ตัดริบบิ้น,holdout,for !=,24,O(n²),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),6cc710f93b9d86e38615f0eb68595316c0e27f576710236b775f34762e9f9c2a
+z14p03,ทางแยก · เข็มทิศ,holdout,for i = i + 1,24,O(n²),O(n³),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),74c2da21c0b8b6b34320cb758b63d63481956d0c297aa72c54aea1886269535c
+z14p04,ซุ้มประตู · จุดพลิกสี,holdout,for ++i,24,O(n²),O(n²),O(n²),O(n²),O(n²),O(n²),O(n²),2c887a6c7b6b393cbaa1b39d92a36c5a99943407945eeece0d8e4b219f180602
+z14p05,กระจกบานใหญ่ · ปลายสาย,holdout,while,24,O(n²),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),b8817ace7aed6ee5746054c2cf2b9e210bd0bbadc00e842201dba6098e4d308d
+z14p06,แถวที่นั่ง · บัตรโดยสาร,holdout,do while,24,O(n²),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),7cd85ebbd332502fb6b512c5afa87f9a2df7baf8250aa4a35fa3605d96608dde
+z14p07,พื้นสะท้อน · ห้องอัด,holdout,for n >= i,24,O(n²),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),8e4dade3fba96403f1c7c476b05f5238980536ef32112d95d5a46bbcb758b67a
+z14p08,แถวโรงอาหาร · กองทุนครึ่งทาง,holdout,for !=,24,O(n²),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),54ebe18a207ac07a54fc8cae1f3d9b44c2c3f60f80d670b98a102af69f5113cc
+z14p09,หน้าผา · ถนนขึ้นเขา,holdout,for i = i + 1,24,O(n²),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),bd1ae7b71435ba06d4fd2e7ce919fb13eaffb54b98f228db4551607cddc3d1a5
+z14p10,แนวรถไฟ · ค่าผ่านทาง,holdout,for ++i,24,O(n²),O(n³),O(n²),O(n²),O(n²),O(n²),O(n²),103375aeaea76925b1d4f979c3498959b234ffa31f3ab1da45e113d46dc0916d
+z14p11,ชั้นจอดรถ · ร้านแลกแต้ม,holdout,while,24,O(n²),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),7aa3f62bb3712e2daf717423f88f58a40de39126a84af343e54dfd77004d76cd
+z14p12,แผงเซลล์ · สถิติต่อเนื่อง,holdout,do while,24,O(n²),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),8e354fa960dacc44fa80645a0fbf2561a76297ab7715717aecec8cc8c524c15a
+z14p13,โรงเก็บของ · กู้สัญญาณ,holdout,for n >= i,24,O(n²),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),cf1a283c7c4b7ec81111d34a2c79439c6e11502ab052972ca5bb8c2d0da0db12
+z14p14,แนวเรดาร์ · จุดแบ่ง,holdout,for !=,24,O(n²),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),0a7fcadc889d34c059a919a3928ea1b39f51adaeec7425d8a816808248dbf967
+z14p15,จุดตัดสายส่ง · ไม้ผลัด,holdout,for i = i + 1,24,O(n²),O(n³),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),21c60d8f92380d60f2471586d87e231ad8887415b8ac95bfc9b860bf8730171a
+z14p16,คลังสินค้า · คะแนนกระจก,holdout,for ++i,24,O(n²),O(n²),O(n²),O(n²),O(n²),O(n²),O(n²),36ad1afafdfb3dc2eca405289a5de7d6facd3d2ed4279f26e69d093b9da6ff46
+z14p17,ลายสมมาตร · แท่นพัก,holdout,while,24,O(n²),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),7854744eb89b8848e45d4f52cb6dbe0807c7e9d51197243c0fe220b9af5b2d58
+z14p18,สี่แยกเมือง · กระเป๋าคู่,holdout,do while,32,O(n²),O(n³),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),05a43f9d81b92f8b74d0672354bdc4d47f66db4cadd685de3df9d970d60988cf
+z15p01,ลำโพง · ยอดรวม,dev,for !=,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),94d65fe264da9487b942159a15cd0efbe10694f830ae3cd9e1fe24063e6c1321
+z15p02,มิเตอร์ · ห้องประหยัด,dev,for i = i + 1,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),bb33030456f1b53ce76c032b9aad65cc653f803decc82dd57ede85925d44c667
+z15p03,ตราประทับ · ค่าขนส่ง,dev,for ++i,24,O(n),O(n²),O(n),O(n),O(n),O(n),O(n),1a82a1e4d40969157e29677ff46fb1a89c2df88a35b9610b0fd219c8a93b5969
+z15p04,ร้านห่อของ · คูณย้อน,dev,while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),71ef3ef3cb5fdc96c0acf24ee5ada027a5a23d2cfe48bfdc3b006224a913705a
+z15p05,ใบคะแนน · เวรสามวัน,dev,do while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),a5d60d8863e43fc39fedc24b9138578f5c402753d277cd34e62cb8e80920a1a5
+z15p06,จุดแพ็กสินค้า · ยอดร่วม,dev,for n >= i,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),560e460058cf97491ea43b5c3886038cfa3853378860a9ff10e98731c70c83ec
+z15p07,กรรมการ · ยามประตู,dev,for !=,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),b5e73b7c6f7d85f317f056652019453b9e93f1d8b7188beb7d8bca36304b3237
+z15p08,เครื่องวัดเสียง · ทีมผลัด,dev,for i = i + 1,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),8b2e9c9becd6fabe7f75de50780f5a6e563080f9ff1e13d808890f9b2bd54770
+z15p09,หอพัก · ท่อส่ง,dev,for ++i,24,O(n),O(n),O(n),O(n),O(n),O(n),O(n),468195664415960cacac59fa256235a356083ecb5516f011487a29fa9709a452
+z15p10,ใบผ่านด่าน · เขื่อนจำลอง,dev,while,24,O(n),O(n²),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),b6a4b601e302d5c5d27ef8b2424972b8a0d5230f9a9ac657170d807ad9971a81
+z15p11,กระดาษของขวัญ · สลับขั้ว,dev,do while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),668375dd397590091a1c2b56dc7df8cdc14b4fac72f00d7b5c1147e5d4421343
+z15p12,หอคัดตัว · จุดคืนทุน,dev,for n >= i,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),a20cc12874d743a4035775d4352277e012aa52f82b7100714e5b5a3b7ce5af11
+z15p13,มิกเซอร์ · ร้านแลกแต้ม,dev,for !=,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),6cf91e7fc4b3accf0e2084e327564227b6c58eff15b604738524d3af1aac14e1
+z15p14,บิลบ้าน · คะแนนกระจก,dev,for i = i + 1,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),a3f2d860f813fcbd39b5fbf21d38bc8bfa4cf7f71f2daeaa3fd65924bb78407a
+z15p15,บัตรเข้าชม · ค่าผ่านทาง,dev,for ++i,24,O(n),O(n²),O(n),O(n),O(n),O(n),O(n),65a90f857c161ad3acdd47d617ced76133069ce352afe9dc9493b070a7371f69
+z15p16,ตู้พัสดุ · ประตูคู่,dev,while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),5651820b084f40788c73349755e3d42fc1aa08db7cd2a3d6b63aff39766fd271
+z15p17,ห้องสอบ · คลังรหัส,dev,do while,24,O(n²),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),01716523c86a198ba56150e3e99239e8fcea34f99eb277c047130404e9851da2
+z15p18,เทศกาลตรา · ไฟสีเดียว,dev,for n >= i,32,O(n),O(n²),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),e5f855b58b3225c721be51009c0f4f3971cdec2110f8d06c1b68c8e7d88bdd46
+z16p01,ถนนตาราง · คืนส่วนเกิน,dev,for i = i + 1,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),959136c67070117abac0601f6a9266bbf18f693451330bfef62aa2ebb23b187b
+z16p02,เรดาร์ · รับเฉพาะคู่,dev,for ++i,24,O(n),O(n),O(n²),O(n²),O(n²),O(n²),O(n²),12cd56172dff80d6f2343776ff3d115d83cff6ebb4a3d3ded31a3302236a0363
+z16p03,แนวรั้ว · สัญญาณอ่อน,dev,while,24,O(n²),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),1229060f3c59a25a503463f6594b6cbdc7d777a53d2b5449860cbe86c37c1c3a
+z16p04,สายเคเบิล · ปลายสาย,dev,do while,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),4d62a652894e503f5f758bb49f74665aeae436c940e321672fa62818ce6b5102
+z16p05,ร่มสนาม · เลขคี่รับคู่,dev,for n >= i,24,O(n),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),6ed971265b099137b90f8cf81ae28ff4c48c46355aa0f21e6f7a552882c20c2e
+z16p06,เกมเดินหมาก · บันไดแคบ,dev,for !=,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),95c67ea0708738f043e623c1b79d4362efbcc69b74e7fb66a2ce79ab044c85f8
+z16p07,แปลงดอกไม้ · แชมป์สามช่อง,dev,for i = i + 1,24,O(n),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),95fa0645e5a99111063a5965039cf8575ff03b8f076485be9201f2ea084bf370
+z16p08,รถส่งของ · ข้ามวัน,dev,for ++i,24,O(n),O(n),O(n²),O(n²),O(n²),O(n²),O(n²),56fc43c3e7363fd0805aaafb8b808b36be2fd6800c7ec7c7ed73cbf25cf28612
+z16p09,โดรน · ทำลายสถิติ,dev,while,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),7aba3de96bdd5c58fbb2d00736325cb83b0745e4402e05317ee3e32106940423
+z16p10,จุดปักหมุด · สถานีสูง,dev,do while,24,O(n²),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),819e3fdc70f79567b7c94e9b94db5c5bc2460840ec3c5c6d18b32a7181acd20b
+z16p11,เส้นทางลัด · โบนัสสลับ,dev,for n >= i,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),34c3e20e0ea0d9bafc9f71b081147f533cacede21b329919669e0a90c698aab9
+z16p12,เขตงานวัด · หน้าผา,dev,for !=,24,O(n),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),39a45c13e8d9d949bd47836e6446c5d7683f17100ea85cb079ca1ee2177eb8bc
+z16p13,ไปรษณีย์ · รถไฟสายสั้น,dev,for i = i + 1,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),1255dc6ffb55ec4ee44791ac2cc5ae5eda52b5242ac2d410ae64278723fdbd53
+z16p14,จุดตรวจ · กองทุนสามสี,dev,for ++i,24,O(n),O(n),O(n²),O(n²),O(n²),O(n²),O(n²),7a8cbe6195590b3d7b23858e40529c010361a20cff4a788b6b3ae3f023f4d689
+z16p15,ขบวนสำรวจ · ยอดสามเหลี่ยม,dev,while,24,O(n²),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),740be0c6d41fc3d556059e06124bd25210e4940642c6ea938a75d4c77478d461
+z16p16,ลานหุ่นยนต์ · ไซเรน,dev,do while,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),23a29e2f7737ffa7e54ee79dc6445aaacaf89d56c008505f4ede0f70c6952564
+z16p17,หมุดเขต · ฝาแฝดห่างไกล,dev,for n >= i,24,O(n²),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),578f87cf4738d800f3e10bc2135204661e5641882f36a279ce242f0b13f0d084
+z16p18,เสาแบ่งเขต · ทุกคู่ต่างกันเท่าไร,dev,for !=,32,O(n²),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),1469f62aa5dc939b9ebaf8c81a9a841146f5c453a2ce673a6b5c41a191e63f3a
+z17p01,แบตเตอรี่ · สายว่าง,dev,for ++i,24,O(n),O(n²),O(n),O(n),O(n),O(n),O(n),c015b0eccf8ec09ac80573c92bdbb00f647294535d4f055c58e4e0eab9bf6952
+z17p02,สายพาน · สติกเกอร์,dev,while,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),19e9f6d9057916f085be1f7b64edd9badbc987392e85a33f150896183825b74d
+z17p03,เกมเต้น · แถวกึ่งกลาง,dev,do while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),c35061a31068a945ce0dcee7eaf060e3c6d0a3a0379fa84caf9f022d0826f00e
+z17p04,ตู้บัตร · โบนัสสลับ,dev,for n >= i,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),8e63a0dc5b7f252a4b50ca8904ed80f133c6491b14fb3e9e3143bdc49a6607b5
+z17p05,ประตูอัตโนมัติ · ระฆังแรก,dev,for !=,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),9f3ddc63461e2ffadbd2db4257709e42e21da9ef9a6a5d74d4da6f7f900d9b15
+z17p06,รถใต้ดิน · ไม้ผลัด,dev,for i = i + 1,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),b3e4a9dd16a21b5ac27c11f27638c17c6b5b0e2a8795caaf945b01cd005b7616
+z17p07,ห้องอ่านหนังสือ · ด่านสัญญาณ,dev,for ++i,24,O(n),O(n),O(n²),O(n²),O(n²),O(n²),O(n²),9276b88d5a994280e3edbbc226b73f6ebab42a7221ace9faf11afc539f908947
+z17p08,ขั้วชาร์จ · รอบพีระมิด,dev,while,24,O(n),O(n²),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),2d92125bf936b8c191868efcd78150f035d11fdac254db7d71b79a18929d47b7
+z17p09,เข็มหมุน · ข้ามวัน,dev,do while,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),1b2a8ce7b1d4f747c076689b8fcb1aed0c3c3f7f4d8729e23e00905830f4e9b0
+z17p10,ลานไต่ระดับ · ปลายสาย,dev,for n >= i,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),38a6c44ef325431b016d6b4b58f3072890c5f37b8a1efad0eb5de69aa715fb73
+z17p11,กระปุกหยอดเหรียญ · คืนรางวัล,dev,for !=,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),0ebe60b3e2ee57a70a5ab8f680a015e7eb6aa5ccd404a51e79bda50b701f49bc
+z17p12,ห้องซ้อม · หุบเขา,dev,for i = i + 1,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),4a625fd19bf8d7aac3671841d81901c14e2618c437089a628cae1d6b86250b00
+z17p13,รถพลังแสง · คะแนนกระจก,dev,for ++i,24,O(n),O(n²),O(n),O(n),O(n),O(n),O(n),97531494ad58030d7f7aeb29175f04d28b6f4801aad1d1d6865a40df67df38f6
+z17p14,ลานเจ็ดช่อง · ประตูคู่,dev,while,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),df205321634a4420e4ce8f80908674703e938f1a4bcf3a386850df2e462b6ba0
+z17p15,เกมฝึกมือ · หนี้ค้าง,dev,do while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),12e3ea28195b802f46f2cd1aaa5e2d828129e4a944bfcc357ffb86f7bf4bc2d6
+z17p16,ร้านเกม · ข้ามกำแพง,dev,for n >= i,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),d8b705fb0336a0abc39ab22bd9336f582f8af801d87e049930f5cea0c3dd3cf0
+z17p17,ทางเข้างาน · ปิดหนึ่งสถานี,dev,for !=,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),066c37175d1cc61724a02eb6f72a575370c70c9fe2804005747fc86d54d4371c
+z17p18,ดาวคอมโบ · เชือกสองสี,dev,for i = i + 1,32,O(n²),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),96b223051b341d22ca68e3c02a2e4aec33515a803f29ce3c0f35d6410526d8f8
+z18p01,ผลัดสองสี · สติกเกอร์,holdout,while,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),d1161e9537eb98c9ce904e70ad8250bfd7c284ac5924a2454c8d80209c0686da
+z18p02,ตั๋วคู่ · ไฟดวงท้าย,holdout,do while,24,O(n),O(n²),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),5be5b68484b18229efe469c95cbca791716261ef0f8d2e53ff7261a1af77760d
+z18p03,เหรียญงานวัด · บันไดแคบ,holdout,for n >= i,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),95a67bd695f882c4e69dcab924624e4530bfaa1811b08c2fac01ac7a6cf1f9dd
+z18p04,ไม้ผลัด · ยอดแกว่ง,holdout,for !=,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),36d0a714d0b1ef200295fc674827860ab8cc13d7667344e682c34b8b1e474a3e
+z18p05,บัตรสะสม · คูณย้อน,holdout,for i = i + 1,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),d453f2b4a182ff00a7c20759c071a005577a8adfffa5b494675114705b6a5e7d
+z18p06,ทีมสีแดง · ค่ากลางรอบสนาม,holdout,for ++i,24,O(n),O(n),O(n²),O(n²),O(n²),O(n²),O(n²),0a78085a38ef026476ebb395dbf413cf4a0a87e69c53b0d5c1512a60c2804683
+z18p07,ร้านชา · คนสุดท้าย,holdout,while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),3e78d5497c43eb678c5bb36f08191c6494204d09614b3c4108e98b9d1d579048
+z18p08,ป้ายคะแนน · ยอดร่วม,holdout,do while,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),370c9f93cbad210e9e6336591b427ab0b74a59c603f67f25aaebef51fff223c7
+z18p09,ร้านรองเท้า · วันพัก,holdout,for n >= i,24,O(n),O(n²),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),22cb1b686b96288b886819a84a675d63cd0c094af4c71f32ab32ae22ca661c87
+z18p10,เกมจับรางวัล · แถวว่าง,holdout,for !=,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),e6e80b319212ea9da64ebca04f9cc15dc51a27803ab54653ae7b14fca3f4ae79
+z18p11,ครูจับเวลา · วันไร้ฝน,holdout,for i = i + 1,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),04724b0c9654ef7d7adc03fc48e8a9543f0f4cb1049d0c66d791d7122da32258
+z18p12,ร้านกาแฟ · คืนรางวัล,holdout,for ++i,24,O(n),O(n),O(n),O(n),O(n),O(n),O(n),3bafe4c1c6efffb9d78dd03d0bc5c6474b3c6d443a47d577728868e862da3a6a
+z18p13,ศึกชิงถ้วย · เขื่อนจำลอง,holdout,while,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),085f6d71b801bd679e14a74e3274278cf321d4f75386b8faf283a5dd0a98adb9
+z18p14,ตลาดของเล่น · ป้ายสลับสี,holdout,do while,24,O(n),O(n²),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),d43164930695e4846daaf6a24f3b13362fbaedea15ede36d446f391446db204b
+z18p15,บูธคูปอง · แชมป์สามช่อง,holdout,for n >= i,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),19490b1fe3221a214af510076ee943ba0acd149eb81904087b3c2270bdb38d1f
+z18p16,ทีมสีฟ้า · ช่วงนิ่ง,holdout,for !=,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),9dcfc5d8b2e6b7e2095970f96beaed0eb0a0511ae65ba606238e3b895b76f97a
+z18p17,บัตรลูกค้า · จุดรวมพล,holdout,for i = i + 1,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),e03f5093a4ac211ba1b204cb4f5455ba44ed7d0d033495df0891428a356e7d40
+z18p18,วงล้อโชค · กุญแจคู่,holdout,for ++i,32,O(n²),O(n²),O(n²),O(n²),O(n²),O(n²),O(n²),bc403f54deda809b04b7acdfcf8f1b5b242fc0c8074311f8b453d0da1d614743
+z19p01,เครื่องนับ · รหัสผ่านประตู,dev,do while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),13a9c1aeb20cb687cb49d045c7a09a06084f3b21c142074265d989417bc247e8
+z19p02,ถังสำรอง · ยอดหลังลด,dev,for n >= i,24,O(n),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),defdb485eb3239c37cd06a49c16875775bd5114796ad283bda903d27b47d1faa
+z19p03,ทีมต่างสี · เติมช่องว่าง,dev,for !=,24,O(n),O(n²),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),53afa4826009fbfcefb9e0d2148e2b6f21a2acce17c29840958e367fc9a844ef
+z19p04,หุ่นขุดดิน · เลขคี่รับคู่,dev,for i = i + 1,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),adaba1877d6a327de65ed123557752118b65126f447a1b50de9239c1297c7c43
+z19p05,ป้อมยาม · เสียงสะท้อน,dev,for ++i,24,O(n),O(n),O(n),O(n),O(n),O(n),O(n),b335dd94dfd1e94ccdb165ff28d417dd7e9015fedae56a44ed469d3851c411db
+z19p06,รถตัก · ค่าผ่านทาง,dev,while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),b360ddfcb765639a0d9200aeaab3d682ebe96cc957c87d2061fa2db222fbc1a0
+z19p07,สถานีเตือน · ถนนขึ้นเขา,dev,do while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),a696aeb9d72d90d54ee903bc4d3e34ea074d52853f220a2425a0f095ad47e456
+z19p08,โรงงานตรวจชิ้นส่วน · ทางขึ้นยาว,dev,for n >= i,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),6bdf203f2d84dda36d95f00f34c82f55849cd38c44b6ee22163347044004e6c4
+z19p09,หน่วยความจำ · ทีมผลัด,dev,for !=,24,O(n),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),733b24a0ec57b62d275bc901eb5f0b82a65142623803aac4ac3b319624724800
+z19p10,สายจับคู่ · กู้สัญญาณ,dev,for i = i + 1,24,O(n),O(n²),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),d38aaff2b261caa95a52823dd4b0b0164841e9d634eb7b48972f6dc4a6dab89e
+z19p11,อุโมงค์ · ตัดไฟ,dev,for ++i,24,O(n),O(n),O(n),O(n),O(n),O(n),O(n),ae4fd0b2808054357e40e88fe97c952c00895500145f11e667728a921527170e
+z19p12,เสาสำรวจ · จุดแบ่ง,dev,while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),2ab9d402e8e90dbf9899e1b2a3798f846fd2c5ff44419b134fe1cb843f1db03d
+z19p13,จังหวะเครื่อง · ปิดหนึ่งสถานี,dev,do while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),2bf8586c52bbb0aa149406ff6c243844dd90470654c1700833b9a1575348e816
+z19p14,เซิร์ฟเวอร์ · รหัสสามหลัก,dev,for n >= i,24,O(n),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),5abe8269082d276a9678802a9d7ba62fc7b93685b79ef15f4ef0084e4284954e
+z19p15,กลุ่มทดลอง · คนนำเปลี่ยน,dev,for !=,24,O(n),O(n²),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),cfda5ee816f7866c2078aabe00cf67d2b9d8d942cd5567bdc571033761a5161f
+z19p16,งานก่อสร้าง · คืนรางวัล,dev,for i = i + 1,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),4201b974c871804e3674fa8aa9d4898c1b1c30a0f489e9f8d1b677597ccb41d5
+z19p17,ชั้นสัญญาณ · ตารางงาน,dev,for ++i,24,O(n),O(n),O(n),O(n),O(n),O(n),O(n),7a96430113d253a7dad0120d9d634595769244684a845c5b167483cb3b401807
+z19p18,ห้องแลกเปลี่ยน · ลายกระจก,dev,while,32,O(n³),O(n³),O(n³),ยังสรุปไม่ได้,O(n³),O(n³),O(n³),3edd17e1f0c5a09e2c8dfdc00bfe9c40146514aef3c6588de9a88b35b23026aa
+z20p01,ประตูจำนวนเฉพาะ · ฝากรายวัน,dev,for n >= i,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),d140150ef003a0abc0288204f2b0ef0a9f9c18213f439598ca7f07b84a8980e7
+z20p02,เชือกค่าย · พื้นที่จอด,dev,for !=,24,O(n),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),f03f31d04f387591fad056d06096483d6d52a1550e5e457210e2c28131e2510e
+z20p03,ระฆังหมู่บ้าน · ขบวนคู่,dev,for i = i + 1,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),6814212cc45146e4dbf6758825aa35802629bf1a75140b052982657b52edc8af
+z20p04,ป้อมปราการ · เติมช่องว่าง,dev,for ++i,24,O(n),O(n),O(n),O(n),O(n),O(n),O(n),b435451634f36a6fb2fe372fc19e867df80812e13fc4eee0b4649cf4056bf2b3
+z20p05,สวนผลไม้ · ประตูฉุกเฉิน,dev,while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),12ddeaed7be9772a3431e259d6ec08fc03b4512618e9c8230e3e1a99eb9f1fb5
+z20p06,รหัสปราสาท · ศูนย์กระจาย,dev,do while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),3d99cb472e8b2778babe73f315906bd005f2e6eca97f9678c2780c5afe238302
+z20p07,แถวไม้ผล · เลขคี่รับคู่,dev,for n >= i,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),229f89111134deacdbe703f4db0f8eeeb46732ca09b31e984f3f9eb7a57a9003
+z20p08,แผงตัวเลข · ทำลายสถิติ,dev,for !=,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),fe0a9a81b35768a164ae8c16c0c1d38cd5ba29c36abcce789951ae17c55a4a9f
+z20p09,ริบบิ้นกีฬา · ค่ากลางรอบสนาม,dev,for i = i + 1,24,O(n),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),e996566f3b5a7ceed354e36eaf58ff9fd761c7cb8a4fe23849df054d9d7e8e72
+z20p10,หอนาฬิกา · หุบเขา,dev,for ++i,24,O(n),O(n),O(n),O(n),O(n),O(n),O(n),a1e9a0398e722e72b5efd6dbae7ddae417630e067deb2465962485b05ac20691
+z20p11,ตราตัวหาร · ทางลาดชัน,dev,while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),9650aeaeb3ddab2ccc7c9018c4135f5be182220cf5edca85a7c2a35ba8256b3e
+z20p12,จุดปลูก · ประตูคู่,dev,do while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),2a3af673e8787e9cefe5c0bccfd1459788b2c0aed8c0d21a9aea830da77b2ee1
+z20p13,กุญแจห้องทดลอง · กองเสบียง,dev,for n >= i,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),03ac6200f00ba843863801f920ba5186daac80484eed9b62b887cb0321da2fc5
+z20p14,ร้านตัดผ้า · วงแหวนของขวัญ,dev,for !=,24,O(n),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),d83569b426e9f841ad63ad813d7b186c8c02d8b6732076d816a05907c6b5b0a8
+z20p15,นาฬิกาปลุก · ข้ามวัน,dev,for i = i + 1,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),a1aaa0cd600a2f2e66ce00d4d1001746c0ed41062b5cc6d19fa979eb4264034b
+z20p16,ทางเดินหิน · ลานประมูล,dev,for ++i,24,O(n),O(n),O(n),O(n),O(n),O(n),O(n),b73b030dad92115ab2e5a5f85ddd11418c910f119788e0fd6ffcbefc7f4df84f
+z20p17,แนวต้นกล้า · หุ่นทวนคำ,dev,while,24,O(n²),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),066bf8e8976410a94c1d2ec1bfaf361a3f6d2c99ff467ade1aa430dbd89c43d1
+z20p18,กลองคู่ · ลานสลับแถว,dev,do while,32,O(n²),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),bb104dffa503916efeaaa330e59cb0f76253bbc11fabee8e32b03fdd44c934c9
+z21p01,จับมือ · จุดสูงสุด,dev,for !=,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),fa6415d752916bc754f50ac45ab07826c8a890c572daa63561abd9c51ac90876
+z21p02,ทีมสามคน · สายว่าง,dev,for i = i + 1,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),37a74498933a207f4b044f74bcac6568cbdbe3038e4b2b324c78f68b5b9b8851
+z21p03,คู่เลขคู่ · ทางลาดชัน,dev,for ++i,24,O(n),O(n),O(n²),O(n²),O(n²),O(n²),O(n²),88e76119ac08fc6eb7f31e59737d56530b304a63cf8984998c5e0a27cf2b246f
+z21p04,หัวหน้าทีม · แต้มสะสม,dev,while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),a70842a7fea4b0e7bec9ddc7443d44795b09a035c12a5d561e16ffb71c6b53e5
+z21p05,บัตรสี · ทีมครึ่งหลัง,dev,do while,24,O(n),O(n²),O(n³),ยังสรุปไม่ได้,O(n³),O(n³),O(n³),1b478b01f46204d649911e4cb092d3c8df5f19b0e51496f8ee1a05b882afd964
+z21p06,ผู้ช่วยค่าย · คนนำเปลี่ยน,dev,for n >= i,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),0b39560a8862d24a98be6a1c443f88c7b2c0da8890c39b03f54fcdfcbdf93ccd
+z21p07,ตราซ้ำ · ค่าขนส่ง,dev,for !=,24,O(n),O(n²),O(n³),ยังสรุปไม่ได้,O(n³),O(n³),O(n³),53f109fbf459b59b7cab8ee96be2c53b051b34c85b8fbbfa3be7eeaf02378bfc
+z21p08,ชุมนุม · แชมป์สามช่อง,dev,for i = i + 1,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),b6578f8751ef8cc1f8a48b5d2b7646514dc6c078b92118a82f439650397752e5
+z21p09,คณะกรรมการ · ด่านสัญญาณ,dev,for ++i,24,O(n),O(n),O(n),O(n),O(n),O(n),O(n),e019ea176ee57767cf9b5bbe506c8502044d9428dc0a6a6a92ace43e357997b6
+z21p10,ป้ายสี · กู้สัญญาณ,dev,while,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),a61216eaa8742e84cab1894ea48fd3ddb6cf3a80325657579f6203fba2666590
+z21p11,หัวหน้าห้อง · ส่วนต่างปลายทาง,dev,do while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),83f6be1ed4840e481dbdc3138cfc9952bf235b93c49f3ed0000aaddb00015382
+z21p12,สติกเกอร์คู่ · ข้ามกำแพง,dev,for n >= i,24,O(n),O(n²),O(n³),ยังสรุปไม่ได้,O(n³),O(n³),O(n³),0ea6509906b595e93463d6a640feec24d8b5c8dde34c1c35450534e4c5781de5
+z21p13,เพื่อนใหม่ · เปลี่ยนใจหนึ่งครั้ง,dev,for !=,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),3ee634f6933c8d1e3c5ee347a4218e99dd346d90af2f30d4edc848c9b91a7ad7
+z21p14,ทีมค้นหา · วิทยุรบกวน,dev,for i = i + 1,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),d12e0088c03d61ecc8c338a011225a99feaed42a6e3861d27ad45bcf82281874
+z21p15,บัตรคู่ · หอระฆัง,dev,for ++i,24,O(n),O(n),O(n²),O(n²),O(n²),O(n²),O(n²),fe8434443b8da604946a069972c8cd33f68412d21d2f51d7bb7960ff4d9b2484
+z21p16,ทีมเดินป่า · หน้าผา,dev,while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),a6a1c67f7d68bb25f4d9beed09d4e3cc56dd42ddee3578318ed2cad77f6dcc5b
+z21p17,โรงพิมพ์บัตร · ป้ายไม่ซ้ำ,dev,do while,24,O(n²),O(n²),O(n³),ยังสรุปไม่ได้,O(n³),O(n³),O(n³),7c2a357961a3cb6555b6ba87fec7a45ba86126eb4c2362aa57e9e54be1d5c51b
+z21p18,งานจับฉลาก · เครดิตสามสี,dev,for n >= i,32,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),4baf49beeed5be638b827cf92e2a799739bdc578059ecb1cbb6487ffe387eb3a
+z22p01,อันดับร่วม · เศษบนถาด,dev,for i = i + 1,24,O(n log n),O(n²),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),7bd2eda07826ac4baf2a1be278932edd1c0105a5fff76e2327378ce6f1284dfa
+z22p02,แถวเข้าเรียน · ฝากรายวัน,dev,for ++i,24,O(n log n),O(n²),O(n),O(n),O(n),O(n),O(n),5d736914a6771ba57da44f05e5085a84c23ed09f131ca014dc359c737d799a73
+z22p03,ใบสมัคร · ทีมครึ่งหลัง,dev,while,24,O(n log n),O(n²),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),c2e95432d99cb675a78e3f0bab1d3ed90ee820b000dc54044ad678bded7270b8
+z22p04,สนามประลอง · เข็มทิศ,dev,do while,24,O(n²),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),79adab4d8939dcc24e32022f7fd938584ebeeda7b93a3161e194549699920599
+z22p05,ชั้นหนังสือ · จุดพลิกสี,dev,for n >= i,24,O(n log n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),ac8ecaa2e76d66de0a69250ce178c4a500f5924cb710f72eab48053ce3441dd4
+z22p06,ลำดับเสมอ · วันพัก,dev,for !=,24,O(n²),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),6f4228f521842a98dc54625f89d2511ef7bdce3b157ffd2096b6c1785de9b7cf
+z22p07,มุมอ่าน · แต้มสะสม,dev,for i = i + 1,24,O(n log n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),0ce90c38027df64285ab7818c72d7076995a432794d6b62794cd21a7361cc876
+z22p08,ตารางคะแนน · ค่ากลางรอบสนาม,dev,for ++i,24,O(n log n),O(n²),O(n),O(n),O(n),O(n),O(n),de15b0e39789ca9b54b12a18e5ca7fdb24c4aa35ace471dcd3f09dda263edfed
+z22p09,แถวถ่ายรูป · รอยเท้าซ้ำ,dev,while,24,O(n log n),O(n²),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),78726398cb50855c4a51092c6d06937b617440e5ab45fe03a54ef3ccd959ebcb
+z22p10,จุดลงทะเบียน · รถไฟสายสั้น,dev,do while,24,O(n log n),O(n²),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),53435010ef12ec276a0123a023fb66d6b11f89a6cd2d8ccb1ea789c2b89983b4
+z22p11,บัตรแข่ง · ประภาคาร,dev,for n >= i,24,O(n²),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),e5b716c3620ba97697cfbd487772dfbe311366ca79e71c26a4e62dcd4e3e8ce5
+z22p12,ห้องเก็บเอกสาร · สถานีสูง,dev,for !=,24,O(n log n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),2f8120bb47dda2d21c25545432f55da2278d332cf36ebfb90fbbe7ded451f09a
+z22p13,นักวิ่ง · สี่สถานี,dev,for i = i + 1,24,O(n log n),O(n²),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),cee5e827a44da1a2761bb77d4a6b71230859cba8653b3e1b4618297e2237abcf
+z22p14,วันตรวจแถว · เครดิตสามสี,dev,for ++i,24,O(n log n),O(n²),O(n),O(n),O(n),O(n),O(n),77a5dd2bc51ce293e3fafd4c070b18c80b4efb39da1809e1a610c68a7cdbc3ba
+z22p15,รอบคัดเลือก · ทำลายสถิติ,dev,while,24,O(n log n),O(n²),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),10111ff32c5c44280bfc04e03febc31e162964484d19e8e9281ce55e26c27228
+z22p16,อันดับลีก · ตัดไฟ,dev,do while,24,O(n²),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),6102638b74ea05afd5514b26319c48905f389367d1ac423194a141f4b5564050
+z22p17,หนังสือใกล้ขนาด · รหัสสามหลัก,dev,for n >= i,24,O(n log n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),6fbf1bc6f6924a6b5f01177a8a31837786f34689d88ad54898aff0eb0c806eb6
+z22p18,ทุนเรียน · คู่ร่วมงาน,dev,for !=,32,O(n²),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),247e6a307821b81e7f8941fc5dbf9bd750f8fe48872a1925c05a471ced0f791e
+z23p01,บันไดหอคอย · ตัดริบบิ้น,holdout,for ++i,24,O(n),O(n),O(n),O(n),O(n),O(n),O(n),615588147019697a9b4e759712ee5eacfa849d958151bb0e5891de518b74ba37
+z23p02,รหัสย่อ · คลังเสริม,holdout,while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),686e8ae431602f0404a15567c5126954e59d80aff7c35f789eb8dd844d57172c
+z23p03,กองพัสดุ · เสียงสะท้อน,holdout,do while,24,O(n²),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),cdcc7a418666a88e6ff93cbd592a0a1b951bb6b786fa419b03448962dcfbceaa
+z23p04,รหัสไฟ · ทีมครึ่งหลัง,holdout,for n >= i,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),7cc9437ab371b946a58ff918058d0f475a75cde76da924cb9dc4cb89f44478a0
+z23p05,พับกระดาษ · โบนัสสลับ,holdout,for !=,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),593a29d7717651c2fd08b33bfd64452e9368020a1af8723ea12036ca6a052486
+z23p06,แผงบิต · รอยเท้าซ้ำ,holdout,for i = i + 1,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),7ed664abeedb0a5590d78fad54ea5877b0d11f7c349ba7d7ccde61c3844f2af2
+z23p07,กระดาษงานศิลป์ · บัตรโดยสาร,holdout,for ++i,24,O(n),O(n),O(n),O(n),O(n),O(n),O(n),6d3bdaa8536fb35258ec902e77cf203af255b36f929bbb6a946ae30b5598455d
+z23p08,ทางขึ้นดอย · ค่าผ่านทาง,holdout,while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),f412d1e96291ed6d009579cce096ac9ad0e5ee43ecd14481b4daa08d886a10a5
+z23p09,บัตรปริศนา · คนนำเปลี่ยน,holdout,do while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),99a0b03ad2c7fad1b95e99789e7e9d08e8c1086d359ca2775dd6700bb39cca2f
+z23p10,ตู้ของขวัญ · เติมช่องว่าง,holdout,for n >= i,24,O(n²),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),f3cea4fbd03d0693c76384d080e1c08df8dac82fcb9bd4301b8ddc16e6441b3a
+z23p11,โคมดิจิทัล · เขื่อนจำลอง,holdout,for !=,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),14230ec5f5ea718cd725ed07f0520936b12eb2c9fe822eeb71dce7c12256e608
+z23p12,แถบผ้า · ป้ายสลับสี,holdout,for i = i + 1,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),1ccab2bfb56ebe66432d68142cba05b951b1e7ca3312b95030c1a0a53883cf9e
+z23p13,เกมก้าวกระโดด · ตัดไฟ,holdout,for ++i,24,O(n),O(n),O(n),O(n),O(n),O(n),O(n),adcc53aba148092aeb46662cb900f36fbfd6b628a831a87a2138510f237acb98
+z23p14,ตู้รหัส · ตารางงาน,holdout,while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),87e9f7bda855eebfa73a0a09db4d5c418bb19564a0ae16bfe5bf58a11c0107bf
+z23p15,เส้นทางกลับ · วันพัก,holdout,do while,24,O(n²),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),ab5879f7a19a332d1bb7e26025eb3ac7d6c09279cffaa6753be86857a2fe9282
+z23p16,ไฟฉุกเฉิน · จุดคืนทุน,holdout,for n >= i,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),846f793215bb4567f2a8f18098bc824fe9caf27c913dbc23b5ba776aea01334c
+z23p17,ชิ้นงานย่อย · บรรจุลัง,holdout,for !=,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),4b77e3a7b089117bfa601e6f51875723b923fc2d6ed7bca96625e50b9c8bf100
+z23p18,ลังเลขคี่ · ทางลับ,holdout,for i = i + 1,32,O(n²),O(n),O(n),ยังสรุปไม่ได้,O(n),ยังสรุปไม่ได้,O(n),a80be5cb1a7666a725cad7e117f4efb139ef59395efea3aed75b38b6c5576f26
+z24p01,คู่เป้าหมาย · จอพกพา,dev,while,24,O(n³),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),f6bad8fa11119b04edf45e70c9e50da4bb31f0cdbb1e890f100039e4af91b212
+z24p02,เตาอบ · คะแนนผ่าน,dev,do while,24,O(n²),O(n²),O(n³),ยังสรุปไม่ได้,O(n³),O(n³),O(n³),096d790c1f59be849656c2a7cf0b9b1190438730aee35524383f73f6471b720d
+z24p03,กระเป๋าเดินป่า · คูณย้อน,dev,for n >= i,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),6d7cb9462f2155b8f8b65182ef25bac75a2741dfb388d81f3c03cb491c1ae810
+z24p04,บูธจับคู่ · เวรสามวัน,dev,for !=,24,O(n²),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),3fb59f2c52cb6e1524b0e2d6d9d464b67d9fd2b71c22f286d3a533c1a10a21ab
+z24p05,โรงหล่อ · แถวกึ่งกลาง,dev,for i = i + 1,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),b61dcabe70d8c60ce3d303ae9ad6ad8eb068a26a689975698576aef96fcb8ba0
+z24p06,ของฝาก · โบนัสเปิดรอบ,dev,for ++i,24,O(n²),O(n),O(n),O(n),O(n),O(n),O(n),fe031ed1051a01b5d755e96743a37fc6868a4039d7921ddd1f517a2bcbb2ea8b
+z24p07,แผ่นสี่เหลี่ยม · ประตูฉุกเฉิน,dev,while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),0f432702c4906adb4b7968fc01e2897364ce8190711c0e617a0a58434b201ad8
+z24p08,เกมจับคู่ · ตราชั่งจริง,dev,do while,24,O(n³),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),f3c171029d0611a9f4c780dbd0146cfee5b9c488893723881405e105fd362a0c
+z24p09,เครื่องผสม · ด่านสัญญาณ,dev,for n >= i,24,O(n²),O(n²),O(n³),ยังสรุปไม่ได้,O(n³),O(n³),O(n³),2eb8f382f46f6660784c2121d6744eabc5d8007589c114abc7b5a086c87d26b3
+z24p10,ชุดเสบียง · ประตูคู่,dev,for !=,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),a100981d031e9edf2ea7aa10add6cbb5cac2fe0c9f2e0ab7f229bb1f85d59408
+z24p11,ตั๋วของรางวัล · ขุมพลัง,dev,for i = i + 1,24,O(n²),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),e6285aade1173d6ca8eef93a04fc0d7c7440988acb290c18e6664c6f28a7bc91
+z24p12,ลานทดลอง · แถวว่าง,dev,for ++i,24,O(n),O(n),O(n),O(n),O(n),O(n),O(n),f1c669c754a3933ada521e66359b2e570c9aa2cee339c79e7c825ed3f30a456b
+z24p13,ตลาดนัด · ป้ายไม่ซ้ำ,dev,while,24,O(n³),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),fd5d6634fce9de2c3f58ae4ceddc416a038cf9b6f25aea24f5acb02b5f632d45
+z24p14,กล่องสิบนิ้ว · ฝาแฝดห่างไกล,dev,do while,24,O(n²),O(n²),O(n³),ยังสรุปไม่ได้,O(n³),O(n³),O(n³),e938882816412a432e0f08f78a4acb6b8cd724bf3bb48577480fe43fdd843828
+z24p15,กล่องพกพา · รอบพีระมิด,dev,for n >= i,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),210aa295bb37f3b6a10945caa539ca44944fa1466682555f64fc0710d05bf716
+z24p16,ตะกร้าจำกัดราคา · สลับขั้ว,dev,for !=,24,O(n²),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),4d06f78f02a7df12d742e8c6842539c044ec117a9685760ff95e3fdfbc2aa1e4
+z24p17,จัตุรัส · คู่ร่วมงาน,dev,for i = i + 1,24,O(n²),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),baef0a89690e72b5bf597ea249ea523d22a57804f0d58cb23db4c8e9a71fa656
+z24p18,แคมป์สุดท้าย · เขตสมดุล,dev,for ++i,32,O(n),O(n),O(n),O(n),O(n),O(n),O(n),b31dd7e3e26d5990d87f440ebf6d9e99fd60c40555adbe30c0898feb1790b931
+z25p01,ป้ายชื่อ · โคมคู่ขนาน,dev,for ++i,24,O(n log n),O(n²),O(n),O(n),O(n),O(n),O(n),cb2fa94674475df2c9a1b56310e9816eb7af6c6da0e154870de214ad46e1061f
+z25p02,เครื่องกรอง · ปลายสาย,dev,for n >= i,24,O(n),O(n²),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),86a388746786c38b45b94ff1b102f05d3ea0ef9e6412278f5291b6778eb9aea7
+z25p03,ป้ายย้อนหลัง · ยอดแกว่ง,dev,for !=,24,O(n²),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),c5ea413af9a704d5475c628e911dd3ab58f23634e77343681fae2e3d1fcfb0ab
+z25p04,บัตรผ่าน · เสียงสะท้อน,dev,for i = i + 1,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),37d5050377ef7f3f4d058f03831f2615cad4499a74518f93ecaea8d203876242
+z25p05,เข็มทิศ · เข็มทิศ,dev,for ++i,24,O(n),O(n),O(n),O(n),O(n),O(n),O(n),6ccccd1d4ddcef55b42440f10a20c332ccb5db632fb4a1c4bd18c15940a8fc2f
+z25p06,หอรหัส · ข้ามวัน,dev,while,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),5683c2e4f8b6863cb5457a8ff779fc657cf2f10172b28f7d8d31a72d320df5c5
+z25p07,พิกัดพัสดุ · สัญญาณอ่อน,dev,do while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),2bc517e0bda57cc1cb923dadd0a3e9b8b02aed980a3f45884f4ad1cea056bf40
+z25p08,รายชื่อแข่ง · หนี้ค้าง,dev,for n >= i,24,O(n log n),O(n²),O(n log n),ยังสรุปไม่ได้,O(n log n),O(n log n),O(n log n),0200ef0ea071b79740275b400c0ad45914fd585496cc33508d8d14cf27fd59ba
+z25p09,โหลตัวเลข · ยอดสามเหลี่ยม,dev,for !=,24,O(n),O(n²),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),66655fe0c805fe31c62b1e12bdafb78e76f04d8459c056362108d57d995f50a7
+z25p10,บัตรแขก · ช่วงนิ่ง,dev,for i = i + 1,24,O(n²),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),a586d36daf34a3d6d68bfba2e94b16f5bc327c31e4adad222e7014e4884a6ec8
+z25p11,ทะเบียนสะสม · เครื่องหยอด,dev,for ++i,24,O(n),O(n),O(n²),O(n²),O(n²),O(n²),O(n²),a4bf75f1bfb36e07415b37df1a021d0bfe2056c927db229cd49025c3e5a167ca
+z25p12,รถหน่วยกู้ภัย · ตัดไฟ,dev,while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),b6f4e72d704e2497b1199dd25030aa400e1c8cc1ba24947d4c38cba255fb4bfa
+z25p13,บัตรประจำตัว · ทางลับ,dev,for ++i,24,O(n log n),O(n²),O(n),ยังสรุปไม่ได้,O(n),ยังสรุปไม่ได้,O(n),0701e4f9e14339bf031bad45abfd847074e6b8ef51e8e0e4805ae6722079a1c4
+z25p14,ใบเสี่ยงทาย · เขตสมดุล,dev,for n >= i,24,O(n),O(n²),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),7b3b80353814fc3f45db5698ab4d5bb0250b9b6a9331ab7b62b76e2cd66cee40
+z25p15,ทะเบียนผู้มาเยือน · ตราชั่งจริง,dev,for !=,24,O(n²),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),6645f490fad2433217a70fc4c69e083ef8ad95d257465373789b58869e251ac8
+z25p16,บูธแสตมป์ · ประภาคาร,dev,for i = i + 1,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),b41820e83aa699242c38f288f9e6d26062010cfc48dd42e251738efa46e41241
+z25p17,หุ่นส่งของ · กระเป๋าคู่,dev,for ++i,24,O(n),O(n),O(n),O(n),O(n),O(n),O(n),241b9353f1af9f06fc671e9c45dd82b002d6f8ed41f089c7c172df4edab01294
+z25p18,รหัสต้นทาง · สี่สถานี,dev,while,32,O(n²),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),6723bf357040c66c1dc603ad96a6f3e16cf8bdcd0e0741f2a2e666e57e71d476
+z26p01,ขบวนรถไฟ · ยอดหลังลด,dev,for n >= i,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),d5f2e3090793ad352b131e35fd9639164b04537f3bde19b7240f0d7525b7d8ef
+z26p02,โต๊ะรับบัตร · จุดเทียบท่า,dev,for !=,24,O(n),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),9b2cace452be4e2deca8a14cfd11dacf07e7f3fc0c50bab22d31af294d4ad361
+z26p03,ชั้นแทรกกลาง · ส่วนต่างปลายทาง,dev,for i = i + 1,24,O(n²),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),030735454fc0aa60d478705c92a669605b06cb62a23af26653cf1b92df40d8b1
+z26p04,ตู้รถราง · บัตรโดยสาร,dev,for ++i,24,O(n),O(n),O(n),O(n),O(n),O(n),O(n),32a43b22d9514a47e309e61a025b37d50cb4dad9b88fa9846fc445726d3fe6fe
+z26p05,แผ่นเสียง · ธงสองฝั่ง,dev,while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),db88063176ffac1fc698ea09bb0520b577843796dbf6d0750d282dd5bd5273a1
+z26p06,สถานีสามตู้ · รอบพีระมิด,dev,do while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),60b8f989b6efe9a2eb48b5e09a835062ed210acba84e3e81ab3ca6c80d6d0ad3
+z26p07,ร้านเพลง · เข็มทิศ,dev,for n >= i,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),1e7532a7e2145065a104313346e351c1096bf11c96241d06d6f767d97236c91f
+z26p08,รถสองหัว · รางวัลคนแรก,dev,for !=,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),b5c956f160b89de05f86602fd4c18ae8b68036f868215f2df3f044175263662a
+z26p09,คูปองคิว · ทางขึ้นยาว,dev,for i = i + 1,24,O(n),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),10f936d9b43571b61d03244ed951ca45bf7522f259808e6a7d014a3f04455d5c
+z26p10,หนังสือใหม่ · คะแนนกระจก,dev,for ++i,24,O(n²),O(n²),O(n²),O(n²),O(n²),O(n²),O(n²),99f66233176be01e13d269e65073bd56b1de8248acc8df155fccf31a70a85268
+z26p11,หัวขบวน · จุดแบ่ง,dev,while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),a38eeadd9a6f62783278bae4b79a1f3397faf54730a2eadec5372316747b4793
+z26p12,ห้องจัดแสดง · ลานประมูล,dev,do while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),f90fe6f26d2b0e44d86bfbbdf21660c43187c828fd2569e928efcd97860a4a55
+z26p13,สถานีตู้สินค้า · แท่นพัก,dev,for n >= i,24,O(n²),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),aa6643e9768018e2329e5603cde1554aa68bd01f250696aa2ca8e52f02109570
+z26p14,ช่องบริการ · ลานสลับแถว,dev,for !=,24,O(n²),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),48c9539abba7c1c634892a0de28fd0232c8aa1c8aeaa037ca88e028f7b5a29df
+z26p15,โต๊ะจัดเรียง · ทีมผลัด,dev,for i = i + 1,24,O(n²),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),79897e4df044339a0a9422a961d033379e89db36c5ae692c8054ab88b22693a4
+z26p16,ลานปลดตู้ · ร้านแลกแต้ม,dev,for ++i,24,O(n),O(n),O(n),O(n),O(n),O(n),O(n),891e6b43cf6c1bf023ec01585a6c99542b69a9fc6f14b0f4d9046fb3b365440c
+z26p17,ตู้เพลง · ปันของ,dev,while,24,O(n²),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),897c1a3aeba8a8dbb916911d23e439628e8dea2b5066c3a285daf11377b41313
+z26p18,ชั้นพิเศษ · เปลี่ยนใจหนึ่งครั้ง,dev,do while,32,O(n²),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),fb82d19b59cb97e824ca9e5b03b98ce1cd011db14825c813e1f755e57c029da7
+z27p01,เกมลบคู่ · รหัสผ่านประตู,dev,for !=,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),68817f8042570fdbeba5f92dee944bb03490a1ef3664355d17237e7e3c55a407
+z27p02,ย้อนคำสั่ง · แต้มสะสม,dev,for i = i + 1,24,O(n),O(n²),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),e26c1ab2e681d9d3db96920672e6b8465e216edb5469fa09cc10be4059617599
+z27p03,หอฝึก · ธงสองฝั่ง,dev,for ++i,24,O(n),O(n²),O(n),O(n),O(n),O(n),O(n),0d45473805fed7be1df7ce161182b8e2c4b0f34046f988d62c5cac6955fabf45
+z27p04,โรงเผา · ประตูฉุกเฉิน,dev,while,24,O(n),O(n²),O(n³),ยังสรุปไม่ได้,O(n³),O(n³),O(n³),c418456fb94b3906ae6a91bcc9f232c71ff5fa9c6262b79cd4cc24126ceab4cd
+z27p05,บันทึกเวท · เติมช่องว่าง,dev,do while,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),bba9aa984747c47ca3a2623867f4cbce79a9269f5963c777f6e0ef93e4000947
+z27p06,ชั้นเซรามิก · ตราชั่งจริง,dev,for n >= i,24,O(n),O(n²),O(n³),ยังสรุปไม่ได้,O(n³),O(n³),O(n³),1b4c0329c9e5d10f38ca6143fabf02a2af2dfe58e996e4d6bcd44567ba64ee03
+z27p07,คาถาประตู · คูณย้อน,dev,for !=,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),72467d9464da510912f67df2742e6d8debec07a1af931dbe3f133725b1e62ea6
+z27p08,หินคู่ · คนนำเปลี่ยน,dev,for i = i + 1,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),438e199544ee14dceb7cc2c80373f97e6744ab8156f8112ff548e3caf6f10f82
+z27p09,ประวัติภาพ · โบนัสเปิดรอบ,dev,for ++i,24,O(n),O(n²),O(n),O(n),O(n),O(n),O(n),7720d19f992d8e9fd15f490f21452dba809b8cfebba3b665f6c9a5d523108a99
+z27p10,แนวตึก · บันไดแคบ,dev,while,24,O(n),O(n²),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),e8a57c13ec203ecc5b48fcadcdf539a37d234e098a03bae3245678a061324cbe
+z27p11,เตาอิฐ · ไซเรน,dev,do while,24,O(n),O(n²),O(n³),ยังสรุปไม่ได้,O(n³),O(n³),O(n³),b3397d5c82360a4d54816e0947065de919b9576f23da9384572492bf90f650a1
+z27p12,ตำราเก่า · รถไฟสายสั้น,dev,for n >= i,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),37bc7cc2173c716d24903defb6559dce20cce7aed0f532e1f85967195304ffae
+z27p13,เครื่องคัดของ · คลังรหัส,dev,for !=,24,O(n²),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),1d70af4f8d642bc4f088bec8d3cfa4f9d1b01d73e7418f1a50946825f2b939f1
+z27p14,กระดานวาด · เชือกสองสี,dev,for i = i + 1,24,O(n²),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),8464329ff21aa07896c756b0cb004846dfaec0da76178d4656e713fc9d309850
+z27p15,จุดมอง · ด่านสัญญาณ,dev,for ++i,24,O(n),O(n²),O(n),O(n),O(n),O(n),O(n),92942f816106d436e5118a5a74fefbdc9e819cc13ce5732f95215935519f018c
+z27p16,กองหิน · ขุมพลัง,dev,while,24,O(n),O(n²),O(n³),ยังสรุปไม่ได้,O(n³),O(n³),O(n³),e69dc7d48464cdb73a11add6d495dfc7f28af8d870235f566dd771df111716ef
+z27p17,ลานร่ายเวท · วางศูนย์บริการ,dev,do while,24,O(n log n),O(n log n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),4525915040477f7aa43f1176a7d2c9e0184a76d702629ecd4f256aac6cdbea68
+z27p18,เมืองหอคอย · วงแหวนของขวัญ,dev,for n >= i,32,O(n),O(n²),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),3e19a1eacfe57447d62e3aac8d3d7d5a379fe33f6d5f067fd4b8e628a6869233
+z28p01,เวียนไมค์ · ห้องประหยัด,dev,for i = i + 1,24,O(n),O(n²),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),d74d95f1ba7e23d32ddc963b0d1df7abe6d7004fec1f375afba57d9c232d0512
+z28p02,จุดรับพัสดุ · เลขคี่รับคู่,dev,for ++i,24,O(n),O(n),O(n²),O(n²),O(n²),O(n²),O(n²),f5a0e9d99dbd64937d78c45c9dcfb9169f85288a60d4787f96331ca3742e16d5
+z28p03,ลมสามวัน · เปลี่ยนเวร,dev,while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),026a57df0825524a79e8e5625ae697deb194d02f7ced1678100d5686e1a4ed02
+z28p04,เวลารอ · ค่าขนส่ง,dev,do while,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),b59bff9bee0c51a13fd4194872c9585cea09fba0427e807fa9378cdbbd16ff95
+z28p05,รถราง · คลังเสริม,dev,for n >= i,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),81e78c9143c30ed983dec8433eaad234a223d8160cfca1e169a4c981152e72a8
+z28p06,ห้องตัดผม · ทำลายสถิติ,dev,for !=,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),3929d4e33285e6a116e2000348abfb265ff49b42327464ac2ee63693120e9a0c
+z28p07,ป้ายหน้าโรงเรียน · เส้นฐาน,dev,for i = i + 1,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),396c1c9d0cfe9b9240bb12cab6e96d2b99f0b7c90da76a15efa62e59d3fef7be
+z28p08,คิวร้องเพลง · ถนนขึ้นเขา,dev,for ++i,24,O(n),O(n²),O(n),O(n),O(n),O(n),O(n),b0ab21691da0631dd38868de291ffc23e0a49cdd11058939d2e7ec985ff2dab6
+z28p09,คิวคนส่ง · คนสุดท้าย,dev,while,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),9f2c02a114cae790833958e9075c859323588d8257861179597c44a5884de783
+z28p10,สนามบิน · หอส่ง,dev,do while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),a5114cc3aca4af7332789cc084ca4aac4326ea2242c467494a4cbd5f405bf4c1
+z28p11,จุดตรวจบัตร · ลานประมูล,dev,for n >= i,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),ce775cf4e5ea63f6e4aa177ec9e2b3a57f46c5d5f99633bead41d506011105c5
+z28p12,จุดขึ้นรถ · โบนัสเปิดรอบ,dev,for !=,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),551eed3ad58bfde16245d641cb1c68ee3c08db3b71df6390acf073c5bf43d77d
+z28p13,ผู้ดำเนินรายการ · กระเป๋าคู่,dev,for i = i + 1,24,O(n),O(n²),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),b9afc73fdd3d9c8466bbdcfe58cd180352aab9ff47664b1d24ec291cc2c86c68
+z28p14,ตู้รับบัตร · คิวลัด,dev,for ++i,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),ยังสรุปไม่ได้,O(n²),7106ec6364c8eedbbccfd7790a9b983dfa46b5768a1b5789a0f6a18dc31eb8c2
+z28p15,สถานีอากาศ · ห้องอัด,dev,while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),c059b25b1bb711041ad09991d7c85f10a21a0fe7cf5ed0b368f838f3fb634a83
+z28p16,เคาน์เตอร์ · รถไฟสายสั้น,dev,do while,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),9da5b97380e5ea1e5ce384aef61504607df1790ebd5b62b0d7ae77121fbdca15
+z28p17,สถานีรถบัส · หุ่นทวนคำ,dev,for n >= i,24,O(n²),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),5bbf99cac7f903e1efe0c3c936eb8228242d8ad7bcececd46cc9f796ff8f712e
+z28p18,พายุข้ามคืน · บรรจุลัง,dev,for !=,32,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),76c6ef247c1abe83d11cec6c28d4283e23b61e2a64ad886e4ba992fc8e7c6c45
+z29p01,เรือบรรทุก · คืนส่วนเกิน,holdout,for ++i,24,O(n),O(n),O(n),O(n),O(n),O(n),O(n),e30c9799b59a60cd5f23456ab23f0ef8262fb62eb042c5e6f03ecb3ff2428755
+z29p02,ขบวนพาเหรด · โบนัสสลับ,holdout,while,24,O(n),O(n²),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),4638120fbd6d0ceb85df772f954f50f2889d5b9f314f46dc42c28b45cfd4ecf0
+z29p03,ช่างอัญมณี · เส้นฐาน,holdout,do while,24,O(n),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),a32b2f2ebf5a9fcb6dd929fd1caa5c25f75437552e2b0a521e0310c4d8236e33
+z29p04,ตราประมูล · ระฆังแรก,holdout,for n >= i,24,O(n),O(n² log n),O(n³),ยังสรุปไม่ได้,O(n³),O(n³),O(n³),a67610140c830f3308b45422262d172e04a55d3e48a956e6b94417c72aab2f2c
+z29p05,ปริศนาลูกปัด · ยอดแกว่ง,holdout,for !=,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),e8dcb2372c78b6bcf874a9e760d5dbc9e995afe40ba84e271cc406a4a14fe476
+z29p06,ร้านภาพวาด · หนี้ค้าง,holdout,for i = i + 1,24,O(n),O(n² log n),O(n³),ยังสรุปไม่ได้,O(n³),O(n³),O(n³),b0ca82b615448fb3094159c4fb237bca09c4696a8d1dc8d877d5ca44b500e866
+z29p07,สีที่พบซ้ำ · คลังเสริม,holdout,for ++i,24,O(n),O(n),O(n²),O(n²),O(n²),O(n²),O(n²),1be3175f2475f381d040ffce133a3a8daacca3fff88c6ff1bbe8ee40b2367b1c
+z29p08,แพขนของ · โบนัสเปิดรอบ,holdout,while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),d50985a27948c113f83a93df6203a74285ba8ef534dfca776368206398bcd6e5
+z29p09,แถวสวนสนาม · ห้องอัด,holdout,do while,24,O(n),O(n²),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),0323bdb3f9ec0e7b6f61bfc1dfd5e205070bea512bfa00c1b64225bf6b68cf4a
+z29p10,หินวิเศษ · กองทุนสามสี,holdout,for n >= i,24,O(n),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),9aa0dd5e36ac6a683ecb1a0a6feb5698363873d4eb7a37fa6b3e0134c90f1f3e
+z29p11,เวทีประมูล · ขบวนคู่,holdout,for !=,24,O(n),O(n² log n),O(n³),ยังสรุปไม่ได้,O(n³),O(n³),O(n³),72a15c9897a0ebfe72b9b4a130e26bff02192c727e46b2e17e521194f629494d
+z29p12,สร้อยคอ · กองทุนครึ่งทาง,holdout,for i = i + 1,24,O(n),O(n),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),d37b3852c2d3280af5e04f7ea1bb31c1368bad973bd6362b3af4e14ee2352ce6
+z29p13,ด่านน้ำ · ไฟสีเดียว,holdout,for ++i,24,O(n),O(n),O(n),O(n),O(n),O(n),O(n),9645fb11f52d2e562d1d5e6f57888b8200ccf7af4b13e15f5d5a6ca199d87cb9
+z29p14,แตรสัญญาณ · กุญแจคู่,holdout,while,24,O(n²),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),dc3765fd374e8dcc6ca47ee5a8e8d121ac2b0bea5212f24f328868b3f74a9347
+z29p15,คลังพลอย · คนสุดท้าย,holdout,do while,24,O(n),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),7a55d9df2f66b4e1b9c6aa9947402a0bb3c16b3f83e870ed0143d9831a9866d5
+z29p16,ป้ายเสนอราคา · จุดแบ่ง,holdout,for n >= i,24,O(n),O(n² log n),O(n³),ยังสรุปไม่ได้,O(n³),O(n³),O(n³),15579cf93c60ea1568d5ada80b4bd2ce4864f9ad8734b9f587a97327a8b7df3b
+z29p17,ร้านเครื่องประดับ · ทุกคู่ต่างกันเท่าไร,holdout,for !=,24,O(n²),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),e94aacd557c152b8516e320553efdb9f129b3169b3f214186a829ec92831d28e
+z29p18,มงกุฎคู่ · วางศูนย์บริการ,holdout,for i = i + 1,32,O(n log n),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),51d5533adbabb5576467ca6e7b7176ac3090b5ba47e043cce302d8cae80d7381
+z30p01,แท่นผู้ชนะ · โคมเลขคี่,dev,while,24,O(n),O(n² log n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),bca1d60faa947995a6d13d65cc03a3f3996276eaeac11dbff02d6a8bf2941ece
+z30p02,เทศกาลคู่ · เวรสามวัน,dev,do while,24,O(n),O(n²),O(n³),ยังสรุปไม่ได้,O(n³),O(n³),O(n³),063b1e6046fac61c2f5695e891bdfc9684afe15515ce2a239c8bb87ebce1e43a
+z30p03,แนวป้องกัน · ประตูฉุกเฉิน,dev,for n >= i,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),50bb33952d7fefa38967bd3e56aae4a46c863728c17f32ca935f2f3000f94ea7
+z30p04,ค่ายอาสา · คะแนนผ่าน,dev,for !=,24,O(n),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),5da8307d8515cba86f4bac704e866aa2c23b5b32cb4a01d66bd61b6bd505a74e
+z30p05,ส่งสัญญาณ · ทางลาดชัน,dev,for i = i + 1,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),cf96ca55dfeec5981ea46525b497fec28470cd51d88c58b323b9224e74b4f882
+z30p06,ถังน้ำสำรอง · ท่อส่ง,dev,for ++i,24,O(n),O(n²),O(n²),O(n²),O(n²),O(n²),O(n²),dbc695a1706afc2c1b703dd52da4a1e75c3d2269aa1ffa8eff396569678c663a
+z30p07,รหัสวิทยุ · เปลี่ยนเวร,dev,while,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),bb31b38ada4ff8c6f04a1e5d22b04a5a73983475104ef28b3b7b77a43a7d21ca
+z30p08,ผู้ท้าชิง · กล่องกลาง,dev,do while,24,O(n),O(n² log n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),f44d90ec11d30de70bb03318c754864dd79b0950b28b4772478e15cb9c8f19f7
+z30p09,ทีมจัดงาน · หอระฆัง,dev,for n >= i,24,O(n),O(n²),O(n³),ยังสรุปไม่ได้,O(n³),O(n³),O(n³),776a83ceb582218d8c25444373cada9df26628cce5814d929b91327dbc1b7085
+z30p10,ทีมกู้ภัย · หน้าผา,dev,for !=,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),a6644812223eaf9fe7c13563790a476fe820fc0bc800f3d63cda9e0b00a25a10
+z30p11,ขนส่งทราย · ยอดแกว่ง,dev,for i = i + 1,24,O(n),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),0e5706d1f986bb0e2a1b6bea6c55d56f98d9f39593b39701be6a84f47aea7673
+z30p12,ค่ายสื่อสาร · ศูนย์กระจาย,dev,for ++i,24,O(n),O(n),O(n),O(n),O(n),O(n),O(n),04512b244c8804a9468e2ff363dc6a1e24c2dd6ff9a77356338650208fdef7a7
+z30p13,สถิติสามอันดับ · ฝาแฝดห่างไกล,dev,while,24,O(n²),O(n² log n),O(n² log n),ยังสรุปไม่ได้,O(n² log n),O(n² log n),O(n² log n),be639f5678bce662371c75fbb5d2033c6685ab9a38731b86bdb609b5c5c09e18
+z30p14,สายรางวัล · ไฟสีเดียว,dev,do while,24,O(n),O(n²),O(n³),ยังสรุปไม่ได้,O(n³),O(n³),O(n³),a73aa40f2b61676b1cd6563052b518279d3965095d7011ead34062d2f4ac93ca
+z30p15,หน่วยลาดตระเวน · กองทุนสามสี,dev,for n >= i,24,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),O(n),O(n),ebc6b7c2174b4d7c86229be3ca442abe8878f861873ca8bdd2ace12883182609
+z30p16,อ่างส่งน้ำ · วันไร้ฝน,dev,for !=,24,O(n),O(n²),O(n²),ยังสรุปไม่ได้,O(n²),O(n²),O(n²),d901a808257cfc72d655ff7f7a332755827135f8fe275fb9829d41169fa2582e
+z30p17,หน่วยส่งข่าว · ลายกระจก,dev,for i = i + 1,24,O(n³),O(n³),O(n³),ยังสรุปไม่ได้,O(n³),O(n³),O(n³),4a3254ceae538eb005a55e3b667def06ec830dc38e32af45de50455980ea873e
+z30p18,ภารกิจเสบียง · คิวลัด,dev,for ++i,32,O(n),O(n),O(n),ยังสรุปไม่ได้,O(n),ยังสรุปไม่ได้,O(n),65cca7f0378dd397874d6ace001292286ac7a5ed687699718e85d9950e9c9007

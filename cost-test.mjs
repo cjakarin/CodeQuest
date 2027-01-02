@@ -50,3 +50,6 @@ assert.equal(summarize(course[0], "other", {}).time, null);
 console.log("540 pairs of bounds, source hashes and input shapes passed");
 for (const id of ["z26p02", "z26p09"])
   assert.deepEqual(target(id).times, ["n", "n²"]);
+for (const id of ["z12p02", "z12p09", "z12p14"])
+  assert.deepEqual(target(id).times, ["n", "n"]);
+assert.deepEqual(target("z28p17").times, ["n²", "n²"]);

@@ -23,6 +23,12 @@ jobs:
           python3 pack-editions.py
           cd ..
           sha256sum -c CodeQuest-Alpha-*.sha256
+      - name: Check raw Clang estimates without reference hashes
+        run: |
+          docker build --target judge -f home.Dockerfile -t cq-ast .
+          for script in test_astcost check_cost_ast; do
+            docker run --rm --network none --read-only --tmpfs /tmp:exec,size=256m --memory 2g --user 10001:10001 -v "$PWD:/src:ro" -w /src cq-ast python3 "forge/$script.py" --strict
+          done
       - name: Install and test both release ZIPs with Docker
         run: node docker-smoke.mjs
       - if: startsWith(github.ref, 'refs/tags/v')

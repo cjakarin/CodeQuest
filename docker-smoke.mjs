@@ -116,11 +116,12 @@ for (const edition of ["Home", "Classroom"]) {
       assert.equal(result.score, 0);
       const next = await students[0].call("submit", {
         id: "z27p01",
-        code: readFileSync(join(cwd, "quest/z27p01/solution.cpp"), "utf8"),
+        code: readFileSync(join(cwd, "quest/z27p01/solution.cpp"), "utf8") + "\n// AST check",
         input: "",
       });
       assert.equal(next.result.previous.time, "n²");
       assert.equal(next.result.efficiency.time, "n");
+      assert.equal(next.result.efficiency.confidence, "estimate");
       assert.equal(next.result.score, 100);
     }
     compose("stop");

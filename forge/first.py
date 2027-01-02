@@ -2,8 +2,6 @@
 from pathlib import Path
 import json, random, sys, math, re, ast, subprocess as sp, tempfile, time, hashlib
 sys.path.insert(0,str(Path.cwd()))
-from capture import instrument,cpp
-from build import fmt
 # title, names, story, output, sample, expected by hand, data flow, alternate, mutants, guided discovery
 data="""วิทยุทวนเลข|ช่อง|สถานีส่งหมายเลข a มาให้เครื่องรับ ทวนหมายเลขที่ได้รับกลับไปหนึ่งครั้ง|หมายเลขช่อง|7|7|a|a|0;7|ค่าที่ได้จากสถานีอยู่ที่ไหน|เลขอาจเปลี่ยนทุกครั้งที่รัน|รับค่าเข้า a แล้วส่ง a ออกโดยตรง
 เข็มกลัดอาสา|รุ่น สี|เข็มกลัดมีเลขรุ่น a และรหัสสี b เครื่องพิมพ์สีต้องการเฉพาะรหัสสี|รหัสสี|8 3|3|b|b|a;a+b|เครื่องพิมพ์ต้องการช่องที่เท่าไร|ต้องอ่านเลขรุ่นผ่านไปก่อน|อ่านทั้งสองช่อง แต่ส่งออกเฉพาะตัวที่สอง
@@ -80,6 +78,8 @@ def run(cmd,cwd,inp='',timeout=20):
  return r
 def dump(f,v):Path(f).write_text(json.dumps(v,ensure_ascii=False,indent=1))
 def build(i):
+ from capture import instrument,cpp
+ from build import fmt
  p,keys,steps,out,alt,bad=parse(i)
  d=Path('quest')/p['id'];tests=generate(i);n=p['count']
  with tempfile.TemporaryDirectory() as tmp:

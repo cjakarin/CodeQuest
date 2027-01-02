@@ -244,3 +244,5 @@ if __name__=='__main__':
  if 'slides' not in sys.argv:
   from learning import generate
   generate()
+  from reading import refresh
+  dump("course.json",refresh(json.loads(Path("course.json").read_text())))

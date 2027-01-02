@@ -20,6 +20,7 @@ jobs:
           node worlds-test.mjs
           node classroom-test.mjs
           node cost-test.mjs
+          python3 forge/check_reading.py
           python3 pack-editions.py
           cd ..
           sha256sum -c CodeQuest-Alpha-*.sha256

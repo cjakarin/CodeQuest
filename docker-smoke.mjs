@@ -100,7 +100,10 @@ for (const edition of ["Home", "Classroom"]) {
         const { result } = await s.call("submit", { id, code, input: "7" });
         assert.equal(result.score, 100);
         if (school) assert(!result.efficiency);
-        else assert(result.efficiency.runs[0].total > 0);
+        else {
+          assert(result.efficiency.runs[0].total > 0);
+          assert.equal(result.efficiency.time, "1");
+        }
       }),
     );
     if (!school) {

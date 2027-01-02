@@ -15,13 +15,16 @@ const level = (c) =>
     : c === "estimate"
       ? "ประเมินจากโครงสร้าง · ความมั่นใจปานกลาง"
       : "หลักฐานไม่เพียงพอ";
+export function costLabel(e) {
+  return `เวลา ${label(e.time)} · พื้นที่ ${label(e.space)}`;
+}
 export function summary(c) {
   if (!c) return "ไม่มีผลวิเคราะห์";
   return `เวลา ${label(c.time)} · พื้นที่ ${label(c.space)}<br>${level(c.confidence)}<br>เป้าหมาย ${label(c.goal)} · ${c.compare == null ? "ครูตรวจเพิ่ม" : c.compare > 0 ? "ลองลดงานซ้ำ" : c.compare === 0 ? "ระดับเดียวกัน" : "โตช้ากว่าเป้าหมาย"}`;
 }
 export function reference(ref, report, esc) {
   if (!ref) return "";
-  return `<aside class="cost ref"><h3>เทียบกับเฉลย</h3><p>${esc(ref.unit)} · ขอบบนเมื่อขยายขนาดข้อมูล</p>
+  return `<aside class="cost ref"><h3>เปรียบเทียบ Big O กับเฉลย</h3><p>${esc(ref.unit)} · ขอบบนเมื่อขยายขนาดข้อมูล</p>
  <p>${report ? "โค้ดที่ส่งล่าสุด " + label(report.time) + " · " : ""}เฉลยหลัก ${label(ref.times[0])} · อีกวิธี ${label(ref.times[1])}</p>
  <p>${esc(ref.why)}</p><small>พื้นที่เก็บข้อมูลของเฉลยหลัก ${label(ref.space)} รวมข้อมูลนำเข้าที่เก็บไว้ เป้าหมายใช้วิธีหลักเป็นเกณฑ์ อาจมีวิธีที่เร็วกว่า</small></aside>`;
 }
@@ -80,9 +83,8 @@ function chart(root, e, old) {
   range.oninput = select.onchange = draw;
   draw();
 }
-export function paint(root, e, code, w, esc, old = null, teacher = false) {
-  const full = w >= 19 || teacher,
-    runs = e.runs,
+export function paint(root, e, code, w, esc, old = null) {
+  const runs = e.runs,
     loops = new Set(e.loops.map((l) => l[0]));
   const title =
     w < 7
@@ -94,15 +96,11 @@ export function paint(root, e, code, w, esc, old = null, teacher = false) {
           : w < 19
             ? "เปรียบเทียบจำนวนงาน"
             : "ประสิทธิภาพของโค้ด";
-  root.innerHTML = `<section class="cost"><h3>${title}</h3>
- ${
-   full
-     ? `<p><strong>เวลา ${label(e.time)} · พื้นที่ ${label(e.space)}</strong><br>${level(e.confidence)} · ${esc(e.unit)}</p>
- <small>ประเมินกรณีเลวร้ายจากโครงสร้างโดยถือว่าช่วงที่ไม่รู้ขนาดโตตาม n นับพื้นที่เก็บข้อมูลรวมอาร์เรย์ตามขนาดที่ใช้ ไม่ใช่หน่วยความจำที่วัดจริง</small>`
-     : ""
- }
+  root.innerHTML = `<section class="cost"><h3>Big O · ${title}</h3>
+ <p><strong>${costLabel(e)}</strong><br>${level(e.confidence)} · ${esc(e.unit)}</p>
+ <small>${!e.time ? "ระบบยังระบุ Big O จากโครงสร้างนี้ไม่ได้ ดูจำนวนครั้งที่แต่ละบรรทัดทำงานด้านล่าง" : w<=6?"O(1) หมายถึงจำนวนขั้นตอนมีขอบเขตคงที่เมื่อจำนวนช่องและช่วงค่าที่รับถูกกำหนดไว้": "เวลาและพื้นที่บอกว่างานและข้อมูลที่ต้องเก็บโตอย่างไรเมื่อ n เพิ่มขึ้น เป็นค่าประเมินกรณีเลวร้าย"}</small>
  <p>${esc(guide(w, e))}</p>
- ${e.calls.length && full ? `<p>พบการเรียก ${esc(e.calls.join(", "))}</p>` : ""}
+ ${e.calls.length ? `<p>พบการเรียก ${esc(e.calls.join(", "))}</p>` : ""}
  ${
    runs.length
      ? `<label>ชุดทดลอง <select class="probe">${runs.map((r, i) => `<option value="${i}">${i ? "n = " + r.n : "ตัวอย่างโจทย์"}</option>`).join("")}</select></label><div class="measured" aria-live="polite"></div>
@@ -113,7 +111,7 @@ export function paint(root, e, code, w, esc, old = null, teacher = false) {
  }
  ${e.limit > 1 && runs.length < 5 && runs.length ? "<p>ข้อมูลบางขนาดวัดไม่สำเร็จ</p>" : ""}
  ${
-   full && e.limit > 1
+   e.limit > 1
      ? `<details class="growth"><summary>ลองปรับขนาดข้อมูล</summary><p>เส้นทึบ ${label(e.time || "n")} ${e.time ? "" : "(ตัวอย่าง)"} · เส้นประ <select aria-label="สูตรเปรียบเทียบ">${Object.keys(
          growth,
        )
@@ -138,7 +136,7 @@ export function paint(root, e, code, w, esc, old = null, teacher = false) {
         (prev
           ? " · ครั้งก่อน " +
             number(prev.total) +
-            (full ? " · " + label(old.time) : "")
+            (" · " + label(old.time))
           : "");
       root.querySelector(".heat").innerHTML = code
         .split("\n")
@@ -156,7 +154,7 @@ export function paint(root, e, code, w, esc, old = null, teacher = false) {
       root.querySelector(".measures").innerHTML = runs
         .map(
           (r, i) =>
-            `<div>${i ? "n = " + r.n : "ตัวอย่าง"}<progress max="${peak}" value="${r.total}" aria-label="ยอดรวม"></progress>${number(r.total)}</div>`,
+            `<div>${i ? "n = " + r.n : "ตัวอย่าง"}<progress max="${peak}" value="${r.total}" aria-label="ยอดรวม" aria-valuetext="${number(r.total)} ครั้ง"></progress>${number(r.total)}</div>`,
         )
         .join("");
     }

@@ -415,3 +415,10 @@ footer {
 #pairs{accent-color:#136445}
 #efficiency p{margin-bottom:12px}
 @media(max-width:600px){.growthRow{grid-template-columns:1fr 60px;gap:4px}.growthRow progress{grid-column:1/3;grid-row:2}.experiment{padding:16px}}
+
+:focus-visible { outline: 3px solid #5931bd; outline-offset: 4px; }
+button, .actions a { min-height: 44px; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; animation: none !important; }
+}

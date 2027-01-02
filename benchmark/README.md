@@ -49,3 +49,15 @@ run_check benchmark/measure.py /bench/control /bench/old.py all > "$work/ctrl.ol
 run_check benchmark/measure.py /bench/control /src/astcost.py all --strict > "$work/ctrl.new"
 python3 benchmark/report.py "$work" "$work/results.csv"
 ```
+
+### ตรวจผ่านหน้าจอ
+
+ใช้เฉพาะระบบทดสอบที่แยกข้อมูลออกจากผู้ใช้จริง สคริปต์ส่งโค้ดและบันทึกคะแนน 540 ครั้งต่อรุ่น ติดตั้ง Chrome และให้ Node มองเห็นแพ็กเกจ playwright เตรียม Home บน localhost:3393 กับ Classroom บน localhost:3394 สร้างบัญชีนักเรียนทดสอบและกำหนด CQ_TEST_NAME กับ CQ_TEST_PASSWORD สำหรับ Classroom
+
+```sh
+python3 benchmark/students.py /tmp/students
+node benchmark/browser.cjs home /tmp/students
+node benchmark/browser.cjs class /tmp/students
+```
+
+ตรวจคะแนน ข้อความ Big O ใต้คะแนน กราฟสำหรับขนาดข้อมูลที่เปลี่ยนได้ ตารางตัวอย่าง และการเปิดรายงานย้อนหลังข้อแรกของทุก World

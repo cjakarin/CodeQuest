@@ -1,4 +1,4 @@
-import {paint,reference} from "./efficiency.js";
+import {paint,reference,costLabel} from "./efficiency.js";
 import { report, lab, diagnoseFirst } from "./first.js";
 import { coach, diagnose } from "./coach.js";
 import { mountReplay, mountSlides } from "./replay.js";
@@ -11,8 +11,8 @@ const esc = (x) =>
     .replaceAll("<", "&lt;")
     .replaceAll(">", "&gt;")
     .replaceAll('"', "&quot;");
-const art = (x) => `<canvas data-art="${x}" aria-hidden="true"></canvas>`;
-const icon = (x) => `<i aria-hidden="true" data-lucide="${x}"></i>`;
+const art = (x) => `<canvas aria-hidden="true" data-art="${x}" aria-hidden="true"></canvas>`;
+const icon = (x) => `<i aria-hidden="true" data-lucide="${x}" stroke-width="1.5"></i>`;
 const button = (act, label, cls = "") =>
   `<button type="button" data-do="${act}" class="${cls}" ${cls === "active" ? 'aria-current="page"' : ""}>${label}</button>`;
 let schoolUI;
@@ -119,7 +119,7 @@ function header() {
  <div class="account"><span class="tally" title="โจทย์ที่ผ่าน">${art("star")} ${all.filter((p) => p.slot && won(p)).length}/540</span> ${button("account", icon("user-round") + esc(state.name || "เข้าสู่ระบบ"), "soft")}</div></nav>`;
 }
 function refresh() {
-  lucide.createIcons();
+  lucide.createIcons({attrs:{"aria-hidden":"true","stroke-width":1.5}});
   draw();
 }
 const mastery = () => state.mastery.worlds[world];
@@ -192,10 +192,9 @@ function home() {
  <p class="foot">หลักสูตรฝึกอิสระ • คะแนนในเครื่องไม่ใช่ผลสอบหรือคะแนนในระบบ TOI Zero</p>`;
 }
 function problemBtn(p) {
-  const active = page === "editor" && problem === p;
   return button(
     "solve:" + p.id,
-    `<span class="index">${won(p) ? icon("circle-check") : p.slot ? num(p.slot) : icon("code")}</span><span class="grow">${esc(p.title)}</span><small>${esc(p.rank || "")}</small><span class="score">${progress(p).score || 0}/100</span>`,
+    `<span class="index">${p.slot ? num(p.slot) : icon("code")}</span><span class="grow">${won(p) ? icon("circle-check") : ""}${esc(p.title)}</span><small>${esc(p.rank || "")}</small><span class="score">${progress(p).score || 0}/100</span>`,
     "task" + (won(p) ? " passed" : ""),
   );
 }
@@ -261,20 +260,41 @@ function lesson() {
  <div class="split"><section class="card"><small id="reading">อ่านแล้วลองทำตาม</small><p>${esc(t.body)}</p>${t.bridge ? `<p><strong>ลองไล่ค่าก่อนทำโจทย์</strong><br>${esc(t.bridge)}</p>` : ""}${t.warm ? guidedStart(t) : '<div class="coach">' + esc(t.coach ?? coach[+t.id.slice(1) - 1]) + "</div>"}
  ${["u01", "z011"].includes(t.id) ? '<label>โปรแกรมแรกของฉัน<textarea id="first" spellcheck="false">#include &lt;iostream&gt;\nusing namespace std;\nint main() {\n  int a, b;\n  cin >> a >> b;\n  cout &lt;&lt; a;\n}</textarea></label><label>ข้อมูลนำเข้า<input id="firstin" value="7 2"></label>' + button("demo", "ลองรันโปรแกรม", "soft") + '<pre id="firstout" role="status">รอผลการทดลอง</pre>' : ""}
  ${t.legacy ? "" : '<div id="lab01"></div>'}
- <section id="deck" class="lesson-deck"><img><footer><button type="button">ย้อน</button><output></output><button type="button">ถัดไป</button><button type="button">ขยาย</button><a href="/slides/${t.id}.pdf" target="_blank" rel="noopener">เปิด PDF ↗</a></footer></section></section>
+ <section id="deck" class="lesson-deck"><img alt="สไลด์ ${esc(t.title)}"><footer><button type="button">ย้อน</button><output></output><button type="button">ถัดไป</button><button type="button">ขยาย</button><a href="/slides/${t.id}.pdf" target="_blank" rel="noopener">เปิด PDF ↗</a></footer></section></section>
  <section class="card"><h3 id="predict">ทายผลโค้ด ${progress(t).quiz ? "✓" : ""}</h3><pre>${esc(t.snippet)}</pre>${t.legacy ? "" : t.world >= 7 && t.world < 12 ? "<small>อ่าน value ทีละค่า คำนวณ current แล้วจดผลแต่ละรอบบนกระดาษ</small>" : t.world >= 12 && t.world < 25 ? "<small>เริ่มนับข้อมูลจากช่อง 1 และให้ y ทุกช่องเริ่มที่ 0 ใช้ x เก็บข้อมูล หรือ g สำหรับตาราง</small>" : t.world >= 25 ? "<small>long long เก็บจำนวนเต็มขนาดใหญ่ ส่วน vector&lt;long long&gt; เก็บจำนวนเต็มหลายค่า ตัวอย่างนี้ใช้ x เก็บข้อมูล (ใช้ g สำหรับตาราง) และ y เก็บผล เริ่มนับจากช่องที่ 1</small>" : ""}<p class="quiztext">${esc(t.quiz)}</p>
  <div class="actions">${t.choices.map((x, i) => button("quiz:" + i, esc(x), "soft")).join("")}</div><p id="why" role="status"></p>
  <h3 id="practice">ลงมือเขียน C++17</h3>${!t.legacy && world>1 ? "<small>รายการนี้แสดงเฉพาะโจทย์ในบทนี้ จึงมีเลขข้อข้ามกัน กดปุ่มแนะนำหลังผ่านแต่ละข้อเพื่อฝึกเรียงตามความยาก</small>" : ""}${t.problems.map(problemBtn).join("")}
  ${world >= 25 && world <= 28 ? button("lab", icon("boxes") + "ทดลอง STL") : ""}</section></div>`;
 }
+function latestAnalysis(id) {
+  const entry = state.history.find(h => h.task === id && !h.previous && h.attempt);
+  return entry ? button("analysis:" + entry.attempt, "ดู Big O ของงานส่งครั้งก่อน", "soft") : "";
+}
+function taskLabel(id) {
+  return /^z\d{2}p\d{2}$/.test(id) ? "World " + id.slice(1,3) + " · ข้อ " + id.slice(-2) : "";
+}
+function instructions(p) {
+  const parts = p.goal.split("\n");
+  if (!p.table || parts.length !== 4) return `<p class="quiztext">${esc(p.goal)}</p>`;
+  const [story, axis, rule, target] = parts;
+  return `<p>${esc(story)}</p><ol class="steps">
+    <li><strong>หา Y ทีละตำแหน่ง</strong><p>${esc(axis)}</p><p>${esc(rule)}</p></li>
+    <li><strong>ใช้ Y หาคำตอบ</strong><p>${esc(target)}</p></li></ol>`;
+}
+function walkthrough(p) {
+  if (!p.worked && !p.example) return "";
+  const table = p.table ? `<table class="sample-trace" aria-label="ค่าตัวอย่างทีละตำแหน่ง">${p.table.map((row, r) =>
+    `<tr>${row.map((cell,c) => !c || !r ? `<th scope="${c?"col":"row"}">${esc(cell)}</th>` : `<td>${esc(cell)}</td>`).join("")}</tr>`).join("")}</table>` : "";
+  return `<details class="worked" open><summary>ทำไมจึงได้คำตอบนี้</summary>${table}<p class="quiztext">${esc(p.worked || p.example)}</p></details>`;
+}
 function editor() {
   const p = problem,
     draft = progress(p).code || p.starter;
   return `<div class="editor-nav">${button("open:" + current.id, icon("arrow-left") + "กลับบทเรียน")}<a class="to-code" href="#code">ไปเขียนโค้ด ${icon("arrow-down")}</a></div>${p.foundation && p.slot === 18 ? `<section class="finale"><div><small>World Boss · ${num(world)}</small><h3>${won(p) ? "ผ่านด่านแล้ว" : world === 1 ? "ส่งให้ครบทั้ง 3 ค่า แล้วผ่านทั้งสองกลุ่ม" : "ผ่านทั้งสองกลุ่มเพื่อชนะบอส"}</h3><div>คะแนนสูงสุด ${progress(p).score || 0}/100 · ใช้คำใบ้ได้ทุกระดับ</div></div>${art("chest")}</section>` : ""}<div class="actions problem-tabs">${problemTabs()}</div>
- <div class="split"><section class="card"><small>${current.level}　/　${current.title} · ${p.rank || "ฝึกเขียนโค้ด"}</small><h2>${esc(p.title)}</h2><p class="quiztext">${esc(p.goal)}</p>
+ <div class="split"><section class="card"><small>${taskLabel(p.id) || current.level} · ${p.rank || "ฝึกเขียนโค้ด"}</small><h2>${esc(p.title)}</h2>${instructions(p)}
  <h3>ข้อมูลนำเข้า</h3><p class="quiztext">${esc(p.spec)}</p><h3>ข้อมูลส่งออก</h3><p>${esc(p.output || "พิมพ์จำนวนเต็มคำตอบเพียงค่าเดียว")}</p>
  <div class="sample"><div>ตัวอย่างข้อมูลเข้า<pre>${esc(p.sample)}</pre></div><div>ผลที่ควรได้<pre>${p.answer}</pre></div></div>
- ${p.example ? "<details><summary>อธิบายตัวอย่าง</summary><p>" + esc(p.example) + "</p></details>" : ""}
+ ${walkthrough(p)}
  ${p.foundation ? '<div id="steps" class="stephelp"></div>' : `<details><summary>ขอคำใบ้</summary><p>${esc(p.hint)}</p></details>`}
  <small>${esc(p.groups || "")} · 2 วินาที · 256 MiB ต่อเคส · 8 เคสแรก 30 คะแนน อีก ${(p.count || 24) - 8} เคส 70 คะแนน ต้องผ่านครบในแต่ละกลุ่ม</small></section>
  <section class="card"><div class="line"><strong>C++17</strong><small id="save">บันทึกอัตโนมัติ</small></div>
@@ -282,13 +302,14 @@ function editor() {
  <textarea id="code" aria-label="โค้ด C++" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="20000">${esc(draft)}</textarea>
  <label>ข้อมูลทดลอง · แก้ค่าเพื่อทดสอบได้<textarea id="input" aria-label="ข้อมูลทดลอง" maxlength="15000">${esc(p.sample)}</textarea></label>
  <div class="actions">${button("run", icon("play") + "ทดลองรัน", "soft")}${button("submit", icon("send") + "ส่งตรวจ", "primary")}</div>
- <pre id="result" role="status">${p.rank === "หาจุดผิด" ? "ลองหาจุดที่ทำให้คำตอบผิด แล้วแก้โปรแกรม" : "แก้ไขโค้ดแล้วกดทดลองรัน"}</pre>
+ ${p.foundation ? `<div class="actions"><span id="last-analysis">${latestAnalysis(p.id)}</span><small>กดส่งตรวจเพื่อดู Big O ใต้คะแนน</small></div>` : ""}
+ <pre id="result" role="status">${p.rank === "หาจุดผิด" ? "ลองหาจุดที่ทำให้คำตอบผิด แล้วแก้โปรแกรม" : "ทดลองรันเพื่อตรวจคำตอบกับข้อมูลด้านบน"}</pre>
  <div id="outcome"></div>${p.foundation ? "" : button("solution", icon("step-forward") + "ดูเฉลยทีละขั้น", "soft")}</section></div><section id="solution"></section>`;
 }
 let filters = { text: "", world: "", status: "", page: 0 };
 function bank() {
   return `<h1>คลังโจทย์</h1><p>540 ข้อในเส้นทางเรียน · 66 ข้อในคลังเดิม</p>
- <div class="filters card"><label>ค้นหา<input type="search" id="search" placeholder="ชื่อโจทย์หรือบทเรียน" value="${esc(filters.text)}"></label>
+ <div class="filters card"><label>ค้นหา<input type="search" id="search" placeholder="ชื่อโจทย์ บทเรียน หรือ z19p01" value="${esc(filters.text)}"></label>
  <label>World<select id="scope"><option value="">ทุก World</option>${worlds.map((_, i) => `<option value="${i + 1}">${num(i + 1)} · ${esc(lessons(i + 1)[0].unit)}</option>`).join("")}<option value="31">คลังเดิม</option></select></label>
  <label>ผลการฝึก<select id="status"><option value="">ทั้งหมด</option><option value="new">ยังไม่ผ่าน</option><option value="won">ผ่านแล้ว</option></select></label>
  <button type="button" id="clear">ล้างตัวกรอง</button></div>
@@ -310,7 +331,7 @@ function mountBank() {
         const items = t.problems.filter(
           (p) =>
             (!filters.status || won(p) === (filters.status === "won")) &&
-            [t.unit, title, p.id, p.title, p.rank]
+            [t.unit, title, p.id, taskLabel(p.id), p.title, p.rank]
               .join(" ")
               .toLowerCase()
               .includes(term),
@@ -333,7 +354,7 @@ function mountBank() {
           `<section class="card bank-group"><h3>${esc(g.title)}</h3>${g.items.map(problemBtn).join("")}</section>`,
       )
       .join("");
-    lucide.createIcons();
+    lucide.createIcons({attrs:{"aria-hidden":"true","stroke-width":1.5}});
   }
   search.oninput =
     scope.onchange =
@@ -364,14 +385,14 @@ function mountBank() {
 }
 function historyPage() {
   return (
-    "<h1>ประวัติการส่ง</h1><p>แสดง 40 ครั้งล่าสุด</p>" +
+    "<h1>ประวัติการส่ง</h1><p>ดูโค้ดและผลวิเคราะห์ Big O จากการส่ง 40 ครั้งล่าสุด</p>" +
     (state.previousProgress?.length
       ? `<details class="card"><summary>คะแนนและโค้ดก่อนปรับหลักสูตร · ${state.previousProgress.length} ข้อ</summary>${state.previousProgress.map((h) => `<details><summary>${esc(h.previous)} · ${h.score}/100</summary><pre>${esc(h.code)}</pre></details>`).join("")}</details>`
       : "") +
     (state.history
       .map(
         (h, i) =>
-          `<details class="card"><summary>${esc(h.previous ? "รุ่นก่อน · " + h.previous : all.find((p) => p.id === h.task)?.title || h.task)} · ${h.score}/100　${new Date(h.at).toLocaleString("th-TH", { dateStyle: "medium", timeStyle: "short" })}</summary><pre>${esc(h.code)}</pre>${h.attempt&&!h.previous?button("analysis:"+h.attempt,"ดูประสิทธิภาพ","soft"):""}${h.previous ? "" : button("solve:" + h.task, "กลับไปฝึก")}</details>`,
+          `<details class="card"><summary>${esc(h.previous ? "รุ่นก่อน · " + h.previous : [taskLabel(h.task),all.find((p) => p.id === h.task)?.title || h.task].filter(Boolean).join(" · "))} · ${h.score}/100　${new Date(h.at).toLocaleString("th-TH", { dateStyle: "medium", timeStyle: "short" })}</summary><pre>${esc(h.code)}</pre>${h.attempt&&!h.previous?button("analysis:"+h.attempt,"ดู Big O และประสิทธิภาพ","soft"):""}${h.previous ? "" : button("solve:" + h.task, "กลับไปฝึก")}</details>`,
       )
       .join("") ||
       "<p>ยังไม่มีการส่ง ลองเริ่มจากโจทย์แรกได้เลย</p>" +
@@ -380,7 +401,7 @@ function historyPage() {
 }
 function stlLab() {
   return `${current ? button("open:" + current.id, icon("arrow-left") + "กลับบทเรียน") : ""}<h1>ทดลอง STL</h1>
- <section class="card"><h3>ลองเพิ่มเลข แล้วดูว่าตัวไหนออกก่อน</h3><p>ช่องสีเข้มคือค่าที่จะออกเมื่อกด “นำออกทั้งสาม” ลองเพิ่ม 8 แล้วเปรียบเทียบ stack กับ queue</p>
+ <section class="card"><h3>เพิ่มเลขเดียวกัน แล้วดูว่าโครงสร้างไหนนำตัวใดออกก่อน</h3><p>ช่องสีเข้มคือค่าที่จะออกเมื่อกด “นำออกทั้งสาม” ลองเพิ่ม 8 แล้วเปรียบเทียบ stack กับ queue</p>
  <div class="actions stl-tools"><input type="number" value="8" min="0" max="99" id="value" aria-label="จำนวนที่เพิ่ม">${button("push", "เพิ่มทั้งสาม", "primary")}${button("pop", "นำออกทั้งสาม", "soft")}${button("reset", "เริ่มใหม่")}</div><div id="lab" aria-live="polite"></div></section>`;
 }
 let boxes;
@@ -431,7 +452,7 @@ const hintTitles = [
 ];
 let challenge;
 function reviewPage() {
-  return `${button("home", "← กลับไปดู Mastery")}<section class="review-task"><small>ทบทวนหลัง 7 วัน · คำนวณเองโดยไม่ดูโค้ด</small><h2>${esc(problem.title)}</h2><p>${esc(problem.goal)}</p><p class="quiztext">${esc(problem.spec)}</p><pre>${esc(challenge)}</pre><label>${esc(problem.output || "พิมพ์จำนวนเต็มคำตอบเพียงค่าเดียว")}<input id="reply" maxlength="128"></label>${button("respond", "ตรวจคำตอบ", "primary")}<p id="feedback" role="status"></p></section>`;
+  return `${button("home", "กลับไปดูความก้าวหน้า")}<section class="review-task"><small>ทบทวนหลัง 7 วัน · คำนวณเองโดยไม่ดูโค้ด</small><h2>${esc(problem.title)}</h2>${instructions(problem)}<p class="quiztext">${esc(problem.spec)}</p><pre>${esc(challenge)}</pre><label>${esc(problem.output || "พิมพ์จำนวนเต็มคำตอบเพียงค่าเดียว")}<input id="reply" maxlength="128"></label>${button("respond", "ตรวจคำตอบ", "primary")}<p id="feedback" role="status"></p></section>`;
 }
 let stopPreview;
 function hints(data) {
@@ -502,6 +523,7 @@ function render() {
   if ($("#steps")) hints();
   if (page === "lab") simulate("reset");
   if (page === "bank") mountBank();
+  main.focus({preventScroll:true});
   if (page === "editor")
     $("#code").oninput = () => {
       dirty = true;
@@ -650,7 +672,7 @@ async function solution() {
   $("#solution").innerHTML =
     `<div class="split"><section class="card"><h2>ดูการทำงานทีละขั้น</h2><p>${esc(help?.items[2] || problem.hint)}</p><label>ข้อมูลทดลอง<select id="trial">${trials.map((x, i) => `<option value="${i}">ชุดที่ ${i + 1} · ${esc(x.sample.replaceAll("\n", " / "))}</option>`).join("")}</select></label><div class="replay"></div></section><section class="card"><h3>เฉลย C++17</h3>${problem.foundation ? '<p class="quiztext">'+esc(proof)+'</p><details><summary>ทบทวนตัวอย่างทีละขั้น</summary><p class="quiztext">'+esc(help.items[3])+'</p></details>' : ""}${/\dLL\b/.test(code+(alternative||""))?"<p>ตัวอักษร LL หลังตัวเลข เช่น <code>0LL</code> บอก C++ ว่าตัวเลขนั้นมีชนิด <code>long long</code> ค่ายังคงเป็นศูนย์</p>":""}<pre>${esc(code)}</pre>${alternative ? `<details><summary>เฉลยอีกวิธี</summary><pre>${esc(alternative)}</pre></details>` : ""}${nextPractice()}</section></div>`;
   const comparison=reference(ref,latestCost?{time:latestCost}:null,esc);
-  if(comparison)$("#solution").insertAdjacentHTML("afterbegin",world<19?"<details><summary>อ่านเพิ่ม · Big O ของสองวิธี (World 19)</summary>"+comparison+"</details>":comparison);
+  if(comparison)$("#solution").insertAdjacentHTML("afterbegin",comparison);
   if (problem.foundation && world > 1) {
     stop?.();
     const root = $("#solution .card");
@@ -842,7 +864,11 @@ document.addEventListener("click", async (e) => {
           const host=document.createElement("div");
           $("#outcome").append(host);
           paint(host,r.efficiency,submitted,world,esc,r.previous);
+          el.textContent += "\nBig O · " + costLabel(r.efficiency);
+          $("#last-analysis").innerHTML = latestAnalysis(problem.id);
         }
+        if (!r.efficiency && r.groups)
+          el.textContent += "\nBig O · ยังไม่มีรายงาน ตรวจได้อีกครั้งเมื่อจบการสอบหรือเมื่อตัววิเคราะห์พร้อม";
         if (problem.slot === 18) {
           $(".finale h3").textContent = mastery().boss
             ? "ผ่านด่านแล้ว"

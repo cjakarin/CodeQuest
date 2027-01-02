@@ -5,8 +5,8 @@ export function login(main, api, setup) {
   main.className = "school welcome";
   function render(signup) {
     const heading = setup ? "ตั้งผู้ดูแลคนแรก" : signup ? "สมัครบัญชี" : "เข้าสู่ห้องเรียน";
-    main.innerHTML = `<section class="card"><div class="logo"><canvas data-art="knight"></canvas>Code<span>Quest</span><b>Classroom</b></div>
- <h1>${heading}</h1><p>${setup ? "เปิด Terminal ในโฟลเดอร์ Classroom ที่แตกไฟล์ ZIP แล้วรันคำสั่งนี้ รหัสใช้ได้ครั้งเดียวภายใน 15 นาที" : signup ? "บัญชีใหม่เริ่มต้นเป็นนักเรียน ครูขอเปลี่ยนสิทธิ์กับผู้ดูแลได้" : "ใช้บัญชีของโรงเรียนนี้แยกจาก Home"}</p>
+    main.innerHTML = `<section class="card"><div class="logo"><canvas aria-hidden="true" data-art="knight"></canvas>Code<span>Quest</span><b>Classroom</b></div>
+ <h1>${heading}</h1><p>${setup ? "เปิด Terminal ในโฟลเดอร์ Classroom ที่แตกไฟล์ ZIP แล้วรันคำสั่งนี้ รหัสใช้ได้ครั้งเดียวภายใน 15 นาที" : signup ? "บัญชีใหม่เริ่มต้นเป็นนักเรียน ครูขอเปลี่ยนสิทธิ์กับผู้ดูแลได้" : "ใช้บัญชีที่สมัครกับห้องเรียนนี้ บัญชี Home เก็บแยกกัน"}</p>
  ${setup ? "<pre>docker compose exec web node setup.mjs</pre><small>ถ้าใช้ซอร์สจาก GitHub ให้ดูคำสั่งใน CLASSROOM.md</small>" : ""}
  <form>${setup ? '<label>รหัสตั้งผู้ดูแล<input type="password" name="setup" required autocomplete="off"></label>' : ""}
  <label>ชื่อผู้ใช้ · 3–24 ตัวอักษร<input required name="name" minlength="3" maxlength="24" autocomplete="username"></label>
@@ -26,7 +26,10 @@ export function login(main, api, setup) {
         );
         location.reload();
       } catch (err) {
-        form.querySelector("[role=alert]").textContent = err.message;
+        const warning = form.querySelector("[role=alert]");
+        warning.textContent = err.message;
+        warning.tabIndex = -1;
+        warning.focus();
         e.submitter.disabled = false;
       }
     };
@@ -52,7 +55,7 @@ export async function mount({ main, api, esc, notify, all, units }) {
         `<option value="${i + 1}" ${i + 1 === n ? "selected" : ""}>World ${String(i + 1).padStart(2, "0")} · ${esc(unit.get(i + 1))}</option>`,
     ).join("");
   const table = (heads, rows) =>
-    `<div class="wide"><table><thead><tr>${heads.map((h) => `<th>${h}</th>`).join("")}</tr></thead><tbody>${rows.join("")}</tbody></table></div>`;
+    `<div class="wide" tabindex="0" role="region" aria-label="ตาราง ${heads.join(" · ")}"><table><thead><tr>${heads.map((h) => `<th scope="col">${h}</th>`).join("")}</tr></thead><tbody>${rows.join("")}</tbody></table></div>`;
   const request = (data) => api("school", { room: selected, world, ...data });
   const btn = (op, id, label) =>
     `<button class="soft" data-op="${op}" data-id="${id}">${label}</button>`;

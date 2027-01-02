@@ -1,4 +1,4 @@
-# วิเคราะห์ประสิทธิภาพใน Alpha v0.2.2
+# วิเคราะห์ประสิทธิภาพใน Alpha v0.2.3
 
 ให้ลองส่ง C++17 จากหน้าโจทย์ ระบบตรวจคะแนนตามเคสจริงก่อน แล้วจึงวิเคราะห์ในตัวตรวจ Docker แยกอีกรอบโดยไม่ส่งโค้ดไปบริการ AI คะแนนกับ Mastery ไม่ขึ้นกับผลวิเคราะห์ ถ้าคอมไพล์ไม่สำเร็จ ให้แก้ข้อผิดพลาดก่อน
 
@@ -6,7 +6,7 @@
 
 1. เลือกชุดตัวอย่างในรายงาน ดูบรรทัดสีเหลืองและเลขทางซ้าย เครื่องหมาย ↻ แสดงหัวลูป จำนวนครั้งของหัวลูปอาจรวมการตรวจเงื่อนไขครั้งสุดท้าย
 2. ใน World 07 ขึ้นไป ลองเปลี่ยนขนาดข้อมูล เปรียบเทียบยอดรวมจากแต่ละชุด ส่งวิธีใหม่แล้วเลือกขนาดเดิมเพื่อเทียบครั้งก่อน เปิดประวัติการส่งแล้วขยายรายการเพื่อดูรายงานย้อนหลัง
-3. World 01–06 เริ่มจากการอ่านบรรทัดที่ทำงาน World 07–10 เรียนจำนวนรอบ World 11–14 สังเกตลูปซ้อน World 15–18 เปรียบเทียบงานซ้ำ ตั้งแต่ World 19 มี Big O พร้อมกราฟปรับ n และคำแนะนำตามหัวข้อ เมื่อเปิดเฉลยแล้วจะเห็นเกณฑ์ของสองวิธี ในบทต้นให้อ่านเพิ่มได้ตามความพร้อม
+3. World 01–06 เริ่มจากการอ่านบรรทัดที่ทำงาน World 07–10 เรียนจำนวนรอบ World 11–14 สังเกตลูปซ้อน World 15–18 เปรียบเทียบงานซ้ำ ทุก World แสดง Big O ใต้คะแนนหลังส่งตรวจเมื่อวิเคราะห์สำเร็จ การทดลองรันอย่างเดียวจะไม่มีรายงาน กราฟปรับ n เริ่มที่ World 07 เมื่อเปิดเฉลยแล้วจะเห็นเกณฑ์ของสองวิธี ในบทต้นให้อ่านเพิ่มได้ตามความพร้อม
 4. ครูกดคะแนนที่ดีที่สุดในงานเพื่อดูบรรทัดพร้อมจำนวนครั้ง กรองนักเรียนที่อาจใช้วิธีโตเร็วกว่าเกณฑ์หรือยังต้องตรวจเพิ่ม การส่งก่อนอัปเดตไม่มีรายงาน ระหว่างสอบฝึกซ้อมระบบปิดรายงานนักเรียนสำหรับข้อที่สอบจนจบ
 
 ## ขอบเขตการวิเคราะห์
@@ -63,10 +63,10 @@
 `python3 forge/costs.py` สร้าง costs.json จากตารางขอบเขตที่ตรวจทานไว้ เมื่อเปลี่ยนอัลกอริทึมต้องทบทวนตารางก่อนสร้างไฟล์ใหม่ ใช้ `node cost-test.mjs` ตรวจครบ 540 ข้อ ซอร์สทั้งสองวิธีและรูปแบบข้อมูลทดลอง ถ้าต้องการตรวจฉบับเต็ม ใช้คำสั่งต่อไปนี้จากซอร์สบน macOS หรือ Linux
 
 ```sh
-docker build --target judge -f home.Dockerfile -t codequest-judge:0.2.2 .
-docker run --rm --network none --read-only --tmpfs /tmp:exec,size=512m --memory 2g -v "$PWD:/src:ro" -w /src codequest-judge:0.2.2 python3 forge/cost_audit.py
-docker run --rm --network none --read-only --tmpfs /tmp:exec,size=256m --memory 2g -v "$PWD:/src:ro" -w /src codequest-judge:0.2.2 python3 forge/test_astcost.py
-docker run --rm --network none --read-only --tmpfs /tmp:exec,size=256m --memory 2g -v "$PWD:/src:ro" -w /src codequest-judge:0.2.2 python3 forge/check_cost_ast.py --strict
+docker build --target judge -f home.Dockerfile -t codequest-judge:0.2.3 .
+docker run --rm --network none --read-only --tmpfs /tmp:exec,size=512m --memory 2g -v "$PWD:/src:ro" -w /src codequest-judge:0.2.3 python3 forge/cost_audit.py
+docker run --rm --network none --read-only --tmpfs /tmp:exec,size=256m --memory 2g -v "$PWD:/src:ro" -w /src codequest-judge:0.2.3 python3 forge/test_astcost.py
+docker run --rm --network none --read-only --tmpfs /tmp:exec,size=256m --memory 2g -v "$PWD:/src:ro" -w /src codequest-judge:0.2.3 python3 forge/check_cost_ast.py --strict
 ```
 
 สคริปต์แรกคอมไพล์รวมแยก namespace ตาม World แล้วตรวจคำตอบแบบเทียบโทเคน สคริปต์ที่สองตรวจกรณีแยก สคริปต์สุดท้ายแสดงค่าที่ทบทวนด้วยมือเทียบกับการประเมินโครงสร้างโดยไม่ใช้ hash สำหรับหาจุดที่ต้องตรวจซ้ำ ใช้งานจริงแนะนำ Docker Compose ของรุ่นนี้ หากใช้ Node บนเครื่องโดยตรงต้องเตรียม image วิเคราะห์ด้านบนและ image ตรวจเดิมด้วย การวิเคราะห์เพิ่มเวลารอและไม่ใช่ระบบสำหรับเปิดรับโค้ดสาธารณะ

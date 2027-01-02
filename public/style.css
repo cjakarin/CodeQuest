@@ -1450,3 +1450,84 @@ body:has(.lesson-deck.expanded) {
 .cost small{color:var(--secondary);display:block;line-height:1.65}
 dialog:has(.cost){width:min(840px,96vw)}
 .cost.ref{background:white}
+
+/* Shared reading rhythm and keyboard/touch targets */
+:root { --muted: #545b70; --focus: #43309b; }
+main { padding-bottom: max(48px, env(safe-area-inset-bottom)); }
+main:focus { outline: none; }
+:is(button, a, summary, input, select, textarea, [tabindex="0"]):focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+:is(input, select, textarea) { font-size: max(16px, 1rem); }
+:is(h1, h2, h3, button, summary, input, textarea, select, details) { scroll-margin-block: 24px; }
+button, .tabs button, .tabnum, .shortcuts a, .lesson-deck a, .to-code,
+.school :is(select,input:not([type="checkbox"])), .school .choices label { min-height:44px; }
+.tabnum { min-width:44px; padding:8px; }
+.actions, .problem-tabs { gap:8px; }
+.actions:has(#last-analysis) { margin-block:8px; }
+#last-analysis:empty { display:none; }
+button svg, .task .grow svg { width:18px; height:18px; flex:none; vertical-align:middle; }
+.task .grow svg { margin-right:8px; }
+.tabs button.active, .worlds button.active { box-shadow: inset 0 -3px var(--brand); }
+.worlds button { min-height:44px; }
+.home .world, .lesson .card, .editor .card, .school form, .school .card { min-width:0; }
+.lesson .card > p, .editor .card > p, .review-task p, .steps p, .worked p,
+.school .card p, .history summary { line-height:1.8; overflow-wrap:anywhere; }
+.lesson .card > p, .review-task p { max-width:68ch; }
+.steps { list-style:none; counter-reset:stage; padding:0; margin:20px 0; }
+.steps li { position:relative; padding-left:40px; counter-increment:stage; }
+.steps li+li { margin-top:20px; }
+.steps li::before { content:counter(stage); position:absolute; left:0; top:0;
+  border-radius:8px; width:28px; height:28px; display:grid; place-items:center;
+  background:var(--tint); color:var(--brand); font-weight:600; }
+.steps p { margin:4px 0; }
+.steps li:first-child > p:first-of-type { color:var(--secondary); font-size:15px; }
+.worked { margin:16px 0; border-block:1px solid var(--line); padding-block:4px; }
+.worked summary, .cost summary, .history summary, .school summary {
+  padding-block:10px; min-height:44px; cursor:pointer; font-weight:500;
+}
+.worked summary { color:var(--brand); }
+.worked p { margin:4px 0 12px; }
+.sample-trace { border-collapse:collapse; width:100%; margin:4px 0 12px; }
+.sample-trace :is(td,th) { text-align:center; padding:8px 4px; border-bottom:1px solid var(--line); }
+.sample-trace th:first-child { text-align:left; padding-left:8px; }
+.sample-trace th { font-weight:500; color:var(--secondary); }
+.sample-trace tr:last-child :is(td,th) { background:var(--tint); color:var(--brand); font-weight:600; }
+.editor #code, .editor #input, pre { tab-size: 2; }
+#result { white-space:pre-wrap; overflow-wrap:anywhere; }
+.cost { background:white; border-color:var(--line); padding:16px; }
+.cost > p:first-of-type { background:var(--tint); padding:12px; border-radius:8px; }
+.cost > p:first-of-type strong { color:var(--brand); }
+.cost pre.heat { line-height:1.75; font-size:14px; }
+.cost .growth input { min-height:44px; }
+.cost svg text { font-size:12px; }
+.bank .filters, .lab .stl-tools, .school form:not(.actions) { gap:16px; }
+.bank .bank-group, .history > details, .review-task { margin-block:16px; }
+.bank .task:hover, .lesson .task:hover, .school tbody tr:hover, .school tbody tr:focus-within { background:var(--soft); }
+.history .card[open] > summary { color:var(--brand); border-bottom:1px solid var(--line); margin-bottom:16px; }
+.school .wide { border:1px solid var(--line); border-radius:8px; margin:12px 0; }
+.school th, .school td { padding:12px 16px; }
+.school thead { background:var(--soft); }
+.school td { text-align:right; }
+.school .choices label { padding:8px; border:1px solid var(--line); border-radius:8px; }
+.school .choices label:has(:checked) { background:var(--tint); border-color:var(--brand); }
+.school .choices label:focus-within { outline:2px solid var(--brand); }
+.school.welcome .card, dialog { padding:clamp(16px,4vw,32px); }
+.school.welcome form { margin-top:24px; }
+@media(max-width:680px){
+  .editor .card,.lesson .card,.history .card,.school .card,.review-task { padding:16px; }
+  .steps li { padding-left:0; }
+  .steps li strong { display:block; padding-left:36px; min-height:32px; }
+  .sample-trace { font-size:14px; }
+  .sample-trace :is(td,th) { overflow-wrap:anywhere; }
+  .problem-tabs { flex-wrap:wrap; }
+  .problem-tabs > span { flex-basis:100%; }
+  .tabs { overflow-x:auto; }
+  .tabs button { white-space:nowrap; flex-shrink:0; }
+  .school .actions label { width:100%; }
+  .cost { padding:12px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after { scroll-behavior:auto!important; animation:none!important; transition:none!important; }
+}

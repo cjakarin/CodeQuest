@@ -383,6 +383,8 @@ def update(p):
 
 
 def refresh(course):
+    from plain_thai import clarify
+
     seen = set()
     for t in course:
         for p in t["problems"]:
@@ -390,6 +392,7 @@ def refresh(course):
             assert key not in seen
             seen.add(key)
             update(p)
+            clarify(p)
             assert p["output"] and p["worked"] and p["spec"]
             assert any(
                 p["sample"].split() == f.read_text().split()

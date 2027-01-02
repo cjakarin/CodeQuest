@@ -278,8 +278,9 @@ function instructions(p) {
   if (!p.table || parts.length !== 4) return `<p class="quiztext">${esc(p.goal)}</p>`;
   const [story, axis, rule, target] = parts;
   return `<p>${esc(story)}</p><ol class="steps">
-    <li><strong>หา Y ทีละตำแหน่ง</strong><p>${esc(axis)}</p><p>${esc(rule)}</p></li>
-    <li><strong>ใช้ Y หาคำตอบ</strong><p>${esc(target)}</p></li></ol>`;
+    <li><strong>${p.record ? "จด" + esc(p.record) + " ทีละช่อง" : "หา Y ทีละตำแหน่ง"}</strong><p>${esc(axis)}</p><p>${esc(rule)}</p>
+    ${p.mini ? `<p class="mini-example"><b>ลองนึกภาพ</b> ${esc(p.mini)}</p>` : ""}</li>
+    <li><strong>${p.requested ? "ใช้ Y หา" + esc(p.requested) : "ใช้ Y หาคำตอบ"}</strong><p>${esc(target)}</p></li></ol>`;
 }
 function walkthrough(p) {
   if (!p.worked && !p.example) return "";
@@ -294,6 +295,7 @@ function editor() {
  <div class="split"><section class="card"><small>${taskLabel(p.id) || current.level} · ${p.rank || "ฝึกเขียนโค้ด"}</small><h2>${esc(p.title)}</h2>${instructions(p)}
  <h3>ข้อมูลนำเข้า</h3><p class="quiztext">${esc(p.spec)}</p><h3>ข้อมูลส่งออก</h3><p>${esc(p.output || "พิมพ์จำนวนเต็มคำตอบเพียงค่าเดียว")}</p>
  <div class="sample"><div>ตัวอย่างข้อมูลเข้า<pre>${esc(p.sample)}</pre></div><div>ผลที่ควรได้<pre>${p.answer}</pre></div></div>
+ ${p.notation ? `<p class="mini-example"><b>อ่านตัวอย่างจากซ้ายไปขวา</b> ${esc(p.notation)}</p>` : ""}
  ${walkthrough(p)}
  ${p.foundation ? '<div id="steps" class="stephelp"></div>' : `<details><summary>ขอคำใบ้</summary><p>${esc(p.hint)}</p></details>`}
  <small>${esc(p.groups || "")} · 2 วินาที · 256 MiB ต่อเคส · 8 เคสแรก 30 คะแนน อีก ${(p.count || 24) - 8} เคส 70 คะแนน ต้องผ่านครบในแต่ละกลุ่ม</small></section>

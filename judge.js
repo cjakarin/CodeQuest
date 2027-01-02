@@ -82,7 +82,7 @@ async function execute(task, code, input, submit, replay = false) {
             "--entrypoint",
             "python3",
             replay === "profile"
-              ? process.env.ANALYSIS_IMAGE || "codequest-judge:0.2.3"
+              ? process.env.ANALYSIS_IMAGE || "codequest-judge:0.2.4"
               : process.env.RUNNER_IMAGE || "code-duel-runner:2",
             "-I",
             "-c",

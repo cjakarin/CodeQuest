@@ -46,3 +46,25 @@ for lesson in course:
             assert list(map(str, result)) == expected, (f, result, expected)
             count += 1
 print("Verified 540 examples and", count, "grader cases")
+
+from plain_thai import BY_WORLD, READINGS, QUESTIONS, SCENES
+
+assert len(READINGS) == len(SCENES) == 120
+assert len(QUESTIONS) == 134
+assert all(len(row.split()) == 18 for row in BY_WORLD.values())
+cards = [p for t in course for p in t["problems"]]
+assert len({p["goal"] for p in cards}) == 540
+bindings = {}
+seen = set()
+for p in cards:
+    world = int(p["id"][1:3])
+    if world <= 6:
+        assert p["notation"].count("=") == len(p["sample"].split())
+        continue
+    r, k = map(int, BY_WORLD[world].split()[p["slot"] - 1].split(":"))
+    assert r // 5 == world - 7
+    assert bindings.setdefault(k, p["mission"]) == p["mission"], p["id"]
+    assert p["mini"] and p["requested"] in p["output"] and p["record"]
+    assert len(p["goal"].splitlines()) == 4
+    seen.add(r)
+assert len(seen) == 120 and len(bindings) == 134

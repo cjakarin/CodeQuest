@@ -1531,3 +1531,11 @@ button svg, .task .grow svg { width:18px; height:18px; flex:none; vertical-align
 @media(prefers-reduced-motion:reduce) {
   *,*::before,*::after { scroll-behavior:auto!important; animation:none!important; transition:none!important; }
 }
+.editor .mini-example {
+  background: var(--soft);
+  padding: 10px 14px;
+  border-inline-start: 3px solid var(--brand);
+  margin: 10px 0;
+  line-height: 1.75;
+}
+.mini-example b { color: var(--brand); font-weight: 600; }
